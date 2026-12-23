@@ -6,7 +6,7 @@ kind: comparison
 field: Information theory
 status: proved
 checked: Dec 18 scan tested a hidden end-to-end bit
-source: 2612.28000v1 [Jonathan Scarlett, Theorem 1 and Lemmas 2–3](https://arxiv.org/html/2612.28000v1) [2026-12-18 L265–273](../reports/arxiv-scan-2026-12-18-astra63.md#L265-L273)
+source: 2612.28000v1 [Jonathan Scarlett, Theorem 1 and Lemmas 2–3](https://arxiv.org/html/2612.28000v1) [2026-12-18 L265–273](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L265-L273)
 found: 2026-12-18
 ---
 

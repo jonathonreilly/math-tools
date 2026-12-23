@@ -6,7 +6,7 @@ kind: rigidity
 field: Four-manifold topology
 status: proved
 checked: none
-source: [M13:38–47](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/build/main.tex#L38-L47) and [Methods L300–304](../reports/openai-dec-methods-astra63.md#L300-L304) (D-faces 346–360)
+source: [M13:38–47](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/build/main.tex#L38-L47) and [Methods L300–304](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L300-L304) (D-faces 346–360)
 found: 2026-12-19
 ---
 

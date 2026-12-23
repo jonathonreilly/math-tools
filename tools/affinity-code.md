@@ -6,7 +6,7 @@ kind: counterexample
 field: Information theory
 status: proved
 checked: 2511 W1 rederived the decoder
-source: [Methods L73–75](../reports/openai-dec-methods-astra63.md#L73-L75) and [check C76–80](../reports/openai-dec-methods-astra63-check.md#L76-L80)
+source: [Methods L73–75](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L73-L75) and [check C76–80](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L76-L80)
 found: 2026-12-19
 ---
 

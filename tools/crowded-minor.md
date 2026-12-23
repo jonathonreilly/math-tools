@@ -6,7 +6,7 @@ kind: rigidity
 field: Arithmetic geometry
 status: proved
 checked: none
-source: [M17:175–234](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/build/main.tex#L175-L234), [Methods L272–276](../reports/openai-dec-methods-astra63.md#L272-L276)
+source: [M17:175–234](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/build/main.tex#L175-L234), [Methods L272–276](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L272-L276)
 found: 2026-12-19
 ---
 

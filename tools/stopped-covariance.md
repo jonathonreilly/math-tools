@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Stochastic analysis
 status: proved
 checked: Scan author checked rounding and stopping for arbitrary even periods
-source: [full-sector note C32](https://github.com/nihilist-narwhal/yang-mills/blob/085094693b91ba4e161aed79f8a630a4c53792a0/codex/research/32-gaussian.md#L15-L85) [C33](https://github.com/nihilist-narwhal/yang-mills/blob/085094693b91ba4e161aed79f8a630a4c53792a0/codex/research/33-transport.md#L14-L62) [C35](https://github.com/nihilist-narwhal/yang-mills/blob/085094693b91ba4e161aed79f8a630a4c53792a0/codex/research/35-susceptibility.md) [C36](https://github.com/nihilist-narwhal/yang-mills/blob/aef39e55a4d6a725d340946a6ff68cab27ba8a7d/codex/research/36-stopped.md) [2026-12-19 L391–416](../reports/arxiv-scan-2026-12-19-astra63.md#L391-L416)
+source: [full-sector note C32](https://github.com/nihilist-narwhal/yang-mills/blob/085094693b91ba4e161aed79f8a630a4c53792a0/codex/research/32-gaussian.md#L15-L85) [C33](https://github.com/nihilist-narwhal/yang-mills/blob/085094693b91ba4e161aed79f8a630a4c53792a0/codex/research/33-transport.md#L14-L62) [C35](https://github.com/nihilist-narwhal/yang-mills/blob/085094693b91ba4e161aed79f8a630a4c53792a0/codex/research/35-susceptibility.md) [C36](https://github.com/nihilist-narwhal/yang-mills/blob/aef39e55a4d6a725d340946a6ff68cab27ba8a7d/codex/research/36-stopped.md) [2026-12-19 L391–416](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L391-L416)
 found: 2026-12-19
 ---
 

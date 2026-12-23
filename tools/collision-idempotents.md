@@ -6,7 +6,7 @@ kind: rigidity
 field: Geometric topology
 status: proved
 checked: none
-source: [M22:38–50](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/build/main.tex#L38-L50) and [Methods L290–294](../reports/openai-dec-methods-astra63.md#L290-L294) (M-sep 279–332), [check C124–129](../reports/openai-dec-methods-astra63-check.md#L124-L129)
+source: [M22:38–50](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/build/main.tex#L38-L50) and [Methods L290–294](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L290-L294) (M-sep 279–332), [check C124–129](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L124-L129)
 found: 2026-12-19
 ---
 

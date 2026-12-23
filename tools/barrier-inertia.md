@@ -6,7 +6,7 @@ kind: computation-to-proof
 field: Spectral theory
 status: conditional
 checked: Dec 4–5 scans identify separate FLINT and partial Lean checks, no end-to-end verification
-source: [arXiv 2612.04434](https://arxiv.org/abs/2612.04434) §3 and Apps B–J, [2026-12-04 L26–29](../reports/arxiv-scan-2026-12-04-luna.md#L26-L29)
+source: [arXiv 2612.04434](https://arxiv.org/abs/2612.04434) §3 and Apps B–J, [2026-12-04 L26–29](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-04-luna.md#L26-L29)
 found: 2026-12-04
 ---
 

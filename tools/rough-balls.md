@@ -6,7 +6,7 @@ kind: concentration
 field: Lattice gauge theory
 status: conditional
 checked: Scan author checked the sliding ball bound from the cited joint moment
-source: [Friday snapshot](https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/142930541d48a479a1df930b7ddf43562e6b7e211f77184eed89e69a724716e3/Aperanton/SparseWilson4D.lean) [radius and cap](https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/142930541d48a479a1df930b7ddf43562e6b7e211f77184eed89e69a724716e3/Aperanton/SparseWilson4D.lean#L185-L262) [2026-12-19 L159–176](../reports/arxiv-scan-2026-12-19-astra63.md#L159-L176) [2026-12-19 L188](../reports/arxiv-scan-2026-12-19-astra63.md#L188)
+source: [Friday snapshot](https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/142930541d48a479a1df930b7ddf43562e6b7e211f77184eed89e69a724716e3/Aperanton/SparseWilson4D.lean) [radius and cap](https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/142930541d48a479a1df930b7ddf43562e6b7e211f77184eed89e69a724716e3/Aperanton/SparseWilson4D.lean#L185-L262) [2026-12-19 L159–176](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L159-L176) [2026-12-19 L188](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L188)
 found: 2026-12-19
 ---
 

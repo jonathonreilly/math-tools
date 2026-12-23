@@ -6,7 +6,7 @@ kind: bound
 field: Mathematical physics
 status: proved
 checked: none
-source: [Null averages](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/null-averages.tex) §§1–2, main theorem and slit lemma [2026-12-19 L465](../reports/arxiv-scan-2026-12-19-astra63.md#L465)
+source: [Null averages](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/null-averages.tex) §§1–2, main theorem and slit lemma [2026-12-19 L465](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L465)
 found: 2026-12-19
 ---
 

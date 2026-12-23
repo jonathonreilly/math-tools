@@ -6,7 +6,7 @@ kind: bound
 field: Moment theory
 status: proved
 checked: Scan author derived sharpness and checked lazy refresh
-source: [C222](https://github.com/nihilist-narwhal/yang-mills/blob/c0d05edffe0ab46c50701396e068e312d6e00c9f/codex/research/222-axes.md) [2026-12-21 L282–302](../reports/arxiv-scan-2026-12-21-astra63.md#L282-L302)
+source: [C222](https://github.com/nihilist-narwhal/yang-mills/blob/c0d05edffe0ab46c50701396e068e312d6e00c9f/codex/research/222-axes.md) [2026-12-21 L282–302](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L282-L302)
 found: 2026-12-21
 ---
 

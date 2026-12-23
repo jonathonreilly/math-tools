@@ -6,7 +6,7 @@ kind: bound
 field: Lattice gauge theory
 status: proved
 checked: none
-source: [arXiv 2612.00849](https://arxiv.org/abs/2612.00849) §IV.1 Lemmas 1–2, [2026-12-02 L26–31](../reports/arxiv-scan-2026-12-02-luna.md#L26-L31)
+source: [arXiv 2612.00849](https://arxiv.org/abs/2612.00849) §IV.1 Lemmas 1–2, [2026-12-02 L26–31](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-02-luna.md#L26-L31)
 found: 2026-12-02
 ---
 

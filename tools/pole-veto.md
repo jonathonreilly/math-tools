@@ -6,7 +6,7 @@ kind: computation-to-proof
 field: Inverse problems
 status: tested-only
 checked: Scan author checked the removable singularity and necessary matrix inequality
-source: 2612.32610 [Aliberti et al., §2.1, eqs. (4)–(6)](https://arxiv.org/pdf/2612.32610#page=3) [2026-12-22 L394–404](../reports/arxiv-scan-2026-12-22-astra63.md#L394-L404)
+source: 2612.32610 [Aliberti et al., §2.1, eqs. (4)–(6)](https://arxiv.org/pdf/2612.32610#page=3) [2026-12-22 L394–404](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L394-L404)
 found: 2026-12-22
 ---
 

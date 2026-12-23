@@ -6,7 +6,7 @@ kind: bound
 field: Probability
 status: proved
 checked: none
-source: 2612.35408 [Galanis, Štefankovič and Zhang, pp. 10–14, Theorem 2.1 and (2.6)](https://arxiv.org/pdf/2612.35408#page=11) [2026-12-22 L55–64](../reports/arxiv-scan-2026-12-22-astra63.md#L55-L64)
+source: 2612.35408 [Galanis, Štefankovič and Zhang, pp. 10–14, Theorem 2.1 and (2.6)](https://arxiv.org/pdf/2612.35408#page=11) [2026-12-22 L55–64](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L55-L64)
 found: 2026-12-22
 ---
 

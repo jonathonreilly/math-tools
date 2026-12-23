@@ -6,7 +6,7 @@ kind: comparison
 field: Harmonic analysis
 status: proved
 checked: Scan author checked noncompactness on gauge-invariant plaquette characters
-source: Hexagon 2612.04500v2 [Buttigan, electric propagation, §7, Theorems 9–10](https://hexagonmath.org/pdf/2612.04500v2) [2026-12-19 L220–228](../reports/arxiv-scan-2026-12-19-astra63.md#L220-L228)
+source: Hexagon 2612.04500v2 [Buttigan, electric propagation, §7, Theorems 9–10](https://hexagonmath.org/pdf/2612.04500v2) [2026-12-19 L220–228](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L220-L228)
 found: 2026-12-19
 ---
 

@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Mathematical physics
 status: conditional
 checked: none
-source: [Nazeeh Abdul-Hadi, three slabs, definitions and main theorem](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/rotating-bridges.tex#L112-L241) [the projection argument](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/rotating-bridges.tex#L646-L776) [displacement argument](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/rotating-bridges.tex#L780-L1001) [2026-12-19 L51–83](../reports/arxiv-scan-2026-12-19-astra63.md#L51-L83)
+source: [Nazeeh Abdul-Hadi, three slabs, definitions and main theorem](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/rotating-bridges.tex#L112-L241) [the projection argument](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/rotating-bridges.tex#L646-L776) [displacement argument](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/rotating-bridges.tex#L780-L1001) [2026-12-19 L51–83](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L51-L83)
 found: 2026-12-19
 ---
 

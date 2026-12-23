@@ -6,7 +6,7 @@ kind: bound
 field: Spectral theory
 status: proved
 checked: Scan author checked interpolation obstruction and interval cost
-source: [Abdul-Hadi, paired observations](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/rotating-bridges.tex#L1003-L1057) [2026-12-19 L109–128](../reports/arxiv-scan-2026-12-19-astra63.md#L109-L128) [2026-12-19 L449–455](../reports/arxiv-scan-2026-12-19-astra63.md#L449-L455)
+source: [Abdul-Hadi, paired observations](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/rotating-bridges.tex#L1003-L1057) [2026-12-19 L109–128](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L109-L128) [2026-12-19 L449–455](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L449-L455)
 found: 2026-12-19
 ---
 

@@ -6,7 +6,7 @@ kind: algebraic
 field: Spectral theory
 status: proved
 checked: Scan author checked the two-period seam derivative
-source: [C164 §3](https://github.com/nihilist-narwhal/yang-mills/blob/2d9152849d423b6e8b1a22110fe5345db424dfd5/codex/research/164-electric.md#L74-L155) [C167 §§1–3](https://github.com/nihilist-narwhal/yang-mills/blob/2d9152849d423b6e8b1a22110fe5345db424dfd5/codex/research/167-lift.md) [Outline GL3](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment/blob/31a47c543775/YM4_sketch_500.tex#L2197-L2231) [2026-12-20 L127–149](../reports/arxiv-scan-2026-12-20-astra63.md#L127-L149)
+source: [C164 §3](https://github.com/nihilist-narwhal/yang-mills/blob/2d9152849d423b6e8b1a22110fe5345db424dfd5/codex/research/164-electric.md#L74-L155) [C167 §§1–3](https://github.com/nihilist-narwhal/yang-mills/blob/2d9152849d423b6e8b1a22110fe5345db424dfd5/codex/research/167-lift.md) [Outline GL3](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment/blob/31a47c543775/YM4_sketch_500.tex#L2197-L2231) [2026-12-20 L127–149](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L127-L149)
 found: 2026-12-20
 ---
 

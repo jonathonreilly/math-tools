@@ -6,7 +6,7 @@ kind: algebraic
 field: Operator theory
 status: proved
 checked: none
-source: [arXiv 2612.25506](https://arxiv.org/abs/2612.25506) §§2–4 and main theorem, [2026-12-17 L15–19](../reports/arxiv-scan-2026-12-17-luna.md#L15-L19)
+source: [arXiv 2612.25506](https://arxiv.org/abs/2612.25506) §§2–4 and main theorem, [2026-12-17 L15–19](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-17-luna.md#L15-L19)
 found: 2026-12-17
 ---
 

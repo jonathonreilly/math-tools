@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Quantum statistical mechanics
 status: proved
 checked: none
-source: 2612.29166v1 [Hideaki Nishikawa, Theorem 1 and (7)–(12)](https://arxiv.org/html/2612.29166v1) [2026-12-18 L90–103](../reports/arxiv-scan-2026-12-18-astra63.md#L90-L103)
+source: 2612.29166v1 [Hideaki Nishikawa, Theorem 1 and (7)–(12)](https://arxiv.org/html/2612.29166v1) [2026-12-18 L90–103](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L90-L103)
 found: 2026-12-18
 ---
 

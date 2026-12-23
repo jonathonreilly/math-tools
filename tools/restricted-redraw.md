@@ -6,7 +6,7 @@ kind: comparison
 field: Probability
 status: proved
 checked: Scan author checked the stationary path telescope
-source: [Root 1587](https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/d6dfb24b67d36181d9257d795b7b2a2dfdec110f8c865a0262ddb9ff88d17085/Aperanton/NormalizedSparseWilsonAnnulus4D.lean#L201-L242) [Root 1588](https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/d6dfb24b67d36181d9257d795b7b2a2dfdec110f8c865a0262ddb9ff88d17085/Aperanton/AllRadiiUnderTheRestrictedWilsonLaw4D.lean#L168-L209) [2026-12-19 L159–189](../reports/arxiv-scan-2026-12-19-astra63.md#L159-L189)
+source: [Root 1587](https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/d6dfb24b67d36181d9257d795b7b2a2dfdec110f8c865a0262ddb9ff88d17085/Aperanton/NormalizedSparseWilsonAnnulus4D.lean#L201-L242) [Root 1588](https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/d6dfb24b67d36181d9257d795b7b2a2dfdec110f8c865a0262ddb9ff88d17085/Aperanton/AllRadiiUnderTheRestrictedWilsonLaw4D.lean#L168-L209) [2026-12-19 L159–189](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L159-L189)
 found: 2026-12-19
 ---
 

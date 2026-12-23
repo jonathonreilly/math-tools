@@ -6,7 +6,7 @@ kind: counting
 field: Analytic number theory
 status: claimed
 checked: none
-source: [T6:38–141](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/ordinary-two-point-correlations.pdf) and [Methods L398–403](../reports/openai-dec-methods-astra63.md#L398-L403)
+source: [T6:38–141](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/ordinary-two-point-correlations.pdf) and [Methods L398–403](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L398-L403)
 found: 2026-12-19
 ---
 

@@ -6,7 +6,7 @@ kind: local-to-global
 field: Probability
 status: proved
 checked: none
-source: [arXiv 2612.06473](https://arxiv.org/abs/2612.06473) (1.4) and Prop 1.1, [2026-12-07 L36–42](../reports/arxiv-scan-2026-12-07-luna.md#L36-L42)
+source: [arXiv 2612.06473](https://arxiv.org/abs/2612.06473) (1.4) and Prop 1.1, [2026-12-07 L36–42](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-07-luna.md#L36-L42)
 found: 2026-12-07
 ---
 

@@ -20,7 +20,7 @@ $F_j(U,V)=\Lambda((Ux+Vy)^j)$ vanishes at seven projective points, hence identic
 
 CHECKED rank is invariant under rational coordinate changes because $H$ represents cubic differentiation of the septic after invertible rescalings of the bases. Make representatives primitive at 11. While $k\ge4$ roots coincide modulo 11, move the class to finite $r$ and apply $(a,b)\mapsto(a-rb,11b)$, dividing by 11 within the class. Total pair determinant valuation drops by $\binom k2-\binom{7-k}2>0$. Three distinct residues now exist. Normalize to $0,1,\infty$ with determinant a unit. The four remaining unordered residues give 1,320 lists with multiplicities at most three. Nonzero rank-four minors modulo 11 lift, forcing $c=0$.
 
-CHECKED [standalone Lean](../work/Septic.lean) and [receipt](../work/Septic-4.log). The kernel counts the lists and checks the Boolean minor test on all of them. It multiplies the four extra factors in pairs, then by $UV(U-V)$, divides by the binomial row modulo 11 and expands minors by pairs of columns. All three declarations report no axioms.
+CHECKED [standalone Lean](../work/2026-12-22/b00/Septic.lean) and receipt. The kernel counts the lists and checks the Boolean minor test on all of them. It multiplies the four extra factors in pairs, then by $UV(U-V)$, divides by the binomial row modulo 11 and expands minors by pairs of columns. All three declarations report no axioms.
 
 ## Limits
 

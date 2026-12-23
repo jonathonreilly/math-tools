@@ -18,7 +18,7 @@ PROVED. Number wires in row-major order and columns from zero. For two sorted Bo
 
 CHECKED. The exchanging rows move a suffix of one zero prefix directly onto the other prefix. The length condition prevents clipping. Propagate every reachable tuple and take the union of its exchange intervals per step. Gates outside the union are identities on reachable inputs. Remove them inductively and reschedule while preserving each wire's order.
 
-For columns of lengths $(13,12,12,12)$ after row and column sorts the initial heights are all $13\ge a\ge b\ge c\ge d\ge0$ with $b\le12$. Filling these prefixes realizes each tuple. With $z=a+b+c+d$ the target is $\lfloor(z+3-i)/4\rfloor$ in column $i$. [Local Lean proof](../work/ColumnCheck.lean) checks the paper's 18 logical shifts on this entire domain, grouped by $a$. [Kernel output](../work/column-final.log) reports propext, Classical.choice and Quot.sound for allHeights.
+For columns of lengths $(13,12,12,12)$ after row and column sorts the initial heights are all $13\ge a\ge b\ge c\ge d\ge0$ with $b\le12$. Filling these prefixes realizes each tuple. With $z=a+b+c+d$ the target is $\lfloor(z+3-i)/4\rfloor$ in column $i$. [Local Lean proof](../work/2026-12-22/b05/ColumnCheck.lean) checks the paper's 18 logical shifts on this entire domain, grouped by $a$. Kernel output reports propext, Classical.choice and Quot.sound for allHeights.
 
 ## Limits
 

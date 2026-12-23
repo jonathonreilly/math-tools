@@ -6,7 +6,7 @@ kind: counting
 field: Extremal combinatorics
 status: proved
 checked: Scan author checked which support pairs survive a mixed redraw
-source: [Jiaxuan Sun and coauthors, MathRSI uniform theorem and refined criterion](https://github.com/lisresearchgroup/math-rsi/blob/d641c0a6259de66f54d17d6c726132a8f13abfaf/case-studies/property-b/paper/sections/uniform.tex) [2026-12-21 L399–412](../reports/arxiv-scan-2026-12-21-astra63.md#L399-L412)
+source: [Jiaxuan Sun and coauthors, MathRSI uniform theorem and refined criterion](https://github.com/lisresearchgroup/math-rsi/blob/d641c0a6259de66f54d17d6c726132a8f13abfaf/case-studies/property-b/paper/sections/uniform.tex) [2026-12-21 L399–412](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L399-L412)
 found: 2026-12-21
 ---
 

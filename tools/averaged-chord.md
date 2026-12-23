@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Probability
 status: conditional
 checked: none
-source: [Zonglin Di, with Codex, §§1, 9](https://github.com/ElegantLin/pc-141-ym-c1/blob/481a8a29c19922e2d8c65b30511c572c42e46883/PC-141-YM-C1.tex#L564-L621) [The split](https://github.com/ElegantLin/pc-141-ym-c1/blob/481a8a29c19922e2d8c65b30511c572c42e46883/PC-141-YM-C1.tex#L107-L154) [2026-12-20 L198–211](../reports/arxiv-scan-2026-12-20-astra63.md#L198-L211)
+source: [Zonglin Di, with Codex, §§1, 9](https://github.com/ElegantLin/pc-141-ym-c1/blob/481a8a29c19922e2d8c65b30511c572c42e46883/PC-141-YM-C1.tex#L564-L621) [The split](https://github.com/ElegantLin/pc-141-ym-c1/blob/481a8a29c19922e2d8c65b30511c572c42e46883/PC-141-YM-C1.tex#L107-L154) [2026-12-20 L198–211](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L198-L211)
 found: 2026-12-20
 ---
 

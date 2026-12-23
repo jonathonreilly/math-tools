@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Markov processes
 status: proved
 checked: none
-source: [arXiv 2612.04551](https://arxiv.org/abs/2612.04551) §2.1 and Thm 2.2, [2026-12-04 L20–23](../reports/arxiv-scan-2026-12-04-luna.md#L20-L23)
+source: [arXiv 2612.04551](https://arxiv.org/abs/2612.04551) §2.1 and Thm 2.2, [2026-12-04 L20–23](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-04-luna.md#L20-L23)
 found: 2026-12-04
 ---
 

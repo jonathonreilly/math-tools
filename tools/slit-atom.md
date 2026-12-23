@@ -6,7 +6,7 @@ kind: bound
 field: Approximation theory
 status: proved
 checked: Scan author checked the transfer normalization and unresolved-atom obstruction
-source: Hexagon 2612.04572v1 [Lin Tao, Theorem 1, §§2–5](https://hexagonmath.org/pdf/2612.04572v1#page=2) [2026-12-20 L330–343](../reports/arxiv-scan-2026-12-20-astra63.md#L330-L343)
+source: Hexagon 2612.04572v1 [Lin Tao, Theorem 1, §§2–5](https://hexagonmath.org/pdf/2612.04572v1#page=2) [2026-12-20 L330–343](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L330-L343)
 found: 2026-12-20
 ---
 

@@ -22,7 +22,7 @@ CHECKED. The suffix map drops leading digits and commutes with rotation. All orb
 $$(n+2)[\pi]+[\mathrm{del}\,\pi]+\sum_{j=1}^{k-1}[\mathrm{move}_j\pi],$$
 where brackets count occurrences, deletion removes the first entry and standardizes, and movement puts it in position $j$ without reordering the rest. The $n+1$ copies avoiding the inserted position are automatic. For each matching suffix of length $k-1$ there is a gap of admissible ranks of size one plus the number of old values in that gap. Their positions give the $k$ possible moves including the identity. This also gives a vector recurrence when the remainder is not invariant.
 
-PROVED in §8. Normalize the length-four difference by $1440/n!$. The resulting quadratic is $4$ modulo $8$. [An independent signed count](../work/suffix-proof.md) derives this without the table of 24 polynomials and gives an extension to longer patterns.
+PROVED in §8. Normalize the length-four difference by $1440/n!$. The resulting quadratic is $4$ modulo $8$. [An independent signed count](../work/2026-12-22/b05/suffix-proof.md) derives this without the table of 24 polynomials and gives an extension to longer patterns.
 
 ## Limits
 

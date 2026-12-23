@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Analysis on graphs
 status: proved
 checked: none
-source: [arXiv 2612.02731](https://arxiv.org/abs/2612.02731) (1.2), Thm 6.9 and Prop 6.12, [2026-12-03 L19–21](../reports/arxiv-scan-2026-12-03-luna.md#L19-L21)
+source: [arXiv 2612.02731](https://arxiv.org/abs/2612.02731) (1.2), Thm 6.9 and Prop 6.12, [2026-12-03 L19–21](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-03-luna.md#L19-L21)
 found: 2026-12-03
 ---
 

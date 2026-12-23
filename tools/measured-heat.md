@@ -6,7 +6,7 @@ kind: bound
 field: Analysis
 status: proved
 checked: Scan author checked the fractional-power counterexample. Source reports formalization only for finite matrices
-source: [Abdul-Hadi, measured heat, main inequality and deficit](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/measured-heat.tex#L88-L275) [cycle estimate](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/measured-heat.tex#L516-L624) [The mesh corollary and scope](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/measured-heat.tex#L676-L793) [2026-12-19 L129–147](../reports/arxiv-scan-2026-12-19-astra63.md#L129-L147)
+source: [Abdul-Hadi, measured heat, main inequality and deficit](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/measured-heat.tex#L88-L275) [cycle estimate](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/measured-heat.tex#L516-L624) [The mesh corollary and scope](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/measured-heat.tex#L676-L793) [2026-12-19 L129–147](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L129-L147)
 found: 2026-12-19
 ---
 

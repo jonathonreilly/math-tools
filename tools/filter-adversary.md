@@ -6,7 +6,7 @@ kind: counterexample
 field: Mathematical physics
 status: proved
 checked: none
-source: Hexagon 2612.05386v1 [Eren Ercan, Theorem A, Lemma 3.1 and §4](https://hexagonmath.org/pdf/2612.05386v1#page=2) [2026-12-21 L351–362](../reports/arxiv-scan-2026-12-21-astra63.md#L351-L362)
+source: Hexagon 2612.05386v1 [Eren Ercan, Theorem A, Lemma 3.1 and §4](https://hexagonmath.org/pdf/2612.05386v1#page=2) [2026-12-21 L351–362](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L351-L362)
 found: 2026-12-21
 ---
 

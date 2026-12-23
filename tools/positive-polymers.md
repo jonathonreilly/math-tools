@@ -6,7 +6,7 @@ kind: construction
 field: Statistical mechanics
 status: proved
 checked: Scan author checked the product-state purity obstruction
-source: Hexagon 2612.04110v1 [Dave Goel, Theorem 5.1 and (5.1)–(5.2)](https://hexagonmath.org/pdf/2612.04110v1) [2026-12-19 L247–259](../reports/arxiv-scan-2026-12-19-astra63.md#L247-L259)
+source: Hexagon 2612.04110v1 [Dave Goel, Theorem 5.1 and (5.1)–(5.2)](https://hexagonmath.org/pdf/2612.04110v1) [2026-12-19 L247–259](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L247-L259)
 found: 2026-12-19
 ---
 

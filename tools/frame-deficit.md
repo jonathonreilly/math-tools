@@ -6,7 +6,7 @@ kind: rigidity
 field: Convex geometry
 status: proved
 checked: Scan author checked strict fourth-moment penalty by tensor contraction
-source: Hexagon 2612.04487v2 [Mahmoud Fakhry, Theorem 1 and (7)–(9)](https://hexagonmath.org/pdf/2612.04487v2) [2026-12-19 L276–298](../reports/arxiv-scan-2026-12-19-astra63.md#L276-L298)
+source: Hexagon 2612.04487v2 [Mahmoud Fakhry, Theorem 1 and (7)–(9)](https://hexagonmath.org/pdf/2612.04487v2) [2026-12-19 L276–298](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L276-L298)
 found: 2026-12-19
 ---
 

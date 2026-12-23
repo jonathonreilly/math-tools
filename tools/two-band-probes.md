@@ -6,7 +6,7 @@ kind: comparison
 field: Arithmetic geometry
 status: proved
 checked: 2511 T1 checked the centered identity only
-source: [M18:1041–1218](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/build/main.tex#L1041-L1218), [Methods L146–157](../reports/openai-dec-methods-astra63.md#L146-L157), [check C131–137](../reports/openai-dec-methods-astra63-check.md#L131-L137)
+source: [M18:1041–1218](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/build/main.tex#L1041-L1218), [Methods L146–157](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L146-L157), [check C131–137](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L131-L137)
 found: 2026-12-19
 ---
 

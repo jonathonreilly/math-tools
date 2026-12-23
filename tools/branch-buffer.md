@@ -6,7 +6,7 @@ kind: multiscale
 field: Spin glasses
 status: claimed
 checked: 2511 T8 checked the fixed-target shell bound
-source: [T5:98–185](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/mezard-parisi-formula.pdf) and [Methods L390–396](../reports/openai-dec-methods-astra63.md#L390-L396), [check C144–145](../reports/openai-dec-methods-astra63-check.md#L144-L145)
+source: [T5:98–185](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/mezard-parisi-formula.pdf) and [Methods L390–396](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L390-L396), [check C144–145](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L144-L145)
 found: 2026-12-19
 ---
 

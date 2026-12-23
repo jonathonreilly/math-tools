@@ -6,7 +6,7 @@ kind: bound
 field: Transfer operators
 status: proved
 checked: 2511 W14–W20 derived finite bounds, uniform trace input (542) unexamined
-source: [Methods L486–537](../reports/openai-dec-methods-astra63.md#L486-L537) and [check C88–95](../reports/openai-dec-methods-astra63-check.md#L88-L95), [check C150–185](../reports/openai-dec-methods-astra63-check.md#L150-L185), [check C303–318](../reports/openai-dec-methods-astra63-check.md#L303-L318)
+source: [Methods L486–537](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L486-L537) and [check C88–95](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L88-L95), [check C150–185](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L150-L185), [check C303–318](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L303-L318)
 found: 2026-12-19
 ---
 

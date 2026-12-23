@@ -6,7 +6,7 @@ kind: construction
 field: Operator algebras
 status: claimed
 checked: 2510 checked the repeated-column obstruction
-source: [T2:240–335](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/free-group-factor-isomorphism.pdf) and [Methods L453–457](../reports/openai-dec-methods-astra63.md#L453-L457)
+source: [T2:240–335](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/free-group-factor-isomorphism.pdf) and [Methods L453–457](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L453-L457)
 found: 2026-12-19
 ---
 

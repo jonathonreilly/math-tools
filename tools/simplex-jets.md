@@ -6,7 +6,7 @@ kind: counting
 field: Diophantine approximation
 status: claimed
 checked: 2511 S6 checked the Laurent budget only
-source: [T3:1203–1275](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/irrationality-exponent-of-pi.pdf) and [T3:1658–1733](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/irrationality-exponent-of-pi.pdf), [Methods L459–463](../reports/openai-dec-methods-astra63.md#L459-L463), [check C128–129](../reports/openai-dec-methods-astra63-check.md#L128-L129)
+source: [T3:1203–1275](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/irrationality-exponent-of-pi.pdf) and [T3:1658–1733](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/irrationality-exponent-of-pi.pdf), [Methods L459–463](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L459-L463), [check C128–129](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L128-L129)
 found: 2026-12-19
 ---
 

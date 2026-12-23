@@ -6,7 +6,7 @@ kind: multiscale
 field: Probability
 status: proved
 checked: Scan author checked continuous-spectrum and sign-chain cases
-source: [2026-12-22 L66–130](../reports/arxiv-scan-2026-12-22-astra63.md#L66-L130)
+source: [2026-12-22 L66–130](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L66-L130)
 found: 2026-12-22
 ---
 

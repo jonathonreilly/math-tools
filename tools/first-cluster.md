@@ -6,7 +6,7 @@ kind: comparison
 field: Random-cluster theory
 status: proved
 checked: Dec 18 scan gives the first-hit argument, full incipient limit not checked
-source: Hexagon 2612.03932v1 [K. Hübner, Theorem 1 and section 2.2, (8)–(9)](https://hexagonmath.org/pdf/2612.03932v1#page=3) [2026-12-18 L333–344](../reports/arxiv-scan-2026-12-18-astra63.md#L333-L344)
+source: Hexagon 2612.03932v1 [K. Hübner, Theorem 1 and section 2.2, (8)–(9)](https://hexagonmath.org/pdf/2612.03932v1#page=3) [2026-12-18 L333–344](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L333-L344)
 found: 2026-12-18
 ---
 

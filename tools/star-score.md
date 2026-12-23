@@ -6,7 +6,7 @@ kind: bound
 field: Mathematical physics
 status: proved
 checked: Scan author checked the 48 factor, lifted geometry and Hessian at zero
-source: 2612.32699 [Genovese, Mikulincer and Piana, Theorem 1.2 and (4.4)–(4.5)](https://arxiv.org/pdf/2612.32699#page=22) 2612.32699 [Theorem 1.2](https://arxiv.org/pdf/2612.32699#page=5) [2026-12-22 L275–310](../reports/arxiv-scan-2026-12-22-astra63.md#L275-L310) [2026-12-22 L415–418](../reports/arxiv-scan-2026-12-22-astra63.md#L415-L418)
+source: 2612.32699 [Genovese, Mikulincer and Piana, Theorem 1.2 and (4.4)–(4.5)](https://arxiv.org/pdf/2612.32699#page=22) 2612.32699 [Theorem 1.2](https://arxiv.org/pdf/2612.32699#page=5) [2026-12-22 L275–310](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L275-L310) [2026-12-22 L415–418](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L415-L418)
 found: 2026-12-22
 ---
 

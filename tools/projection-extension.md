@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Operator theory
 status: proved
 checked: Dec 18 scan derived the form and checked product Haar
-source: [2026-12-18 L165–181](../reports/arxiv-scan-2026-12-18-astra63.md#L165-L181)
+source: [2026-12-18 L165–181](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L165-L181)
 found: 2026-12-18
 ---
 

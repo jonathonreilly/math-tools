@@ -6,7 +6,7 @@ kind: bound
 field: Probability
 status: proved
 checked: Scan author checked the square point mass
-source: Hexagon 2612.04649v1 [Siyuan Li, Theorems 1 and 3, Lemma 6](https://hexagonmath.org/pdf/2612.04649v1#page=6) [2026-12-20 L308–317](../reports/arxiv-scan-2026-12-20-astra63.md#L308-L317)
+source: Hexagon 2612.04649v1 [Siyuan Li, Theorems 1 and 3, Lemma 6](https://hexagonmath.org/pdf/2612.04649v1#page=6) [2026-12-20 L308–317](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L308-L317)
 found: 2026-12-20
 ---
 

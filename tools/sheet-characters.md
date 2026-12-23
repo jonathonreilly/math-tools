@@ -6,7 +6,7 @@ kind: algebraic
 field: Arithmetic geometry
 status: proved
 checked: none
-source: [arXiv 2612.22835](https://arxiv.org/abs/2612.22835) §2.4 Lemma 2.14, [2026-12-15 L19–22](../reports/arxiv-scan-2026-12-15-luna.md#L19-L22)
+source: [arXiv 2612.22835](https://arxiv.org/abs/2612.22835) §2.4 Lemma 2.14, [2026-12-15 L19–22](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-15-luna.md#L19-L22)
 found: 2026-12-15
 ---
 

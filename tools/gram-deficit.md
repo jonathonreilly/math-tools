@@ -6,7 +6,7 @@ kind: rigidity
 field: Arithmetic geometry
 status: proved
 checked: none
-source: [M12:926–1056](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/build/main.tex#L926-L1056), [Methods L121–125](../reports/openai-dec-methods-astra63.md#L121-L125)
+source: [M12:926–1056](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/build/main.tex#L926-L1056), [Methods L121–125](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L121-L125)
 found: 2026-12-19
 ---
 

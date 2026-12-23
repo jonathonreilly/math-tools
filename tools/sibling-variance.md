@@ -6,7 +6,7 @@ kind: multiscale
 field: Probability
 status: proved
 checked: none
-source: Hexagon 2612.05414v1 [Ercan, Theorems 1.1, 5.1 and Proposition 6.2](https://hexagonmath.org/pdf/2612.05414v1#page=11) [2026-12-21 L375–390](../reports/arxiv-scan-2026-12-21-astra63.md#L375-L390)
+source: Hexagon 2612.05414v1 [Ercan, Theorems 1.1, 5.1 and Proposition 6.2](https://hexagonmath.org/pdf/2612.05414v1#page=11) [2026-12-21 L375–390](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L375-L390)
 found: 2026-12-21
 ---
 

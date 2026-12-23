@@ -6,7 +6,7 @@ kind: bound
 field: Combinatorics
 status: proved
 checked: none
-source: Hexagon 2612.04627v1 [Siyuan Li, Theorem 1 and Lemma 2](https://hexagonmath.org/pdf/2612.04627v1#page=1) [2026-12-20 L269–279](../reports/arxiv-scan-2026-12-20-astra63.md#L269-L279)
+source: Hexagon 2612.04627v1 [Siyuan Li, Theorem 1 and Lemma 2](https://hexagonmath.org/pdf/2612.04627v1#page=1) [2026-12-20 L269–279](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L269-L279)
 found: 2026-12-20
 ---
 

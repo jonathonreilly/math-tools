@@ -6,7 +6,7 @@ kind: comparison
 field: Information theory
 status: proved
 checked: Dec 18 scan derived (1)–(3), reflection transfer and parity control
-source: [2026-12-18 L111–150](../reports/arxiv-scan-2026-12-18-astra63.md#L111-L150)
+source: [2026-12-18 L111–150](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L111-L150)
 found: 2026-12-18
 ---
 

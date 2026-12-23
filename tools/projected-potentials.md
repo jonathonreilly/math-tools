@@ -26,5 +26,5 @@ ARGUED. A relaxation may admit too many fictitious edges. At an unfinished path 
 
 ## Tried on
 
-- Yang–Mills (2026-12-22). ARGUED, open. Try an adjacent-block potential on [the conditional recursion (6)](../work/trace-test.md). Test different relative orientations with equal individual traces first. A projected bound must cover every compatible orientation. For log sums, include multiplicities and entropy before applying a path bound.
+- Yang–Mills (2026-12-22). ARGUED, open. Try an adjacent-block potential on [the conditional recursion (6)](../work/2026-12-22/b05/trace-test.md). Test different relative orientations with equal individual traces first. A projected bound must cover every compatible orientation. For log sums, include multiplicities and entropy before applying a path bound.
 - Optimal sorting networks (2026-12-22). ARGUED, open. Project by prefix output counts and test the bound against distinct shapes with identical counts.

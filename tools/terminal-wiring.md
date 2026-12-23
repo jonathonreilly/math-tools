@@ -6,7 +6,7 @@ kind: bound
 field: Percolation
 status: proved
 checked: none
-source: Hexagon 2612.05140v1 [Ian D’Ambrosio, Theorem 1 and Lemmas 2–3](https://hexagonmath.org/pdf/2612.05140v1#page=5) [2026-12-21 L303–316](../reports/arxiv-scan-2026-12-21-astra63.md#L303-L316)
+source: Hexagon 2612.05140v1 [Ian D’Ambrosio, Theorem 1 and Lemmas 2–3](https://hexagonmath.org/pdf/2612.05140v1#page=5) [2026-12-21 L303–316](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L303-L316)
 found: 2026-12-21
 ---
 

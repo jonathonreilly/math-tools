@@ -6,7 +6,7 @@ kind: comparison
 field: Optimal transport
 status: proved
 checked: none
-source: Hexagon 2612.03692v1 [Ercan, Theorem 6.8, (6.15)–(6.19)](https://hexagonmath.org/pdf/2612.03692v1#page=16) [2026-12-18 L77](../reports/arxiv-scan-2026-12-18-astra63.md#L77)
+source: Hexagon 2612.03692v1 [Ercan, Theorem 6.8, (6.15)–(6.19)](https://hexagonmath.org/pdf/2612.03692v1#page=16) [2026-12-18 L77](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L77)
 found: 2026-12-18
 ---
 

@@ -6,7 +6,7 @@ kind: rigidity
 field: Extremal combinatorics
 status: proved
 checked: none
-source: [Sugawara's 21 December manuscript](https://github.com/sugarwater1967/johnson-graph-sharp-stability/blob/bc375fa3802241999a3f58ed34c2842b8ec4f762/main.tex) Theorem 1 and §§2–5, Hexagon 2612.05332v1 [Hexagon record](https://hexagonmath.org/2612.05332v1) [2026-12-21 L466](../reports/arxiv-scan-2026-12-21-astra63.md#L466)
+source: [Sugawara's 21 December manuscript](https://github.com/sugarwater1967/johnson-graph-sharp-stability/blob/bc375fa3802241999a3f58ed34c2842b8ec4f762/main.tex) Theorem 1 and §§2–5, Hexagon 2612.05332v1 [Hexagon record](https://hexagonmath.org/2612.05332v1) [2026-12-21 L466](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L466)
 found: 2026-12-21
 ---
 

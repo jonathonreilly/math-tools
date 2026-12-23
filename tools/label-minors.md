@@ -6,7 +6,7 @@ kind: bound
 field: Information theory
 status: proved
 checked: Scan author checked equality for the periodic binary chain
-source: [2026-12-21 L443–457](../reports/arxiv-scan-2026-12-21-astra63.md#L443-L457)
+source: [2026-12-21 L443–457](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L443-L457)
 found: 2026-12-21
 ---
 

@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Statistical mechanics
 status: proved
 checked: Dec 11–12 scans note a Bernstein certificate without Lean verification
-source: [arXiv 2612.15911](https://arxiv.org/abs/2612.15911) §§3–5 Lemma 3, [2026-12-11 L19–23](../reports/arxiv-scan-2026-12-11-luna.md#L19-L23)
+source: [arXiv 2612.15911](https://arxiv.org/abs/2612.15911) §§3–5 Lemma 3, [2026-12-11 L19–23](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-11-luna.md#L19-L23)
 found: 2026-12-11
 ---
 

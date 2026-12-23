@@ -6,7 +6,7 @@ kind: construction
 field: Four-manifold topology
 status: conditional
 checked: none
-source: [M8:39–52](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/build/main.tex#L39-L52) and [M1:38–50](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/build/main.tex#L38-L50), [Methods L282–288](../reports/openai-dec-methods-astra63.md#L282-L288) (X-head 242–287, K-introduction 191–234)
+source: [M8:39–52](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/build/main.tex#L39-L52) and [M1:38–50](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/build/main.tex#L38-L50), [Methods L282–288](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L282-L288) (X-head 242–287, K-introduction 191–234)
 found: 2026-12-19
 ---
 

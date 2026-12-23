@@ -6,7 +6,7 @@ kind: counting
 field: Arithmetic geometry
 status: proved
 checked: 2511 spot-checked both M2 passages
-source: [M2:316–361](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/build/main.tex#L316-L361) and [M2:471–508](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/build/main.tex#L471-L508), [Methods L210–216](../reports/openai-dec-methods-astra63.md#L210-L216), [check C303–319](../reports/openai-dec-methods-astra63-check.md#L303-L319)
+source: [M2:316–361](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/build/main.tex#L316-L361) and [M2:471–508](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/build/main.tex#L471-L508), [Methods L210–216](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L210-L216), [check C303–319](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L303-L319)
 found: 2026-12-19
 ---
 

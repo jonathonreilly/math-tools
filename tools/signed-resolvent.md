@@ -6,7 +6,7 @@ kind: bound
 field: Functional analysis
 status: proved
 checked: Scan author checked the adjoint, both equality trials and the cheap-field limit
-source: [2026-12-22 L419–448](../reports/arxiv-scan-2026-12-22-astra63.md#L419-L448)
+source: [2026-12-22 L419–448](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L419-L448)
 found: 2026-12-22
 ---
 

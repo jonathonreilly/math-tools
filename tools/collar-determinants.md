@@ -28,4 +28,4 @@ The scalar theorem is CITED, and I did not reconstruct all FK collar tails or co
 
 ## Tried on
 
-- Yang–Mills (2026-12-22) · ARGUED. Open. On four rectangular Wilson geometries try a common Hilbert–Schmidt tail estimate over a fixed physical interval and isolate the few leading modes separately. A second eigenvalue tending to one with bounded Hilbert–Schmidt norm immediately kills a tail-only proof. See the [trace calculation](../coverage.md#the-four-doublings).
+- Yang–Mills (2026-12-22) · ARGUED. Open. On four rectangular Wilson geometries try a common Hilbert–Schmidt tail estimate over a fixed physical interval and isolate the few leading modes separately. A second eigenvalue tending to one with bounded Hilbert–Schmidt norm immediately kills a tail-only proof. See the [trace calculation](../coverage/2026-12-22.md).

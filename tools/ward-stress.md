@@ -6,7 +6,7 @@ kind: rigidity
 field: Constructive field theory
 status: proved
 checked: none
-source: [arXiv 2612.26637](https://arxiv.org/abs/2612.26637) Thm 1 and Prop 6, [2026-12-16 L17–23](../reports/arxiv-scan-2026-12-16-luna.md#L17-L23)
+source: [arXiv 2612.26637](https://arxiv.org/abs/2612.26637) Thm 1 and Prop 6, [2026-12-16 L17–23](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-16-luna.md#L17-L23)
 found: 2026-12-16
 ---
 

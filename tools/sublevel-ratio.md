@@ -6,7 +6,7 @@ kind: bound
 field: Geometric analysis
 status: proved
 checked: Scan author checked layer-cake exponent. No replay of formal files
-source: [sublevel bounds](https://github.com/tonnestate/YM-001-research/blob/577f0bc70287100bd497bdf9499bd467ef6b0a71/formal/YM001/YM_TONN_SU2BoxVol.lean#L252-L295) [trajectory file](https://github.com/tonnestate/YM-001-research/blob/577f0bc70287100bd497bdf9499bd467ef6b0a71/formal/YM001/YM_TONN_SU2BoxHG.lean#L225-L294) [Tonn's IVT note](https://github.com/tonnestate/YM-001-research/blob/577f0bc70287100bd497bdf9499bd467ef6b0a71/formal/YM001/YM_TONN_IVTTrajectory.lean#L5-L16) [2026-12-19 L471](../reports/arxiv-scan-2026-12-19-astra63.md#L471)
+source: [sublevel bounds](https://github.com/tonnestate/YM-001-research/blob/577f0bc70287100bd497bdf9499bd467ef6b0a71/formal/YM001/YM_TONN_SU2BoxVol.lean#L252-L295) [trajectory file](https://github.com/tonnestate/YM-001-research/blob/577f0bc70287100bd497bdf9499bd467ef6b0a71/formal/YM001/YM_TONN_SU2BoxHG.lean#L225-L294) [Tonn's IVT note](https://github.com/tonnestate/YM-001-research/blob/577f0bc70287100bd497bdf9499bd467ef6b0a71/formal/YM001/YM_TONN_IVTTrajectory.lean#L5-L16) [2026-12-19 L471](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L471)
 found: 2026-12-19
 ---
 

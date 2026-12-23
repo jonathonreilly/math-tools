@@ -6,7 +6,7 @@ kind: comparison
 field: Lattice gauge theory
 status: proved
 checked: Dec 1 scan read the argument, no replay of the reported formalization
-source: [arXiv 2611.38488](https://arxiv.org/abs/2611.38488) §2.2, Thm 2.5 and App E, [2026-12-01 L23–27](../reports/arxiv-scan-2026-12-01-luna.md#L23-L27)
+source: [arXiv 2611.38488](https://arxiv.org/abs/2611.38488) §2.2, Thm 2.5 and App E, [2026-12-01 L23–27](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-01-luna.md#L23-L27)
 found: 2026-12-01
 ---
 

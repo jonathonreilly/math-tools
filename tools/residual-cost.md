@@ -6,7 +6,7 @@ kind: construction
 field: Exact sampling
 status: proved
 checked: none
-source: 2612.31093 [Hongyang Liu, Chunyang Wang, Yitong Yin and Can Zhou, Theorems 1.2 and 3.2](https://arxiv.org/pdf/2612.31093#page=13) [2026-12-21 L391–398](../reports/arxiv-scan-2026-12-21-astra63.md#L391-L398)
+source: 2612.31093 [Hongyang Liu, Chunyang Wang, Yitong Yin and Can Zhou, Theorems 1.2 and 3.2](https://arxiv.org/pdf/2612.31093#page=13) [2026-12-21 L391–398](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L391-L398)
 found: 2026-12-21
 ---
 

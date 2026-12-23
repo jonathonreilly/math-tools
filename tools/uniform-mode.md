@@ -6,7 +6,7 @@ kind: comparison
 field: Statistical mechanics
 status: proved
 checked: none
-source: [arXiv 2612.10503](https://arxiv.org/abs/2612.10503) Prop 2.3, [2026-12-08 L21–23](../reports/arxiv-scan-2026-12-08-luna.md#L21-L23)
+source: [arXiv 2612.10503](https://arxiv.org/abs/2612.10503) Prop 2.3, [2026-12-08 L21–23](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-08-luna.md#L21-L23)
 found: 2026-12-08
 ---
 

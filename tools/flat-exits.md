@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Asymptotic analysis
 status: proved
 checked: 2511 B4–B7 checked implication and examples, Lean checked telescoping only
-source: [Methods L433–444](../reports/openai-dec-methods-astra63.md#L433-L444) and [check C113–119](../reports/openai-dec-methods-astra63-check.md#L113-L119), [check C210–224](../reports/openai-dec-methods-astra63-check.md#L210-L224)
+source: [Methods L433–444](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L433-L444) and [check C113–119](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L113-L119), [check C210–224](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L210-L224)
 found: 2026-12-19
 ---
 

@@ -6,7 +6,7 @@ kind: counting
 field: Probability
 status: proved
 checked: none
-source: 2612.34408 [Junxi Qiu, Theorem 1.1 and Lemma 2.2](https://arxiv.org/pdf/2612.34408#page=5) [2026-12-22 L382–387](../reports/arxiv-scan-2026-12-22-astra63.md#L382-L387)
+source: 2612.34408 [Junxi Qiu, Theorem 1.1 and Lemma 2.2](https://arxiv.org/pdf/2612.34408#page=5) [2026-12-22 L382–387](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L382-L387)
 found: 2026-12-22
 ---
 

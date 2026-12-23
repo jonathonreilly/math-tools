@@ -6,7 +6,7 @@ kind: bound
 field: Harmonic analysis
 status: proved
 checked: Dec 18 scan derived the one-margin variant and Sobolev interpolation
-source: Hexagon 2612.03839v1 [Alexandr Martinevski, Theorem 3.1 and (3)](https://hexagonmath.org/pdf/2612.03839v1) [2026-12-18 L346–400](../reports/arxiv-scan-2026-12-18-astra63.md#L346-L400)
+source: Hexagon 2612.03839v1 [Alexandr Martinevski, Theorem 3.1 and (3)](https://hexagonmath.org/pdf/2612.03839v1) [2026-12-18 L346–400](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L346-L400)
 found: 2026-12-18
 ---
 

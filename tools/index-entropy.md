@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Operator algebras
 status: proved
 checked: none
-source: [arXiv 2612.15001](https://arxiv.org/abs/2612.15001) Thm 3.5, [2026-12-10 L19–26](../reports/arxiv-scan-2026-12-10-luna.md#L19-L26)
+source: [arXiv 2612.15001](https://arxiv.org/abs/2612.15001) Thm 3.5, [2026-12-10 L19–26](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-10-luna.md#L19-L26)
 found: 2026-12-10
 ---
 

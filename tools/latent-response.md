@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Bayesian probability
 status: proved
 checked: Dec 18 scan derived the projected separator variant (6)–(7)
-source: 2612.29319v1 [Syamantak Kumar, Purnamrita Sarkar, Kevin Tian and Yusong Zhu, Proposition 3, (13)–(14), (20)–(21)](https://arxiv.org/html/2612.29319v1) [2026-12-18 L184–222](../reports/arxiv-scan-2026-12-18-astra63.md#L184-L222)
+source: 2612.29319v1 [Syamantak Kumar, Purnamrita Sarkar, Kevin Tian and Yusong Zhu, Proposition 3, (13)–(14), (20)–(21)](https://arxiv.org/html/2612.29319v1) [2026-12-18 L184–222](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L184-L222)
 found: 2026-12-18
 ---
 

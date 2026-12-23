@@ -31,5 +31,5 @@ Many terms individually cheap in different spaces may jointly span everything. A
 
 ## Tried on
 
-- Yang–Mills (2026-12-22) — CHECKED for transfer eigenvalue weights $p_i$ normalized to sum one, $1-\sum p_i^2=2\sum_{i<j}p_ip_j$. The [pressure test](../coverage.md) sums squared areas over **all** pairs. Its optimized cost lies within a factor 16 of this deficit. ARGUED reject any construction that presupposes the unknown vacuum or controls only selected minors. The [whole-slice cutoff](../work/slice-cutoff.md) controls the discarded trace. The low-cost decomposition inside the retained space is open.
+- Yang–Mills (2026-12-22) — CHECKED for transfer eigenvalue weights $p_i$ normalized to sum one, $1-\sum p_i^2=2\sum_{i<j}p_ip_j$. The [pressure test](../coverage/2026-12-22.md) sums squared areas over **all** pairs. Its optimized cost lies within a factor 16 of this deficit. ARGUED reject any construction that presupposes the unknown vacuum or controls only selected minors. The [whole-slice cutoff](../work/2026-12-22/b00/slice-cutoff.md) controls the discarded trace. The low-cost decomposition inside the retained space is open.
 - Simultaneous Pell equations (2026-12-22) — PROVED use in the source to bound the fourth entry before bounding individual recurrence indices.

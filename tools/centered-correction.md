@@ -6,7 +6,7 @@ kind: bound
 field: Probability
 status: proved
 checked: Scan author checked the two-number test, singular Gram formula and correlated signs
-source: [2026-12-21 L417–442](../reports/arxiv-scan-2026-12-21-astra63.md#L417-L442)
+source: [2026-12-21 L417–442](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L417-L442)
 found: 2026-12-21
 ---
 

@@ -6,7 +6,7 @@ kind: bound
 field: Convex analysis
 status: proved
 checked: none
-source: 2612.30976 [Emanuel Milman, Theorem 1, Proposition 2, Lemma 5 and §5](https://arxiv.org/pdf/2612.30976#page=2) [2026-12-21 L204–217](../reports/arxiv-scan-2026-12-21-astra63.md#L204-L217)
+source: 2612.30976 [Emanuel Milman, Theorem 1, Proposition 2, Lemma 5 and §5](https://arxiv.org/pdf/2612.30976#page=2) [2026-12-21 L204–217](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L204-L217)
 found: 2026-12-21
 ---
 

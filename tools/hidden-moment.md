@@ -6,7 +6,7 @@ kind: counterexample
 field: Probability
 status: proved
 checked: Scan author checked positive gauge-invariant comparison and full chi-square
-source: Hexagon 2612.04549v1 [Dave Goel, §2.2 and §3, especially (4)](https://hexagonmath.org/pdf/2612.04549v1#page=7) [2026-12-20 L446–461](../reports/arxiv-scan-2026-12-20-astra63.md#L446-L461)
+source: Hexagon 2612.04549v1 [Dave Goel, §2.2 and §3, especially (4)](https://hexagonmath.org/pdf/2612.04549v1#page=7) [2026-12-20 L446–461](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L446-L461)
 found: 2026-12-20
 ---
 

@@ -6,7 +6,7 @@ kind: bound
 field: Tensor geometry
 status: proved
 checked: 2511 T3 checked the binary counterexample only
-source: [M5:76–97](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L76-L97) and [M5:285–334](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L285-L334), [Methods L168–174](../reports/openai-dec-methods-astra63.md#L168-L174), [check C137–138](../reports/openai-dec-methods-astra63-check.md#L137-L138)
+source: [M5:76–97](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L76-L97) and [M5:285–334](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L285-L334), [Methods L168–174](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L168-L174), [check C137–138](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L137-L138)
 found: 2026-12-19
 ---
 

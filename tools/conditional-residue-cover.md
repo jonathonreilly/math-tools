@@ -29,5 +29,5 @@ ARGUED. An unconditional atom bound for $X_i$ does not suffice. The estimate can
 
 ## Tried on
 
-- Yang–Mills (2026-12-22). CHECKED an [exact sum of conditional affinity losses](../work/trace-test.md) on loop prefixes. ARGUED, open. Try a conditional Peter–Weyl bound on each remaining cut. Reject if the sum of errors grows with the number of boundary links or if averaging uses independent coefficients absent under the Wilson measure.
+- Yang–Mills (2026-12-22). CHECKED an [exact sum of conditional affinity losses](../work/2026-12-22/b05/trace-test.md) on loop prefixes. ARGUED, open. Try a conditional Peter–Weyl bound on each remaining cut. Reject if the sum of errors grows with the number of boundary links or if averaging uses independent coefficients absent under the Wilson measure.
 - Short divisor sums (2026-12-22). PROVED use in §§2–5. Two disjoint families covering more than half each give all residues by addition.

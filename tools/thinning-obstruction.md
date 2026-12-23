@@ -6,7 +6,7 @@ kind: counterexample
 field: Negative dependence
 status: proved
 checked: Dec 18 scan derived the raw SU(2) obstruction conditional on cited Haar and concentration inputs
-source: Hexagon 2612.03701v1 [Eren Ercan, Theorem 20.1](https://hexagonmath.org/pdf/2612.03701v1#page=84) [2026-12-18 L310–331](../reports/arxiv-scan-2026-12-18-astra63.md#L310-L331)
+source: Hexagon 2612.03701v1 [Eren Ercan, Theorem 20.1](https://hexagonmath.org/pdf/2612.03701v1#page=84) [2026-12-18 L310–331](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L310-L331)
 found: 2026-12-18
 ---
 

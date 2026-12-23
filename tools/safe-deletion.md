@@ -6,7 +6,7 @@ kind: concentration
 field: Probability
 status: proved
 checked: Dec 14 scan identifies rational certificates, no kernel check
-source: [arXiv 2612.17934](https://arxiv.org/abs/2612.17934) Lemma 2.3 and Thm 1.1, [2026-12-14 L13–16](../reports/arxiv-scan-2026-12-14-luna.md#L13-L16)
+source: [arXiv 2612.17934](https://arxiv.org/abs/2612.17934) Lemma 2.3 and Thm 1.1, [2026-12-14 L13–16](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-14-luna.md#L13-L16)
 found: 2026-12-14
 ---
 

@@ -6,7 +6,7 @@ kind: computation-to-proof
 field: Formal verification
 status: tested-only
 checked: Reports describe file layout and project counts. No local Lean replay
-source: 2612.32282 [De Loera et al., §3](https://arxiv.org/pdf/2612.32282#page=13) 2612.32601 [Alexander and Petersen, pp. 1–2](https://arxiv.org/pdf/2612.32601#page=1) [the rotor project](https://github.com/Nth-Research-Collective/research/blob/dfa6e75a8e058a08624c706681a2a497bde68a53/projects/lee-yang-rotors/README.md#L9-L28) [2026-12-22 L405–410](../reports/arxiv-scan-2026-12-22-astra63.md#L405-L410)
+source: 2612.32282 [De Loera et al., §3](https://arxiv.org/pdf/2612.32282#page=13) 2612.32601 [Alexander and Petersen, pp. 1–2](https://arxiv.org/pdf/2612.32601#page=1) [the rotor project](https://github.com/Nth-Research-Collective/research/blob/dfa6e75a8e058a08624c706681a2a497bde68a53/projects/lee-yang-rotors/README.md#L9-L28) [2026-12-22 L405–410](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L405-L410)
 found: 2026-12-22
 ---
 

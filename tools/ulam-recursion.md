@@ -6,7 +6,7 @@ kind: computation-to-proof
 field: Random dynamical systems
 status: proved
 checked: none
-source: [arXiv 2612.06793](https://arxiv.org/abs/2612.06793) Thms C–D, §§4–5, [2026-12-07 L27–35](../reports/arxiv-scan-2026-12-07-luna.md#L27-L35)
+source: [arXiv 2612.06793](https://arxiv.org/abs/2612.06793) Thms C–D, §§4–5, [2026-12-07 L27–35](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-07-luna.md#L27-L35)
 found: 2026-12-07
 ---
 

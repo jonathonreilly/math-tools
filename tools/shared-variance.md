@@ -6,7 +6,7 @@ kind: multiscale
 field: Probability
 status: proved
 checked: Scan author checked the shared rare-exterior obstruction
-source: Hexagon 2612.05715v1 [Yan Ru Pei, Proposition 3 and Lemmas 4–5](https://hexagonmath.org/pdf/2612.05715v1#page=6) [2026-12-22 L204–212](../reports/arxiv-scan-2026-12-22-astra63.md#L204-L212)
+source: Hexagon 2612.05715v1 [Yan Ru Pei, Proposition 3 and Lemmas 4–5](https://hexagonmath.org/pdf/2612.05715v1#page=6) [2026-12-22 L204–212](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L204-L212)
 found: 2026-12-22
 ---
 

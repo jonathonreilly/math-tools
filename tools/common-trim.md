@@ -6,7 +6,7 @@ kind: bound
 field: Probability
 status: proved
 checked: Scan author checked rare-energy and parity obstructions
-source: 2612.35427 [Bob Hough, Proposition 25, p. 15](https://arxiv.org/pdf/2612.35427#page=15) 2612.35427 [credits the strategy to a ChatGPT draft](https://arxiv.org/pdf/2612.35427#page=4) [2026-12-22 L358–367](../reports/arxiv-scan-2026-12-22-astra63.md#L358-L367)
+source: 2612.35427 [Bob Hough, Proposition 25, p. 15](https://arxiv.org/pdf/2612.35427#page=15) 2612.35427 [credits the strategy to a ChatGPT draft](https://arxiv.org/pdf/2612.35427#page=4) [2026-12-22 L358–367](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L358-L367)
 found: 2026-12-22
 ---
 

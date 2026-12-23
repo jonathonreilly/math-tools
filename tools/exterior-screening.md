@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Quantum statistical mechanics
 status: proved
 checked: none
-source: Hexagon 2612.05196v1 [His thermalization paper, (1.1) and Theorem 1.1](https://hexagonmath.org/pdf/2612.05196v1#page=2) and §8 [2026-12-21 L476](../reports/arxiv-scan-2026-12-21-astra63.md#L476)
+source: Hexagon 2612.05196v1 [His thermalization paper, (1.1) and Theorem 1.1](https://hexagonmath.org/pdf/2612.05196v1#page=2) and §8 [2026-12-21 L476](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L476)
 found: 2026-12-21
 ---
 

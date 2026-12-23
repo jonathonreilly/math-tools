@@ -6,7 +6,7 @@ kind: local-to-global
 field: Discrete optimal transport
 status: proved
 checked: none
-source: [arXiv 2612.25400](https://arxiv.org/abs/2612.25400) §§3–4 Thm 4.1, [2026-12-16 L23–26](../reports/arxiv-scan-2026-12-16-luna.md#L23-L26)
+source: [arXiv 2612.25400](https://arxiv.org/abs/2612.25400) §§3–4 Thm 4.1, [2026-12-16 L23–26](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-16-luna.md#L23-L26)
 found: 2026-12-16
 ---
 

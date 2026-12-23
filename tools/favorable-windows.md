@@ -6,7 +6,7 @@ kind: multiscale
 field: Spectral theory
 status: conditional
 checked: Scan author derived the ordered-limsup relaxation with all finite sweep and limit assumptions retained
-source: [2026-12-22 L26–40](../reports/arxiv-scan-2026-12-22-astra63.md#L26-L40) [2026-12-22 L464–512](../reports/arxiv-scan-2026-12-22-astra63.md#L464-L512)
+source: [2026-12-22 L26–40](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L26-L40) [2026-12-22 L464–512](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L464-L512)
 found: 2026-12-22
 ---
 

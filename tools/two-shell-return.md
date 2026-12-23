@@ -6,7 +6,7 @@ kind: multiscale
 field: Statistical mechanics
 status: conditional
 checked: none
-source: [Goel's massive Ising preprint](https://doi.org/10.5281/zenodo.25438018) [The two shells](https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/blob/de5346b6d852a691efe39d15ae8434f05f2be5a4/paper/3d_ising_massive_continuum_limit_v1.tex#L3866-L3955) [2026-12-20 L522](../reports/arxiv-scan-2026-12-20-astra63.md#L522)
+source: [Goel's massive Ising preprint](https://doi.org/10.5281/zenodo.25438018) [The two shells](https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/blob/de5346b6d852a691efe39d15ae8434f05f2be5a4/paper/3d_ising_massive_continuum_limit_v1.tex#L3866-L3955) [2026-12-20 L522](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L522)
 found: 2026-12-20
 ---
 

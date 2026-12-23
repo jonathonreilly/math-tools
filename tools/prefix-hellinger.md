@@ -6,7 +6,7 @@ kind: bound
 field: Information theory
 status: proved
 checked: Scan author checked tangent inequalities, swap bound and exceptional budget
-source: [one-sided chain inequality, Wu's notes after Jayram, Theorem 1](https://www.stat.yale.edu/~yw562/teaching/SDS677/chainrule-H2.pdf#page=2) [Lemma F.2](https://openreview.net/pdf?id=sks7x4I8Bh#page=28) [2026-12-20 L84–126](../reports/arxiv-scan-2026-12-20-astra63.md#L84-L126)
+source: [one-sided chain inequality, Wu's notes after Jayram, Theorem 1](https://www.stat.yale.edu/~yw562/teaching/SDS677/chainrule-H2.pdf#page=2) [Lemma F.2](https://openreview.net/pdf?id=sks7x4I8Bh#page=28) [2026-12-20 L84–126](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L84-L126)
 found: 2026-12-20
 ---
 

@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Mathematical physics
 status: conditional
 checked: none
-source: [Relative thermal spectrum](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/relative-thermal.tex) §§1–2, main theorem [2026-12-19 L463](../reports/arxiv-scan-2026-12-19-astra63.md#L463)
+source: [Relative thermal spectrum](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/relative-thermal.tex) §§1–2, main theorem [2026-12-19 L463](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L463)
 found: 2026-12-19
 ---
 

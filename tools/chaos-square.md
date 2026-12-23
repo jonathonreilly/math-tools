@@ -6,7 +6,7 @@ kind: comparison
 field: Gaussian analysis
 status: proved
 checked: Scan author checked a mixed-degree counterexample
-source: Hexagon 2612.04540v1 [Alin Galatan, Theorem 1.2 and Lemma 2.2](https://hexagonmath.org/pdf/2612.04540v1#page=5) [2026-12-20 L427–445](../reports/arxiv-scan-2026-12-20-astra63.md#L427-L445)
+source: Hexagon 2612.04540v1 [Alin Galatan, Theorem 1.2 and Lemma 2.2](https://hexagonmath.org/pdf/2612.04540v1#page=5) [2026-12-20 L427–445](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L427-L445)
 found: 2026-12-20
 ---
 

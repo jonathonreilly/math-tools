@@ -6,7 +6,7 @@ kind: bound
 field: Hilbert space geometry
 status: proved
 checked: Scan author checked by a second two-vector derivation and two binary-chain tests
-source: [2026-12-19 L354–389](../reports/arxiv-scan-2026-12-19-astra63.md#L354-L389)
+source: [2026-12-19 L354–389](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L354-L389)
 found: 2026-12-19
 ---
 

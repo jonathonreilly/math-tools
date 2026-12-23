@@ -6,7 +6,7 @@ kind: bound
 field: Probability
 status: proved
 checked: Scan author derived the Schur form, inverse-free trial and parity counterexample
-source: [C224 decomposition](https://github.com/nihilist-narwhal/yang-mills/blob/c0d05edffe0ab46c50701396e068e312d6e00c9f/codex/research/224-bridge.md) [2026-12-21 L218–251](../reports/arxiv-scan-2026-12-21-astra63.md#L218-L251)
+source: [C224 decomposition](https://github.com/nihilist-narwhal/yang-mills/blob/c0d05edffe0ab46c50701396e068e312d6e00c9f/codex/research/224-bridge.md) [2026-12-21 L218–251](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L218-L251)
 found: 2026-12-21
 ---
 

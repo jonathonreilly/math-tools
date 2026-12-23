@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Hilbert space geometry
 status: proved
 checked: Scan author derived the cumulative bound and checked a frozen-bit obstruction
-source: [C76, (1)–(2)](https://github.com/nihilist-narwhal/yang-mills/blob/aef39e55a4d6a725d340946a6ff68cab27ba8a7d/codex/research/76-all-scales.md) [C59](https://github.com/nihilist-narwhal/yang-mills/blob/aef39e55a4d6a725d340946a6ff68cab27ba8a7d/codex/research/59-shared.md#L13-L83) [2026-12-19 L320–355](../reports/arxiv-scan-2026-12-19-astra63.md#L320-L355)
+source: [C76, (1)–(2)](https://github.com/nihilist-narwhal/yang-mills/blob/aef39e55a4d6a725d340946a6ff68cab27ba8a7d/codex/research/76-all-scales.md) [C59](https://github.com/nihilist-narwhal/yang-mills/blob/aef39e55a4d6a725d340946a6ff68cab27ba8a7d/codex/research/59-shared.md#L13-L83) [2026-12-19 L320–355](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L320-L355)
 found: 2026-12-19
 ---
 

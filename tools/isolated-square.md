@@ -6,7 +6,7 @@ kind: algebraic
 field: Lattice probability
 status: proved
 checked: 2511 rederived SU(2) identity, Lean checked Q8 constants, mask counts and 16 external edges
-source: [Methods L375–387](../reports/openai-dec-methods-astra63.md#L375-L387), [Methods L537–549](../reports/openai-dec-methods-astra63.md#L537-L549) and [check C87–95](../reports/openai-dec-methods-astra63-check.md#L87-L95), [check C371–392](../reports/openai-dec-methods-astra63-check.md#L371-L392)
+source: [Methods L375–387](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L375-L387), [Methods L537–549](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L537-L549) and [check C87–95](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L87-L95), [check C371–392](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L371-L392)
 found: 2026-12-19
 ---
 

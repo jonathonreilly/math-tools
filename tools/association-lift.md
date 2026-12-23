@@ -6,7 +6,7 @@ kind: local-to-global
 field: Probability
 status: proved
 checked: Scan author checked a negatively correlated pair of increasing holonomy events
-source: 2612.31833 [Liu, Shao, Shi, Xu and Zhang, (A.165)–(A.167), pp. 199–202](https://arxiv.org/pdf/2612.31833#page=199) [2026-12-22 L335–344](../reports/arxiv-scan-2026-12-22-astra63.md#L335-L344)
+source: 2612.31833 [Liu, Shao, Shi, Xu and Zhang, (A.165)–(A.167), pp. 199–202](https://arxiv.org/pdf/2612.31833#page=199) [2026-12-22 L335–344](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L335-L344)
 found: 2026-12-22
 ---
 

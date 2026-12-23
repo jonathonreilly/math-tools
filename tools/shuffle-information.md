@@ -6,7 +6,7 @@ kind: bound
 field: Information theory
 status: proved
 checked: Scan author derived shuffle identity, residual price and erasure obstruction
-source: Hexagon 2612.04627v1 [Siyuan Li, Theorem 1 and Lemma 2](https://hexagonmath.org/pdf/2612.04627v1#page=1) [2026-12-20 L280–307](../reports/arxiv-scan-2026-12-20-astra63.md#L280-L307)
+source: Hexagon 2612.04627v1 [Siyuan Li, Theorem 1 and Lemma 2](https://hexagonmath.org/pdf/2612.04627v1#page=1) [2026-12-20 L280–307](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L280-L307)
 found: 2026-12-20
 ---
 

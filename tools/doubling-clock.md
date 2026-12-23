@@ -6,7 +6,7 @@ kind: multiscale
 field: Kinetic equations
 status: claimed
 checked: none
-source: [T8:64–148](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/relativistic-vlasov-maxwell.pdf) and [Methods L404–408](../reports/openai-dec-methods-astra63.md#L404-L408)
+source: [T8:64–148](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/relativistic-vlasov-maxwell.pdf) and [Methods L404–408](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L404-L408)
 found: 2026-12-19
 ---
 

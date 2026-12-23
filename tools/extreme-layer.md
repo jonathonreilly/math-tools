@@ -6,7 +6,7 @@ kind: rigidity
 field: Mathematical physics
 status: proved
 checked: none
-source: 2612.32158 [Z. C. Tu, Theorem 1 and Lemmas 3–6](https://arxiv.org/pdf/2612.32158#page=6) [2026-12-22 L388–393](../reports/arxiv-scan-2026-12-22-astra63.md#L388-L393)
+source: 2612.32158 [Z. C. Tu, Theorem 1 and Lemmas 3–6](https://arxiv.org/pdf/2612.32158#page=6) [2026-12-22 L388–393](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L388-L393)
 found: 2026-12-22
 ---
 

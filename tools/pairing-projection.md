@@ -6,7 +6,7 @@ kind: comparison
 field: Probability
 status: proved
 checked: none
-source: [periodic pairing note E21](https://github.com/nihilist-narwhal/yang-mills/blob/aef39e55a4d6a725d340946a6ff68cab27ba8a7d/E21-pairing.md#L10-L55) [C61](https://github.com/nihilist-narwhal/yang-mills/blob/c657f9a1b0e6b84a777d61052ae30ff227d8ad2e/codex/research/61-bit.md) [C76, (1)–(2)](https://github.com/nihilist-narwhal/yang-mills/blob/aef39e55a4d6a725d340946a6ff68cab27ba8a7d/codex/research/76-all-scales.md) [2026-12-19 L299–320](../reports/arxiv-scan-2026-12-19-astra63.md#L299-L320)
+source: [periodic pairing note E21](https://github.com/nihilist-narwhal/yang-mills/blob/aef39e55a4d6a725d340946a6ff68cab27ba8a7d/E21-pairing.md#L10-L55) [C61](https://github.com/nihilist-narwhal/yang-mills/blob/c657f9a1b0e6b84a777d61052ae30ff227d8ad2e/codex/research/61-bit.md) [C76, (1)–(2)](https://github.com/nihilist-narwhal/yang-mills/blob/aef39e55a4d6a725d340946a6ff68cab27ba8a7d/codex/research/76-all-scales.md) [2026-12-19 L299–320](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L299-L320)
 found: 2026-12-19
 ---
 

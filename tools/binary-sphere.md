@@ -6,7 +6,7 @@ kind: comparison
 field: Harmonic analysis
 status: proved
 checked: Dec 18 scan checked arcsine expansion and linear Gaussian projection
-source: [2026-12-18 L402–437](../reports/arxiv-scan-2026-12-18-astra63.md#L402-L437)
+source: [2026-12-18 L402–437](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L402-L437)
 found: 2026-12-18
 ---
 

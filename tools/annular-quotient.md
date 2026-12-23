@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Spectral theory
 status: conditional
 checked: none
-source: [annular forms](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/annular-forms.tex) §§1–2 and annular test [2026-12-19 L467](../reports/arxiv-scan-2026-12-19-astra63.md#L467)
+source: [annular forms](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/annular-forms.tex) §§1–2 and annular test [2026-12-19 L467](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L467)
 found: 2026-12-19
 ---
 

@@ -6,7 +6,7 @@ kind: bound
 field: Spectral theory
 status: proved
 checked: Scan author checked the vector version. Source count constants were not independently verified
-source: [Lucian Jasper Domeisen's 22 December manuscript, Theorem 2 and §3](https://github.com/lucianjasperdomeisen/beat-lieb/blob/5c946c8e0774473e9f6eb89089029f5b9104500b/work/proof.tex#L55-L69) [commutator argument](https://github.com/lucianjasperdomeisen/beat-lieb/blob/5c946c8e0774473e9f6eb89089029f5b9104500b/work/proof.tex#L373-L391) [short certificate](https://github.com/lucianjasperdomeisen/beat-lieb/blob/5c946c8e0774473e9f6eb89089029f5b9104500b/work/proof.tex#L140-L162) [verification report](https://github.com/lucianjasperdomeisen/beat-lieb/blob/5c946c8e0774473e9f6eb89089029f5b9104500b/work/lean/TRUST_REPORT.md#L1-L15) [2026-12-22 L158–181](../reports/arxiv-scan-2026-12-22-astra63.md#L158-L181)
+source: [Lucian Jasper Domeisen's 22 December manuscript, Theorem 2 and §3](https://github.com/lucianjasperdomeisen/beat-lieb/blob/5c946c8e0774473e9f6eb89089029f5b9104500b/work/proof.tex#L55-L69) [commutator argument](https://github.com/lucianjasperdomeisen/beat-lieb/blob/5c946c8e0774473e9f6eb89089029f5b9104500b/work/proof.tex#L373-L391) [short certificate](https://github.com/lucianjasperdomeisen/beat-lieb/blob/5c946c8e0774473e9f6eb89089029f5b9104500b/work/proof.tex#L140-L162) [verification report](https://github.com/lucianjasperdomeisen/beat-lieb/blob/5c946c8e0774473e9f6eb89089029f5b9104500b/work/lean/TRUST_REPORT.md#L1-L15) [2026-12-22 L158–181](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L158-L181)
 found: 2026-12-22
 ---
 

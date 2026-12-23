@@ -6,7 +6,7 @@ kind: bound
 field: Probability
 status: proved
 checked: Scan author checked opposite Wilson pins. Paper reports a Lean replay for its own claim
-source: Hexagon 2612.04728v1 [Chan Tin Ping, Lemma 1, §§3.1–3.3](https://hexagonmath.org/pdf/2612.04728v1#page=6) [2026-12-20 L234–254](../reports/arxiv-scan-2026-12-20-astra63.md#L234-L254)
+source: Hexagon 2612.04728v1 [Chan Tin Ping, Lemma 1, §§3.1–3.3](https://hexagonmath.org/pdf/2612.04728v1#page=6) [2026-12-20 L234–254](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L234-L254)
 found: 2026-12-20
 ---
 

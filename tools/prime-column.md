@@ -6,7 +6,7 @@ kind: counting
 field: Analytic number theory
 status: proved
 checked: none
-source: [M24:248–305](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex#L248-L305), [Methods L158–162](../reports/openai-dec-methods-astra63.md#L158-L162)
+source: [M24:248–305](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex#L248-L305), [Methods L158–162](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L158-L162)
 found: 2026-12-19
 ---
 

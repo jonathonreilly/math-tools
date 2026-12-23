@@ -6,7 +6,7 @@ kind: counterexample
 field: Estimation theory
 status: proved
 checked: none
-source: 2612.27963v1 [Jose Antonio Lara Benitez, Theorems 1–2 and sections 1.4, 2–3](https://arxiv.org/html/2612.27963v1) [2026-12-18 L275–281](../reports/arxiv-scan-2026-12-18-astra63.md#L275-L281)
+source: 2612.27963v1 [Jose Antonio Lara Benitez, Theorems 1–2 and sections 1.4, 2–3](https://arxiv.org/html/2612.27963v1) [2026-12-18 L275–281](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L275-L281)
 found: 2026-12-18
 ---
 

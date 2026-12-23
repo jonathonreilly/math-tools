@@ -6,7 +6,7 @@ kind: comparison
 field: Transfer operators
 status: proved
 checked: 2511 W17 verified compression and the tail, conditional on the earlier heat bound in the application
-source: [Methods L486–505](../reports/openai-dec-methods-astra63.md#L486-L505) [Methods L527–535](../reports/openai-dec-methods-astra63.md#L527-L535) [check C90–93](../reports/openai-dec-methods-astra63-check.md#L90-L93)
+source: [Methods L486–505](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L486-L505) [Methods L527–535](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L527-L535) [check C90–93](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L90-L93)
 found: 2026-12-19
 ---
 

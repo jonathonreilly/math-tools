@@ -6,7 +6,7 @@ kind: algebraic
 field: Convex geometry
 status: claimed
 checked: 2511 T7 checked the projection counterexample
-source: [T10:1450–1481](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/symmetric-and-general-mahler-conjectures.pdf) and [T10:1711–1781](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/symmetric-and-general-mahler-conjectures.pdf), [Methods L477–485](../reports/openai-dec-methods-astra63.md#L477-L485)
+source: [T10:1450–1481](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/symmetric-and-general-mahler-conjectures.pdf) and [T10:1711–1781](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/symmetric-and-general-mahler-conjectures.pdf), [Methods L477–485](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L477-L485)
 found: 2026-12-19
 ---
 

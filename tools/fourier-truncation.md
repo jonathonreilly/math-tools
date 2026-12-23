@@ -6,7 +6,7 @@ kind: multiscale
 field: Tensor renormalization
 status: tested-only
 checked: Dec 8 scan notes unresolved beta function discrepancy
-source: [arXiv 2612.09847](https://arxiv.org/abs/2612.09847) §§3–6, [2026-12-08 L15–17](../reports/arxiv-scan-2026-12-08-luna.md#L15-L17)
+source: [arXiv 2612.09847](https://arxiv.org/abs/2612.09847) §§3–6, [2026-12-08 L15–17](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-08-luna.md#L15-L17)
 found: 2026-12-08
 ---
 

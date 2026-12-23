@@ -6,7 +6,7 @@ kind: construction
 field: Markov chains
 status: proved
 checked: Scan author checked the joint exponent and compressed projection
-source: [C222 §1](https://github.com/nihilist-narwhal/yang-mills/blob/c0d05edffe0ab46c50701396e068e312d6e00c9f/codex/research/222-axes.md) [C223 §§1–4](https://github.com/nihilist-narwhal/yang-mills/blob/c0d05edffe0ab46c50701396e068e312d6e00c9f/codex/research/223-pole.md) [2026-12-21 L121–130](../reports/arxiv-scan-2026-12-21-astra63.md#L121-L130)
+source: [C222 §1](https://github.com/nihilist-narwhal/yang-mills/blob/c0d05edffe0ab46c50701396e068e312d6e00c9f/codex/research/222-axes.md) [C223 §§1–4](https://github.com/nihilist-narwhal/yang-mills/blob/c0d05edffe0ab46c50701396e068e312d6e00c9f/codex/research/223-pole.md) [2026-12-21 L121–130](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L121-L130)
 found: 2026-12-21
 ---
 

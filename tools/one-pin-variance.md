@@ -6,7 +6,7 @@ kind: bound
 field: Conditional probability
 status: proved
 checked: 2511 W8–W13 rederived at fixed mesh and checked a four-row example
-source: [Methods L338–373](../reports/openai-dec-methods-astra63.md#L338-L373), [Methods L390–396](../reports/openai-dec-methods-astra63.md#L390-L396) and [check C81–87](../reports/openai-dec-methods-astra63-check.md#L81-L87)
+source: [Methods L338–373](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L338-L373), [Methods L390–396](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L390-L396) and [check C81–87](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L81-L87)
 found: 2026-12-19
 ---
 

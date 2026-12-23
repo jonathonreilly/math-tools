@@ -6,7 +6,7 @@ kind: multiscale
 field: Analysis
 status: proved
 checked: Scan author checked endpoint cancellation on the identity channel
-source: 2612.32945 [Li, Ke, Qiu and Zhang, §3.2 and Proposition 6.1](https://arxiv.org/pdf/2612.32945#page=7) [2026-12-22 L323–334](../reports/arxiv-scan-2026-12-22-astra63.md#L323-L334)
+source: 2612.32945 [Li, Ke, Qiu and Zhang, §3.2 and Proposition 6.1](https://arxiv.org/pdf/2612.32945#page=7) [2026-12-22 L323–334](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L323-L334)
 found: 2026-12-22
 ---
 

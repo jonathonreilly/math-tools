@@ -6,7 +6,7 @@ kind: counterexample
 field: Lattice gauge theory
 status: tested-only
 checked: Dec 18 scan checked the rescaling obstruction
-source: 2612.28122 [Tsuneo Suzuki, sections 8–9, especially (8.4)–(8.5)](https://arxiv.org/pdf/2612.28122#page=19) [2026-12-18 L59–61](../reports/arxiv-scan-2026-12-18-astra63.md#L59-L61)
+source: 2612.28122 [Tsuneo Suzuki, sections 8–9, especially (8.4)–(8.5)](https://arxiv.org/pdf/2612.28122#page=19) [2026-12-18 L59–61](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L59-L61)
 found: 2026-12-18
 ---
 

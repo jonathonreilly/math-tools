@@ -28,5 +28,5 @@ ARGUED. The summation costs the square root of the geometric kernel's $\ell^1$ n
 
 ## Tried on
 
-- Yang–Mills (2026-12-22). ARGUED, open. If a signed seam amplitude admits opposite scale powers in dual norms, pair the finer scale with the decaying estimate. Check adjacent shells for a uniform square budget first. See [inequality (7)](../work/trace-test.md) and its failure mode.
+- Yang–Mills (2026-12-22). ARGUED, open. If a signed seam amplitude admits opposite scale powers in dual norms, pair the finer scale with the decaying estimate. Check adjacent shells for a uniform square budget first. See [inequality (7)](../work/2026-12-22/b05/trace-test.md) and its failure mode.
 - Fourier restriction conjecture (2026-12-22). ARGUED, open beyond this setting. Try only where both mixed exponent perturbations remain admissible.

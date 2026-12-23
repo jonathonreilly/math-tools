@@ -6,7 +6,7 @@ kind: counterexample
 field: Mathematical physics
 status: conditional
 checked: Report treats the initial numerical certificate as a hypothesis
-source: [3D SU(2) induction note](https://github.com/altair-veyr/su2-3d-lattice-gap/blob/c002e66efe45540ef6af0d2bca04fd9d9b03d5ea/osare-astra-15/README.md#L85-L107) English statement and finite-volume estimate [2026-12-22 L525](../reports/arxiv-scan-2026-12-22-astra63.md#L525)
+source: [3D SU(2) induction note](https://github.com/altair-veyr/su2-3d-lattice-gap/blob/c002e66efe45540ef6af0d2bca04fd9d9b03d5ea/osare-astra-15/README.md#L85-L107) English statement and finite-volume estimate [2026-12-22 L525](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L525)
 found: 2026-12-22
 ---
 

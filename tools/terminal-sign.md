@@ -22,7 +22,7 @@ Any position tuple missing both final positions contributes zero by the same swa
 
 ## Limits
 
-ARGUED. A prescribed anchor can invalidate translation. With fewer final adjacencies the last four need not all be selected. The [extended proof](../work/suffix-proof.md) gives a different quadratic test for classical occurrences. Only scalar implications are in [Lean](../work/SuffixCheck.lean).
+ARGUED. A prescribed anchor can invalidate translation. With fewer final adjacencies the last four need not all be selected. The [extended proof](../work/2026-12-22/b05/suffix-proof.md) gives a different quadratic test for classical occurrences. Only scalar implications are in [Lean](../work/2026-12-22/b05/SuffixCheck.lean).
 
 ## Tried on
 

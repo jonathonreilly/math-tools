@@ -6,7 +6,7 @@ kind: bound
 field: Random matrices
 status: proved
 checked: Dec 18 scan checked the common-sign obstruction
-source: 2612.28522v1 [Rafał Meller, Theorem 1.1 and section 4, especially Lemma 4.2 and (19)](https://arxiv.org/html/2612.28522v1) [2026-12-18 L240–246](../reports/arxiv-scan-2026-12-18-astra63.md#L240-L246)
+source: 2612.28522v1 [Rafał Meller, Theorem 1.1 and section 4, especially Lemma 4.2 and (19)](https://arxiv.org/html/2612.28522v1) [2026-12-18 L240–246](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L240-L246)
 found: 2026-12-18
 ---
 

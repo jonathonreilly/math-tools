@@ -29,4 +29,4 @@ Only the factor inequality is order-free. The swap needs sign-constant disagreem
 
 ## Tried on
 
-- Yang–Mills (2026-12-22) · CHECKED. The [four slab gluings](../coverage.md#the-four-doublings) give the required ratio via a hyperbolic secant. ARGUED. Open. Keep the entropy remainder and couple gauge orbits. Test a flat holonomy sector. A cost proportional to $D^3$ at fixed physical width kills the estimate.
+- Yang–Mills (2026-12-22) · CHECKED. The [four slab gluings](../coverage/2026-12-22.md) give the required ratio via a hyperbolic secant. ARGUED. Open. Keep the entropy remainder and couple gauge orbits. Test a flat holonomy sector. A cost proportional to $D^3$ at fixed physical width kills the estimate.

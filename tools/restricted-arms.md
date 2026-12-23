@@ -6,7 +6,7 @@ kind: bound
 field: Percolation
 status: proved
 checked: Scan author checked the single-square parity obstruction
-source: Hexagon 2612.04749v1 [Yan Ru Pei, Theorem 1.6, Lemma 3.1 and §4](https://hexagonmath.org/pdf/2612.04749v1#page=10) [2026-12-20 L318–329](../reports/arxiv-scan-2026-12-20-astra63.md#L318-L329)
+source: Hexagon 2612.04749v1 [Yan Ru Pei, Theorem 1.6, Lemma 3.1 and §4](https://hexagonmath.org/pdf/2612.04749v1#page=10) [2026-12-20 L318–329](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L318-L329)
 found: 2026-12-20
 ---
 

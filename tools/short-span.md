@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Spectral theory
 status: proved
 checked: Scan author checked the compressed-degree identity and a varying-mesh binary example
-source: [C222, §2](https://github.com/nihilist-narwhal/yang-mills/blob/c0d05edffe0ab46c50701396e068e312d6e00c9f/codex/research/222-axes.md) [C224, final paragraph](https://github.com/nihilist-narwhal/yang-mills/blob/c0d05edffe0ab46c50701396e068e312d6e00c9f/codex/research/224-bridge.md) [2026-12-21 L70–120](../reports/arxiv-scan-2026-12-21-astra63.md#L70-L120) [2026-12-21 L153–180](../reports/arxiv-scan-2026-12-21-astra63.md#L153-L180)
+source: [C222, §2](https://github.com/nihilist-narwhal/yang-mills/blob/c0d05edffe0ab46c50701396e068e312d6e00c9f/codex/research/222-axes.md) [C224, final paragraph](https://github.com/nihilist-narwhal/yang-mills/blob/c0d05edffe0ab46c50701396e068e312d6e00c9f/codex/research/224-bridge.md) [2026-12-21 L70–120](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L70-L120) [2026-12-21 L153–180](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L153-L180)
 found: 2026-12-21
 ---
 

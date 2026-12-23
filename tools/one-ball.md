@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Probability
 status: conditional
 checked: Scan author checked the mean-square threshold
-source: [Jinbo Zhang, §§3–4 and Appendix A](https://github.com/powerofjinbo/su2-wilson-inequalities/blob/d367744c4048d58e2340927e223a508d4dc94a5d/submission/full_space_su2.tex#L452-L525) [table](https://github.com/powerofjinbo/su2-wilson-inequalities/blob/d367744c4048d58e2340927e223a508d4dc94a5d/submission/full_space_su2.tex#L96-L120) [2026-12-20 L212–223](../reports/arxiv-scan-2026-12-20-astra63.md#L212-L223)
+source: [Jinbo Zhang, §§3–4 and Appendix A](https://github.com/powerofjinbo/su2-wilson-inequalities/blob/d367744c4048d58e2340927e223a508d4dc94a5d/submission/full_space_su2.tex#L452-L525) [table](https://github.com/powerofjinbo/su2-wilson-inequalities/blob/d367744c4048d58e2340927e223a508d4dc94a5d/submission/full_space_su2.tex#L96-L120) [2026-12-20 L212–223](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L212-L223)
 found: 2026-12-20
 ---
 

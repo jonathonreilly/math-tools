@@ -6,7 +6,7 @@ kind: counting
 field: Integrable probability
 status: proved
 checked: Dec 8 scan notes reported formalization only
-source: [arXiv 2612.09921](https://arxiv.org/abs/2612.09921) §2.4 Prop 2.8, [2026-12-08 L19–21](../reports/arxiv-scan-2026-12-08-luna.md#L19-L21)
+source: [arXiv 2612.09921](https://arxiv.org/abs/2612.09921) §2.4 Prop 2.8, [2026-12-08 L19–21](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-08-luna.md#L19-L21)
 found: 2026-12-08
 ---
 

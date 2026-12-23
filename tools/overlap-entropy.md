@@ -6,7 +6,7 @@ kind: local-to-global
 field: Probability
 status: conditional
 checked: none
-source: Hexagon 2612.04548v1 [Dave Goel, §§1.2–2.3, especially Lemma 2.1 and Proposition 2.2](https://hexagonmath.org/pdf/2612.04548v1#page=3) [2026-12-20 L43–52](../reports/arxiv-scan-2026-12-20-astra63.md#L43-L52)
+source: Hexagon 2612.04548v1 [Dave Goel, §§1.2–2.3, especially Lemma 2.1 and Proposition 2.2](https://hexagonmath.org/pdf/2612.04548v1#page=3) [2026-12-20 L43–52](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L43-L52)
 found: 2026-12-20
 ---
 

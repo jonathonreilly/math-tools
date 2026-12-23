@@ -29,5 +29,5 @@ ARGUED. The lower sector premise must hold with all other signs fixed. A low Ray
 
 ## Tried on
 
-- Yang–Mills (2026-12-22). CHECKED a [conditional obstruction](../work/trace-test.md). Even one orthogonal low-energy transfer state can rule out the desired finite-box estimate. Test an electric flux sector on the same periodic box, with multiplicity. No cheap physical flip was established. Local plaquette signs are not conserved Kitaev fluxes.
+- Yang–Mills (2026-12-22). CHECKED a [conditional obstruction](../work/2026-12-22/b05/trace-test.md). Even one orthogonal low-energy transfer state can rule out the desired finite-box estimate. Test an electric flux sector on the same periodic box, with multiplicity. No cheap physical flip was established. Local plaquette signs are not conserved Kitaev fluxes.
 - Spectral gap in quantum spin models (2026-12-22). PROVED source application. Two independent small bonds suffice on a favorable ring. The argument does not yield a gap for a clean model.

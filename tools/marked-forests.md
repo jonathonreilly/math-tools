@@ -6,7 +6,7 @@ kind: counting
 field: Renormalization
 status: proved
 checked: 2511 S2–S6 rederived incidence and Laurent warnings, Lean checked the six orders only
-source: [Methods L306–321](../reports/openai-dec-methods-astra63.md#L306-L321) and [check C121–129](../reports/openai-dec-methods-astra63-check.md#L121-L129), [check C226–233](../reports/openai-dec-methods-astra63-check.md#L226-L233), [check C371–383](../reports/openai-dec-methods-astra63-check.md#L371-L383)
+source: [Methods L306–321](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L306-L321) and [check C121–129](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L121-L129), [check C226–233](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L226-L233), [check C371–383](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L371-L383)
 found: 2026-12-19
 ---
 

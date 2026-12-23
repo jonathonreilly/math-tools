@@ -6,7 +6,7 @@ kind: multiscale
 field: Information theory
 status: proved
 checked: 2511 A1–A5 rederived constants and controls conditional on the cited tail
-source: [Methods L218–244](../reports/openai-dec-methods-astra63.md#L218-L244) and [check C97–107](../reports/openai-dec-methods-astra63-check.md#L97-L107)
+source: [Methods L218–244](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L218-L244) and [check C97–107](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L97-L107)
 found: 2026-12-19
 ---
 

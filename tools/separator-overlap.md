@@ -6,7 +6,7 @@ kind: bound
 field: Information theory
 status: proved
 checked: Scan author derived overlap, truncation and sign examples
-source: [2026-12-20 L53–83](../reports/arxiv-scan-2026-12-20-astra63.md#L53-L83) [2026-12-20 L381–390](../reports/arxiv-scan-2026-12-20-astra63.md#L381-L390)
+source: [2026-12-20 L53–83](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L53-L83) [2026-12-20 L381–390](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L381-L390)
 found: 2026-12-20
 ---
 

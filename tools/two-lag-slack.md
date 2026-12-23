@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Spectral theory
 status: conditional
 checked: Scan author checked directional comparison, singular Gram case and hidden spectator
-source: 2612.30552 [Shabir, Gunara and Faizal, Proposition 3.1](https://arxiv.org/pdf/2612.30552#page=10) 2612.30552 [Lemma G.31](https://arxiv.org/pdf/2612.30552#page=183) 2612.30552 [conditional Theorem 4.3](https://arxiv.org/pdf/2612.30552#page=22) 2612.30552 [Hypothesis 4.2](https://arxiv.org/pdf/2612.30552#page=19) [2026-12-21 L41–69](../reports/arxiv-scan-2026-12-21-astra63.md#L41-L69)
+source: 2612.30552 [Shabir, Gunara and Faizal, Proposition 3.1](https://arxiv.org/pdf/2612.30552#page=10) 2612.30552 [Lemma G.31](https://arxiv.org/pdf/2612.30552#page=183) 2612.30552 [conditional Theorem 4.3](https://arxiv.org/pdf/2612.30552#page=22) 2612.30552 [Hypothesis 4.2](https://arxiv.org/pdf/2612.30552#page=19) [2026-12-21 L41–69](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L41-L69)
 found: 2026-12-21
 ---
 

@@ -6,7 +6,7 @@ kind: comparison
 field: Probability
 status: proved
 checked: none
-source: Hexagon 2612.05164v1 [Pei, Theorem 1 and §§2–4](https://hexagonmath.org/pdf/2612.05164v1#page=3) [2026-12-21 L330–340](../reports/arxiv-scan-2026-12-21-astra63.md#L330-L340)
+source: Hexagon 2612.05164v1 [Pei, Theorem 1 and §§2–4](https://hexagonmath.org/pdf/2612.05164v1#page=3) [2026-12-21 L330–340](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L330-L340)
 found: 2026-12-21
 ---
 

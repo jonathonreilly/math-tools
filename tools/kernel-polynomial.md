@@ -6,7 +6,7 @@ kind: algebraic
 field: Linear algebra
 status: proved
 checked: Scan author checked the separate separator projection cost
-source: Hexagon 2612.04596v1 [Luka Buttigan, Theorem 4, (4.2)–(4.4)](https://hexagonmath.org/pdf/2612.04596v1#page=6) [2026-12-20 L373–390](../reports/arxiv-scan-2026-12-20-astra63.md#L373-L390)
+source: Hexagon 2612.04596v1 [Luka Buttigan, Theorem 4, (4.2)–(4.4)](https://hexagonmath.org/pdf/2612.04596v1#page=6) [2026-12-20 L373–390](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L373-L390)
 found: 2026-12-20
 ---
 

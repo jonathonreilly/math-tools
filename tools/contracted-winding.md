@@ -29,4 +29,4 @@ Subcritical exponential decay is CITED. Arbitrary dependent erasures need a subs
 
 ## Tried on
 
-- Yang–Mills (2026-12-22) · CHECKED by hand. The method worked as a falsifier. A [strip of plaquette comparisons](../work/strip.md) still decodes the matching of two Wilson histories below half independent erasure. Color the errors before using the disjoint erased runs. This avoids assuming independent plaquette defects. Giving the observer the strip therefore spoils a small upper bound on prediction variance. The unaugmented slice estimate stays open.
+- Yang–Mills (2026-12-22) · CHECKED by hand. The method worked as a falsifier. A [strip of plaquette comparisons](../work/2026-12-22/b04/strip.md) still decodes the matching of two Wilson histories below half independent erasure. Color the errors before using the disjoint erased runs. This avoids assuming independent plaquette defects. Giving the observer the strip therefore spoils a small upper bound on prediction variance. The unaugmented slice estimate stays open.

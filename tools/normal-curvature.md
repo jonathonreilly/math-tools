@@ -6,7 +6,7 @@ kind: comparison
 field: Geometric analysis
 status: proved
 checked: Scan author checked explicit link curvature
-source: 2612.33009 [Tang and Wang, Theorems 1.1 and 1.3, (1.12)](https://arxiv.org/pdf/2612.33009#page=3) [2026-12-22 L317–322](../reports/arxiv-scan-2026-12-22-astra63.md#L317-L322)
+source: 2612.33009 [Tang and Wang, Theorems 1.1 and 1.3, (1.12)](https://arxiv.org/pdf/2612.33009#page=3) [2026-12-22 L317–322](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L317-L322)
 found: 2026-12-22
 ---
 

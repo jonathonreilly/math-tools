@@ -6,7 +6,7 @@ kind: comparison
 field: Approximation theory
 status: proved
 checked: Scan author checked propagation to interval-valued Gram tests
-source: Hexagon 2612.04169v1 [Lin Tao, §1 (1.1) and Theorem 1.1](https://hexagonmath.org/pdf/2612.04169v1) [2026-12-19 L438–456](../reports/arxiv-scan-2026-12-19-astra63.md#L438-L456)
+source: Hexagon 2612.04169v1 [Lin Tao, §1 (1.1) and Theorem 1.1](https://hexagonmath.org/pdf/2612.04169v1) [2026-12-19 L438–456](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L438-L456)
 found: 2026-12-19
 ---
 

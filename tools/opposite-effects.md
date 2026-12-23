@@ -6,7 +6,7 @@ kind: bound
 field: Operator theory
 status: proved
 checked: Scan author checked the trace inequality and equality event
-source: [2026-12-19 L209–218](../reports/arxiv-scan-2026-12-19-astra63.md#L209-L218)
+source: [2026-12-19 L209–218](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L209-L218)
 found: 2026-12-19
 ---
 

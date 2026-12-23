@@ -6,7 +6,7 @@ kind: counterexample
 field: Analysis
 status: proved
 checked: Scan author checked the finite-volume four-corner version
-source: Hexagon 2612.05313v1 [Yuanyang Hu, Theorem 1.1, Lemmas 2.2–2.3 and 3.1](https://hexagonmath.org/pdf/2612.05313v1#page=4) [2026-12-21 L363–374](../reports/arxiv-scan-2026-12-21-astra63.md#L363-L374)
+source: Hexagon 2612.05313v1 [Yuanyang Hu, Theorem 1.1, Lemmas 2.2–2.3 and 3.1](https://hexagonmath.org/pdf/2612.05313v1#page=4) [2026-12-21 L363–374](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L363-L374)
 found: 2026-12-21
 ---
 

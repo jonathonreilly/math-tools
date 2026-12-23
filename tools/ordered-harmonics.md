@@ -6,7 +6,7 @@ kind: bound
 field: Probability
 status: proved
 checked: Scan author checked the matrix inequality and a product-sign failure
-source: [2026-12-21 L137–152](../reports/arxiv-scan-2026-12-21-astra63.md#L137-L152) [2026-12-21 L178–180](../reports/arxiv-scan-2026-12-21-astra63.md#L178-L180)
+source: [2026-12-21 L137–152](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L137-L152) [2026-12-21 L178–180](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L178-L180)
 found: 2026-12-21
 ---
 

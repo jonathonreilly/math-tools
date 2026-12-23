@@ -6,7 +6,7 @@ kind: counting
 field: Ergodic theory
 status: proved
 checked: 2511 A6 rederived the count and repaired the endpoint convention
-source: [Methods L40–45](../reports/openai-dec-methods-astra63.md#L40-L45), [check C104–106](../reports/openai-dec-methods-astra63-check.md#L104-L106) and [check C405–412](../reports/openai-dec-methods-astra63-check.md#L405-L412)
+source: [Methods L40–45](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L40-L45), [check C104–106](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L104-L106) and [check C405–412](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L405-L412)
 found: 2026-12-19
 ---
 

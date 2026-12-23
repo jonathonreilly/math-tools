@@ -6,7 +6,7 @@ kind: comparison
 field: Quantum information
 status: proved
 checked: none
-source: 2612.34883 [George, Berta and Tomamichel, Theorem 1.1](https://arxiv.org/pdf/2612.34883#page=6) §1.2.1 (7)–(21) [2026-12-22 L241–243](../reports/arxiv-scan-2026-12-22-astra63.md#L241-L243)
+source: 2612.34883 [George, Berta and Tomamichel, Theorem 1.1](https://arxiv.org/pdf/2612.34883#page=6) §1.2.1 (7)–(21) [2026-12-22 L241–243](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L241-L243)
 found: 2026-12-22
 ---
 

@@ -6,7 +6,7 @@ kind: counterexample
 field: Finite algebra
 status: claimed
 checked: 2511 T7 checked positivity and parity controls
-source: [T4:400–478](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/kaplansky-direct-finiteness-characteristic-two.pdf) and [Methods L465–470](../reports/openai-dec-methods-astra63.md#L465-L470), [check C140–145](../reports/openai-dec-methods-astra63-check.md#L140-L145)
+source: [T4:400–478](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/kaplansky-direct-finiteness-characteristic-two.pdf) and [Methods L465–470](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L465-L470), [check C140–145](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L140-L145)
 found: 2026-12-19
 ---
 

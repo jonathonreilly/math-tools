@@ -6,7 +6,7 @@ kind: counting
 field: Combinatorial topology
 status: proved
 checked: Scan author checked the final Haar integral. Formal checks reported by source only
-source: Hexagon 2612.04204v1 [Toru Tanaka, SU(3) counterexample, Theorems 1.1–1.2, Corollary 1.3 and §§3–6](https://hexagonmath.org/pdf/2612.04204v1) [formal sources](https://github.com/tomato414941/truth-mines/tree/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/YangMills4DSU3Griffiths) [2026-12-19 L230–246](../reports/arxiv-scan-2026-12-19-astra63.md#L230-L246)
+source: Hexagon 2612.04204v1 [Toru Tanaka, SU(3) counterexample, Theorems 1.1–1.2, Corollary 1.3 and §§3–6](https://hexagonmath.org/pdf/2612.04204v1) [formal sources](https://github.com/tomato414941/truth-mines/tree/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/YangMills4DSU3Griffiths) [2026-12-19 L230–246](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L230-L246)
 found: 2026-12-19
 ---
 

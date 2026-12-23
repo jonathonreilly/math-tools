@@ -6,7 +6,7 @@ kind: local-to-global
 field: Statistical mechanics
 status: proved
 checked: Scan author checked the transverse quadratic obstruction
-source: Hexagon 2612.05159v1 [Yan Ru Pei, Theorems 1.1 and 1.3, Lemmas 2.1–2.4, 3.2 and 3.5](https://hexagonmath.org/pdf/2612.05159v1#page=3) [2026-12-21 L252–269](../reports/arxiv-scan-2026-12-21-astra63.md#L252-L269)
+source: Hexagon 2612.05159v1 [Yan Ru Pei, Theorems 1.1 and 1.3, Lemmas 2.1–2.4, 3.2 and 3.5](https://hexagonmath.org/pdf/2612.05159v1#page=3) [2026-12-21 L252–269](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L252-L269)
 found: 2026-12-21
 ---
 

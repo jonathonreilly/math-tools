@@ -6,7 +6,7 @@ kind: bound
 field: Kinetic theory
 status: proved
 checked: none
-source: [arXiv 2612.05077](https://arxiv.org/abs/2612.05077) Def 5.7 and Prop 5.8, [2026-12-04 L23–25](../reports/arxiv-scan-2026-12-04-luna.md#L23-L25)
+source: [arXiv 2612.05077](https://arxiv.org/abs/2612.05077) Def 5.7 and Prop 5.8, [2026-12-04 L23–25](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-04-luna.md#L23-L25)
 found: 2026-12-04
 ---
 

@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Continuum Gibbs processes
 status: proved
 checked: Dec 18 scan flagged the reciprocal threshold typo in v1 Lemma 4.4
-source: 2612.28431v1 [Chan Yoon Jun, Theorems 1.1–1.2, section 2.3 and (2.13)–(2.14)](https://arxiv.org/html/2612.28431v1) [2026-12-18 L153–164](../reports/arxiv-scan-2026-12-18-astra63.md#L153-L164)
+source: 2612.28431v1 [Chan Yoon Jun, Theorems 1.1–1.2, section 2.3 and (2.13)–(2.14)](https://arxiv.org/html/2612.28431v1) [2026-12-18 L153–164](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L153-L164)
 found: 2026-12-18
 ---
 

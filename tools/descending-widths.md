@@ -6,7 +6,7 @@ kind: multiscale
 field: Additive combinatorics
 status: claimed
 checked: 2511 T7 checked the conditional error example
-source: [T7:1201–1245](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/quasipolynomial-arithmetic-progressions.pdf) and [T7:1394–1439](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/quasipolynomial-arithmetic-progressions.pdf), [Methods L471–476](../reports/openai-dec-methods-astra63.md#L471-L476)
+source: [T7:1201–1245](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/quasipolynomial-arithmetic-progressions.pdf) and [T7:1394–1439](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/reasoning_traces/quasipolynomial-arithmetic-progressions.pdf), [Methods L471–476](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L471-L476)
 found: 2026-12-19
 ---
 

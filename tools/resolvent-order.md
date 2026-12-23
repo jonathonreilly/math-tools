@@ -6,7 +6,7 @@ kind: bound
 field: Statistical mechanics
 status: proved
 checked: Scan author checked the spectral atom application. Source reports selected formal targets
-source: 2612.31314 [Jinzheng Li, Yuqi Li, Yidi Qi and Hao-Yu Sun, §§5.2–5.5](https://arxiv.org/pdf/2612.31314#page=35) 2612.31314 [Theorem 6.1](https://arxiv.org/pdf/2612.31314#page=40) [verification repository](https://github.com/DavetheSlayer/3d-ising-formalization-evidence/tree/3c6e9293e33e4cb5f704ebbdc4cbae9515d0adb4) [2026-12-21 L181–203](../reports/arxiv-scan-2026-12-21-astra63.md#L181-L203)
+source: 2612.31314 [Jinzheng Li, Yuqi Li, Yidi Qi and Hao-Yu Sun, §§5.2–5.5](https://arxiv.org/pdf/2612.31314#page=35) 2612.31314 [Theorem 6.1](https://arxiv.org/pdf/2612.31314#page=40) [verification repository](https://github.com/DavetheSlayer/3d-ising-formalization-evidence/tree/3c6e9293e33e4cb5f704ebbdc4cbae9515d0adb4) [2026-12-21 L181–203](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L181-L203)
 found: 2026-12-21
 ---
 

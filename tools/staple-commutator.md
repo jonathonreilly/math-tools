@@ -31,7 +31,7 @@ For a second quaternion with scalar part $y$, let $z$ be the dot product of the 
 \]
 Independence gives $E a\ge9/K^2$.
 
-The commutator law is central by simultaneous conjugation. In an irreducible of dimension $d\ge2$ its averaged matrix is scalar by Schur's lemma. CITED standard SU(2) representation formula. In the symmetric power of degree $d-1$ the monomial basis gives eigenvalues $e^{i(d-1-2j)\phi}$, $0\le j<d$. Group consecutive terms into pairs, using one triple when $d$ is odd. The absolute pair mean is $|\cos\phi|\le1-\sin^2\phi/2$ and the triple mean has magnitude $|1-\tfrac43\sin^2\phi|$ with the same upper bound. Average the normalized character and multiply the independent conditional means. The four scalar steps are checked in [Lean](../work/Checks.lean) as **radialMoment**, **angularSaving**, **characterTriple**, **kickCost**.
+The commutator law is central by simultaneous conjugation. In an irreducible of dimension $d\ge2$ its averaged matrix is scalar by Schur's lemma. CITED standard SU(2) representation formula. In the symmetric power of degree $d-1$ the monomial basis gives eigenvalues $e^{i(d-1-2j)\phi}$, $0\le j<d$. Group consecutive terms into pairs, using one triple when $d$ is odd. The absolute pair mean is $|\cos\phi|\le1-\sin^2\phi/2$ and the triple mean has magnitude $|1-\tfrac43\sin^2\phi|$ with the same upper bound. Average the normalized character and multiply the independent conditional means. The four scalar steps are checked in [Lean](../work/2026-12-22/b10/Checks.lean) as **radialMoment**, **angularSaving**, **characterTriple**, **kickCost**.
 
 ## Limits
 

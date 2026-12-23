@@ -6,7 +6,7 @@ kind: counting
 field: Percolation
 status: proved
 checked: none
-source: Hexagon 2612.05712v1 [Pei, toric-code erasures, Lemmas 3.3 and 4.2](https://hexagonmath.org/pdf/2612.05712v1#page=5) [2026-12-22 L376–381](../reports/arxiv-scan-2026-12-22-astra63.md#L376-L381)
+source: Hexagon 2612.05712v1 [Pei, toric-code erasures, Lemmas 3.3 and 4.2](https://hexagonmath.org/pdf/2612.05712v1#page=5) [2026-12-22 L376–381](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L376-L381)
 found: 2026-12-22
 ---
 

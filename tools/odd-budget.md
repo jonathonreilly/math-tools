@@ -6,7 +6,7 @@ kind: concentration
 field: Gaussian analysis
 status: proved
 checked: Scan author checked parallel cuts on the gauge quotient
-source: Hexagon 2612.04747v1 [Yan Ru Pei, Lemma 4](https://hexagonmath.org/pdf/2612.04747v1#page=3) [2026-12-20 L255–268](../reports/arxiv-scan-2026-12-20-astra63.md#L255-L268)
+source: Hexagon 2612.04747v1 [Yan Ru Pei, Lemma 4](https://hexagonmath.org/pdf/2612.04747v1#page=3) [2026-12-20 L255–268](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L255-L268)
 found: 2026-12-20
 ---
 

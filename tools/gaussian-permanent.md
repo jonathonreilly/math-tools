@@ -6,7 +6,7 @@ kind: algebraic
 field: Random matrices
 status: proved
 checked: none
-source: Hexagon 2612.04775v1 [Tom He, §2.1, (6)–(7)](https://hexagonmath.org/pdf/2612.04775v1#page=3) [2026-12-20 L352–355](../reports/arxiv-scan-2026-12-20-astra63.md#L352-L355)
+source: Hexagon 2612.04775v1 [Tom He, §2.1, (6)–(7)](https://hexagonmath.org/pdf/2612.04775v1#page=3) [2026-12-20 L352–355](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L352-L355)
 found: 2026-12-20
 ---
 

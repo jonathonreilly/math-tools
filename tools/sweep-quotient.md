@@ -6,7 +6,7 @@ kind: algebraic
 field: Low-dimensional topology
 status: proved
 checked: none
-source: [M10:39–55](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/build/main.tex#L39-L55) and [Methods L282–288](../reports/openai-dec-methods-astra63.md#L282-L288) (F-sweep 824–869, 984–998)
+source: [M10:39–55](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/build/main.tex#L39-L55) and [Methods L282–288](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L282-L288) (F-sweep 824–869, 984–998)
 found: 2026-12-19
 ---
 

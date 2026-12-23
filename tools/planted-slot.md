@@ -6,7 +6,7 @@ kind: counterexample
 field: Information theory
 status: proved
 checked: 2511 T5 derived the insertion and compensation identities
-source: [M20:550–673](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-abc-conjecture-December-11-2026/build/main.tex#L550-L673), [Methods L184–200](../reports/openai-dec-methods-astra63.md#L184-L200) and [check C139–142](../reports/openai-dec-methods-astra63-check.md#L139-L142)
+source: [M20:550–673](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-abc-conjecture-December-11-2026/build/main.tex#L550-L673), [Methods L184–200](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L184-L200) and [check C139–142](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L139-L142)
 found: 2026-12-19
 ---
 

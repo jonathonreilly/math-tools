@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Probability
 status: proved
 checked: Scan author derived both bounds and checked the Gaussian sign test by hand
-source: [2026-12-19 L85–108](../reports/arxiv-scan-2026-12-19-astra63.md#L85-L108)
+source: [2026-12-19 L85–108](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L85-L108)
 found: 2026-12-19
 ---
 

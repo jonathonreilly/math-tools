@@ -6,7 +6,7 @@ kind: counting
 field: Arithmetic geometry
 status: proved
 checked: 2510 reconstructs the coefficient, 2511 did not audit BSD
-source: [M12:809–924](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/build/main.tex#L809-L924), [Methods L85–90](../reports/openai-dec-methods-astra63.md#L85-L90)
+source: [M12:809–924](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/build/main.tex#L809-L924), [Methods L85–90](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L85-L90)
 found: 2026-12-19
 ---
 

@@ -6,7 +6,7 @@ kind: bound
 field: Partial differential equations
 status: proved
 checked: Dec 3 scan reports a Lean analytic core without kernel replay
-source: [arXiv 2612.03840](https://arxiv.org/abs/2612.03840) Thm 1.1 and §§2–6, [2026-12-03 L19–23](../reports/arxiv-scan-2026-12-03-luna.md#L19-L23)
+source: [arXiv 2612.03840](https://arxiv.org/abs/2612.03840) Thm 1.1 and §§2–6, [2026-12-03 L19–23](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-03-luna.md#L19-L23)
 found: 2026-12-03
 ---
 

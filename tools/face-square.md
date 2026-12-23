@@ -6,7 +6,7 @@ kind: local-to-global
 field: Markov chains
 status: conditional
 checked: Scan author checked the zero-field two-mode veto. No kernel check of the claimed numeric local gap
-source: [Bo Chen, §§1–6](https://github.com/bochencs/pc141-ym-c1-4d-su2-uniform-mixing-poincare-055/blob/03f3450005a481f00cd7e16c4c9eda6271d48453/mixing.tex#L45-L83) [§3](https://github.com/bochencs/pc141-ym-c1-4d-su2-uniform-mixing-poincare-055/blob/03f3450005a481f00cd7e16c4c9eda6271d48453/mixing.tex#L141-L184) [finite certificate](https://github.com/bochencs/pc141-ym-c1-4d-su2-uniform-mixing-poincare-055/blob/03f3450005a481f00cd7e16c4c9eda6271d48453/mixing.tex#L264-L351) [2026-12-20 L184–197](../reports/arxiv-scan-2026-12-20-astra63.md#L184-L197)
+source: [Bo Chen, §§1–6](https://github.com/bochencs/pc141-ym-c1-4d-su2-uniform-mixing-poincare-055/blob/03f3450005a481f00cd7e16c4c9eda6271d48453/mixing.tex#L45-L83) [§3](https://github.com/bochencs/pc141-ym-c1-4d-su2-uniform-mixing-poincare-055/blob/03f3450005a481f00cd7e16c4c9eda6271d48453/mixing.tex#L141-L184) [finite certificate](https://github.com/bochencs/pc141-ym-c1-4d-su2-uniform-mixing-poincare-055/blob/03f3450005a481f00cd7e16c4c9eda6271d48453/mixing.tex#L264-L351) [2026-12-20 L184–197](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L184-L197)
 found: 2026-12-20
 ---
 

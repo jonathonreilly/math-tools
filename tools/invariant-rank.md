@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Spectral theory
 status: proved
 checked: Scan author checked both norm bounds, the trace tail and the eight-state obstruction
-source: [C170 §§1–2](https://github.com/nihilist-narwhal/yang-mills/blob/0e3da767e7b085119cc94bd7a95fd07c924ae4c7/codex/research/170-collision.md) [C171 §§1–3](https://github.com/nihilist-narwhal/yang-mills/blob/0e3da767e7b085119cc94bd7a95fd07c924ae4c7/codex/research/171-neutral.md) [2026-12-20 L400–426](../reports/arxiv-scan-2026-12-20-astra63.md#L400-L426)
+source: [C170 §§1–2](https://github.com/nihilist-narwhal/yang-mills/blob/0e3da767e7b085119cc94bd7a95fd07c924ae4c7/codex/research/170-collision.md) [C171 §§1–3](https://github.com/nihilist-narwhal/yang-mills/blob/0e3da767e7b085119cc94bd7a95fd07c924ae4c7/codex/research/171-neutral.md) [2026-12-20 L400–426](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L400-L426)
 found: 2026-12-20
 ---
 

@@ -6,7 +6,7 @@ kind: bound
 field: Lattice spectroscopy
 status: tested-only
 checked: Dec 5 scan identifies Monte Carlo inputs only
-source: [arXiv 2612.04614](https://arxiv.org/abs/2612.04614) §§II.1–II.3, [2026-12-05 L17–21](../reports/arxiv-scan-2026-12-05-luna.md#L17-L21)
+source: [arXiv 2612.04614](https://arxiv.org/abs/2612.04614) §§II.1–II.3, [2026-12-05 L17–21](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-05-luna.md#L17-L21)
 found: 2026-12-05
 ---
 

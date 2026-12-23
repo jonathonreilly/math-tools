@@ -6,7 +6,7 @@ kind: bound
 field: Functional analysis
 status: proved
 checked: none
-source: 2612.30314 [Jinshi Fu and Li Gao, Theorems 2.1, 2.2, 2.5 and Proposition 2.4](https://arxiv.org/pdf/2612.30314#page=3) [2026-12-21 L270–281](../reports/arxiv-scan-2026-12-21-astra63.md#L270-L281)
+source: 2612.30314 [Jinshi Fu and Li Gao, Theorems 2.1, 2.2, 2.5 and Proposition 2.4](https://arxiv.org/pdf/2612.30314#page=3) [2026-12-21 L270–281](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L270-L281)
 found: 2026-12-21
 ---
 

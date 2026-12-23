@@ -6,7 +6,7 @@ kind: comparison
 field: Probability
 status: proved
 checked: Scan author checked the conditional midpoint implication
-source: Hexagon 2612.05729v1 [Pei, Lemma 3 and the proof of (1), pp. 2–3](https://hexagonmath.org/pdf/2612.05729v1#page=2) [2026-12-22 L266–274](../reports/arxiv-scan-2026-12-22-astra63.md#L266-L274)
+source: Hexagon 2612.05729v1 [Pei, Lemma 3 and the proof of (1), pp. 2–3](https://hexagonmath.org/pdf/2612.05729v1#page=2) [2026-12-22 L266–274](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L266-L274)
 found: 2026-12-22
 ---
 

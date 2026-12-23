@@ -6,7 +6,7 @@ kind: bound
 field: Information theory
 status: proved
 checked: 2511 W2–W8 verified the finite chain and sign
-source: [Methods L91–145](../reports/openai-dec-methods-astra63.md#L91-L145), [check C77–87](../reports/openai-dec-methods-astra63-check.md#L77-L87)
+source: [Methods L91–145](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L91-L145), [check C77–87](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L77-L87)
 found: 2026-12-19
 ---
 

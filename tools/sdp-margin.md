@@ -6,7 +6,7 @@ kind: computation-to-proof
 field: Semidefinite optimization
 status: proved
 checked: Dec 18 scan derived the zero-margin example, no solver or Lean replay
-source: 2612.27844 [Tianyun Tang and Lek-Heng Lim, sections 1–2, especially (4)](https://arxiv.org/pdf/2612.27844#page=2) [2026-12-18 L291–301](../reports/arxiv-scan-2026-12-18-astra63.md#L291-L301)
+source: 2612.27844 [Tianyun Tang and Lek-Heng Lim, sections 1–2, especially (4)](https://arxiv.org/pdf/2612.27844#page=2) [2026-12-18 L291–301](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L291-L301)
 found: 2026-12-18
 ---
 

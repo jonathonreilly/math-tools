@@ -6,7 +6,7 @@ kind: bound
 field: Probability
 status: proved
 checked: Scan author checked the residual direction and exact sign-chain cost
-source: [2026-12-22 L182–193](../reports/arxiv-scan-2026-12-22-astra63.md#L182-L193)
+source: [2026-12-22 L182–193](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L182-L193)
 found: 2026-12-22
 ---
 

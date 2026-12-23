@@ -28,4 +28,4 @@ ARGUED. Neither intensity-only data nor an unknown exterior is covered. I did no
 
 ## Tried on
 
-- Yang–Mills (2026-12-22). CHECKED by hand. On the upper-bound side, shifting each Wilson boundary exponential to a nonnegative argument makes its Taylor error relative. [The boundary test](../work/wilson-modes.md) spends at most $1/1000$ of the weighted log budget on omitted modes at a degree growing with coupling and log volume. The retained matrix bound is open. A test using only individual loop traces fails on a positive degree-one comparison kernel. That kernel is outside the Wilson family.
+- Yang–Mills (2026-12-22). CHECKED by hand. On the upper-bound side, shifting each Wilson boundary exponential to a nonnegative argument makes its Taylor error relative. [The boundary test](../work/2026-12-22/b05/wilson-modes.md) spends at most $1/1000$ of the weighted log budget on omitted modes at a degree growing with coupling and log volume. The retained matrix bound is open. A test using only individual loop traces fails on a positive degree-one comparison kernel. That kernel is outside the Wilson family.

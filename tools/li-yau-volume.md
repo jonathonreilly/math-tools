@@ -6,7 +6,7 @@ kind: local-to-global
 field: Dirichlet forms
 status: proved
 checked: none
-source: [arXiv 2612.09973](https://arxiv.org/abs/2612.09973) Assumption 1.1 and Thm A, [2026-12-08 L17–19](../reports/arxiv-scan-2026-12-08-luna.md#L17-L19)
+source: [arXiv 2612.09973](https://arxiv.org/abs/2612.09973) Assumption 1.1 and Thm A, [2026-12-08 L17–19](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-08-luna.md#L17-L19)
 found: 2026-12-08
 ---
 

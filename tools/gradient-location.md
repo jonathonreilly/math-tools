@@ -6,7 +6,7 @@ kind: comparison
 field: Probability
 status: proved
 checked: none
-source: Hexagon 2612.05312v1 [Yuichi Yoshida, Theorem 1, Propositions 3–4](https://hexagonmath.org/pdf/2612.05312v1#page=7) [2026-12-21 L131–152](../reports/arxiv-scan-2026-12-21-astra63.md#L131-L152)
+source: Hexagon 2612.05312v1 [Yuichi Yoshida, Theorem 1, Propositions 3–4](https://hexagonmath.org/pdf/2612.05312v1#page=7) [2026-12-21 L131–152](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L131-L152)
 found: 2026-12-21
 ---
 

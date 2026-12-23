@@ -6,7 +6,7 @@ kind: comparison
 field: Gaussian inequalities
 status: proved
 checked: Dec 18 scan tested opposite half-lines
-source: 2612.29273v1 [Thomas A. Courtade, Theorem 1, Corollary 2 and Lemma 6](https://arxiv.org/html/2612.29273v1) [2026-12-18 L226–238](../reports/arxiv-scan-2026-12-18-astra63.md#L226-L238)
+source: 2612.29273v1 [Thomas A. Courtade, Theorem 1, Corollary 2 and Lemma 6](https://arxiv.org/html/2612.29273v1) [2026-12-18 L226–238](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L226-L238)
 found: 2026-12-18
 ---
 

@@ -6,7 +6,7 @@ kind: comparison
 field: Lattice field theory
 status: proved
 checked: 2511 B1–B3 rederived the identity, Lean checked scalar constants and cancellations
-source: [Methods L410–431](../reports/openai-dec-methods-astra63.md#L410-L431), [check C108–115](../reports/openai-dec-methods-astra63-check.md#L108-L115) and [check C371–382](../reports/openai-dec-methods-astra63-check.md#L371-L382)
+source: [Methods L410–431](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L410-L431), [check C108–115](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L108-L115) and [check C371–382](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L371-L382)
 found: 2026-12-19
 ---
 

@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Matroid theory
 status: proved
 checked: Dec 18 scan checked the opposite-means example
-source: 2612.28979v1 [Heng Guo and Giorgos Mousa, Theorem 1.1, section 4 and (4.12)–(4.13)](https://arxiv.org/html/2612.28979v1) [2026-12-18 L248–254](../reports/arxiv-scan-2026-12-18-astra63.md#L248-L254)
+source: 2612.28979v1 [Heng Guo and Giorgos Mousa, Theorem 1.1, section 4 and (4.12)–(4.13)](https://arxiv.org/html/2612.28979v1) [2026-12-18 L248–254](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L248-L254)
 found: 2026-12-18
 ---
 

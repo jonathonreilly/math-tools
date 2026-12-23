@@ -6,7 +6,7 @@ kind: counting
 field: Information theory
 status: proved
 checked: Scan author checked the symmetric-power coefficient and perfect-bit test
-source: 2311.05874 [Paslev and Huleihel, Lemma 1, (67)–(73)](https://arxiv.org/pdf/2311.05874#page=17) [2026-12-20 L356–372](../reports/arxiv-scan-2026-12-20-astra63.md#L356-L372)
+source: 2311.05874 [Paslev and Huleihel, Lemma 1, (67)–(73)](https://arxiv.org/pdf/2311.05874#page=17) [2026-12-20 L356–372](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L356-L372)
 found: 2026-12-20
 ---
 

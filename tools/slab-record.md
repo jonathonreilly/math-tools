@@ -6,7 +6,7 @@ kind: multiscale
 field: Mathematical physics
 status: conditional
 checked: Scan identifies loss of a shared bit as a failed coarsening
-source: [Abdul-Hadi, retained records](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/retained-bridges.tex#L114-L211) [tower and estimate assumptions](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/retained-bridges.tex#L271-L405) [Separator and quantization arguments](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/retained-bridges.tex#L418-L592) [2026-12-19 L149–158](../reports/arxiv-scan-2026-12-19-astra63.md#L149-L158)
+source: [Abdul-Hadi, retained records](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/retained-bridges.tex#L114-L211) [tower and estimate assumptions](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/retained-bridges.tex#L271-L405) [Separator and quantization arguments](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/retained-bridges.tex#L418-L592) [2026-12-19 L149–158](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L149-L158)
 found: 2026-12-19
 ---
 

@@ -6,7 +6,7 @@ kind: multiscale
 field: Gauge probability
 status: proved
 checked: 2511 W2–W5 checked truncation and examples
-source: [Methods L91–119](../reports/openai-dec-methods-astra63.md#L91-L119), [check C77–82](../reports/openai-dec-methods-astra63-check.md#L77-L82)
+source: [Methods L91–119](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L91-L119), [check C77–82](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63-check.md#L77-L82)
 found: 2026-12-19
 ---
 

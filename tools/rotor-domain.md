@@ -6,7 +6,7 @@ kind: algebraic
 field: Statistical mechanics
 status: proved
 checked: Scan author checked the failure of the four-link extension
-source: Hexagon 2612.05780v1 [Ian D'Ambrosio, Theorems 1.1–1.2, 3.1 and 4.1](https://hexagonmath.org/pdf/2612.05780v1#page=4) [frozen definitions and Theorems 1.1–1.2](https://github.com/Nth-Research-Collective/research/blob/dfa6e75a8e058a08624c706681a2a497bde68a53/projects/lee-yang-rotors/lean/LeeYang/Challenge.lean#L142-L166) [2026-12-22 L311–316](../reports/arxiv-scan-2026-12-22-astra63.md#L311-L316)
+source: Hexagon 2612.05780v1 [Ian D'Ambrosio, Theorems 1.1–1.2, 3.1 and 4.1](https://hexagonmath.org/pdf/2612.05780v1#page=4) [frozen definitions and Theorems 1.1–1.2](https://github.com/Nth-Research-Collective/research/blob/dfa6e75a8e058a08624c706681a2a497bde68a53/projects/lee-yang-rotors/lean/LeeYang/Challenge.lean#L142-L166) [2026-12-22 L311–316](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L311-L316)
 found: 2026-12-22
 ---
 

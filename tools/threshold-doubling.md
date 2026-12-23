@@ -6,7 +6,7 @@ kind: counting
 field: Spectral theory
 status: proved
 checked: none
-source: 2612.28882v1 [Jianping Jiang and Frederik Ravn Klausen, Theorem 1.1, Proposition 4.2 and (31)–(36)](https://arxiv.org/html/2612.28882v1) [2026-12-18 L256–263](../reports/arxiv-scan-2026-12-18-astra63.md#L256-L263)
+source: 2612.28882v1 [Jianping Jiang and Frederik Ravn Klausen, Theorem 1.1, Proposition 4.2 and (31)–(36)](https://arxiv.org/html/2612.28882v1) [2026-12-18 L256–263](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L256-L263)
 found: 2026-12-18
 ---
 

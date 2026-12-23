@@ -6,7 +6,7 @@ kind: construction
 field: Representation theory
 status: proved
 checked: Scan author checked SU(2) normalization and inverse cost
-source: Hexagon 2612.04491v1 [Luka Buttigan, Wilson QCD, §II.C (7)–(8), §III and Theorem 3](https://hexagonmath.org/pdf/2612.04491v1) [GL3](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment/blob/31a47c543775/YM4_sketch_500.tex#L2197-L2231) [2026-12-19 L190–208](../reports/arxiv-scan-2026-12-19-astra63.md#L190-L208)
+source: Hexagon 2612.04491v1 [Luka Buttigan, Wilson QCD, §II.C (7)–(8), §III and Theorem 3](https://hexagonmath.org/pdf/2612.04491v1) [GL3](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment/blob/31a47c543775/YM4_sketch_500.tex#L2197-L2231) [2026-12-19 L190–208](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L190-L208)
 found: 2026-12-19
 ---
 

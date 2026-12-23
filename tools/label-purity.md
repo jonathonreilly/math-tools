@@ -6,7 +6,7 @@ kind: bound
 field: Operator theory
 status: proved
 checked: Scan author derived the identity and refinement law. C242 simulation was not rerun
-source: [C242, §§3–5, 22 December UTC](https://github.com/nihilist-narwhal/yang-mills/blob/89789ccddce611f1d4f8fb92f65bbecbbb62f37c/codex/research/242-records.md) [C242's table](https://github.com/nihilist-narwhal/yang-mills/blob/89789ccddce611f1d4f8fb92f65bbecbbb62f37c/codex/research/242-records.md#L21-L32) [C241 bridge](https://github.com/nihilist-narwhal/yang-mills/blob/89789ccddce611f1d4f8fb92f65bbecbbb62f37c/codex/research/241-bridge.md) [2026-12-22 L213–240](../reports/arxiv-scan-2026-12-22-astra63.md#L213-L240)
+source: [C242, §§3–5, 22 December UTC](https://github.com/nihilist-narwhal/yang-mills/blob/89789ccddce611f1d4f8fb92f65bbecbbb62f37c/codex/research/242-records.md) [C242's table](https://github.com/nihilist-narwhal/yang-mills/blob/89789ccddce611f1d4f8fb92f65bbecbbb62f37c/codex/research/242-records.md#L21-L32) [C241 bridge](https://github.com/nihilist-narwhal/yang-mills/blob/89789ccddce611f1d4f8fb92f65bbecbbb62f37c/codex/research/241-bridge.md) [2026-12-22 L213–240](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L213-L240)
 found: 2026-12-22
 ---
 

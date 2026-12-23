@@ -6,7 +6,7 @@ kind: algebraic
 field: Algebraic combinatorics
 status: proved
 checked: Dec 18 scan checked center cancellation
-source: 2612.29378v1 [Hehui Wu and Ningyuan Yang, Theorems 1.2 and 2.4](https://arxiv.org/html/2612.29378v1) [2026-12-18 L303–308](../reports/arxiv-scan-2026-12-18-astra63.md#L303-L308)
+source: 2612.29378v1 [Hehui Wu and Ningyuan Yang, Theorems 1.2 and 2.4](https://arxiv.org/html/2612.29378v1) [2026-12-18 L303–308](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-18-astra63.md#L303-L308)
 found: 2026-12-18
 ---
 

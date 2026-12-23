@@ -6,7 +6,7 @@ kind: comparison
 field: Mathematical physics
 status: proved
 checked: Scan author checked the geometric-correlation example
-source: 2612.29534 [Yunchao Zhang and Nisarga Paul, (3), (6), (7) and End Matter](https://arxiv.org/pdf/2612.29534#page=7) [2026-12-21 L341–350](../reports/arxiv-scan-2026-12-21-astra63.md#L341-L350)
+source: 2612.29534 [Yunchao Zhang and Nisarga Paul, (3), (6), (7) and End Matter](https://arxiv.org/pdf/2612.29534#page=7) [2026-12-21 L341–350](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-21-astra63.md#L341-L350)
 found: 2026-12-21
 ---
 

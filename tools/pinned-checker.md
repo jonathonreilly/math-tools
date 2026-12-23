@@ -6,7 +6,7 @@ kind: computation-to-proof
 field: Formal verification
 status: claimed
 checked: none
-source: Hexagon 2612.04538v1 [Josef Urban, §§3–5, especially Fig. 3](https://hexagonmath.org/pdf/2612.04538v1#page=5) [implementation](https://github.com/JUrban/verified-holtrace) [550 field intervals in Chen §6](https://github.com/bochencs/pc141-ym-c1-4d-su2-uniform-mixing-poincare-055/blob/03f3450005a481f00cd7e16c4c9eda6271d48453/mixing.tex#L264-L289) [2026-12-20 L344–351](../reports/arxiv-scan-2026-12-20-astra63.md#L344-L351)
+source: Hexagon 2612.04538v1 [Josef Urban, §§3–5, especially Fig. 3](https://hexagonmath.org/pdf/2612.04538v1#page=5) [implementation](https://github.com/JUrban/verified-holtrace) [550 field intervals in Chen §6](https://github.com/bochencs/pc141-ym-c1-4d-su2-uniform-mixing-poincare-055/blob/03f3450005a481f00cd7e16c4c9eda6271d48453/mixing.tex#L264-L289) [2026-12-20 L344–351](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L344-L351)
 found: 2026-12-20
 ---
 

@@ -6,7 +6,7 @@ kind: comparison
 field: Geometric analysis
 status: proved
 checked: none
-source: [Physical shells](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/physical-shells.tex#L595-L666) Frame comparison lemma lines 595–666 of manuscript, scan [2026-12-19 L467](../reports/arxiv-scan-2026-12-19-astra63.md#L467)
+source: [Physical shells](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/physical-shells.tex#L595-L666) Frame comparison lemma lines 595–666 of manuscript, scan [2026-12-19 L467](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L467)
 found: 2026-12-19
 ---
 

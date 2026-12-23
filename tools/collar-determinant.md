@@ -6,7 +6,7 @@ kind: counting
 field: Spectral theory
 status: proved
 checked: Scan author checked the homogeneous trace tail
-source: Hexagon 2612.05720v1 [Pei, Proposition 2.1, pp. 3–8](https://hexagonmath.org/pdf/2612.05720v1#page=3) [2026-12-22 L345–357](../reports/arxiv-scan-2026-12-22-astra63.md#L345-L357)
+source: Hexagon 2612.05720v1 [Pei, Proposition 2.1, pp. 3–8](https://hexagonmath.org/pdf/2612.05720v1#page=3) [2026-12-22 L345–357](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-22-astra63.md#L345-L357)
 found: 2026-12-22
 ---
 

@@ -6,7 +6,7 @@ kind: bound
 field: Geometric analysis
 status: proved
 checked: none
-source: [M23:39–68](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/build/main.tex#L39-L68) and [Methods L296–304](../reports/openai-dec-methods-astra63.md#L296-L304) [E-calibration, current and estimate](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/build/E-calibration.tex#L146-L219)
+source: [M23:39–68](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/build/main.tex#L39-L68) and [Methods L296–304](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/openai-dec-methods-astra63.md#L296-L304) [E-calibration, current and estimate](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/build/E-calibration.tex#L146-L219)
 found: 2026-12-19
 ---
 

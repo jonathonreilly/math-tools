@@ -6,7 +6,7 @@ kind: bound
 field: Mathematical physics
 status: conditional
 checked: none
-source: [Circumference](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/circumference.tex) §§1 and transitions, [thermal cone](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/thermal-cone.tex) §1 main bounds [2026-12-19 L464](../reports/arxiv-scan-2026-12-19-astra63.md#L464)
+source: [Circumference](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/circumference.tex) §§1 and transitions, [thermal cone](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/2b6a78ae7c14ed9453af5314aa8ee58ddef250be/paper/thermal-cone.tex) §1 main bounds [2026-12-19 L464](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-19-astra63.md#L464)
 found: 2026-12-19
 ---
 

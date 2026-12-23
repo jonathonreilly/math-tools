@@ -6,7 +6,7 @@ kind: bound
 field: Harmonic analysis
 status: proved
 checked: Scan author checked both truncations and the generating-function alternative
-source: [C164 §§3, 5](https://github.com/nihilist-narwhal/yang-mills/blob/2d9152849d423b6e8b1a22110fe5345db424dfd5/codex/research/164-electric.md#L203-L222) [2026-12-20 L149–183](../reports/arxiv-scan-2026-12-20-astra63.md#L149-L183)
+source: [C164 §§3, 5](https://github.com/nihilist-narwhal/yang-mills/blob/2d9152849d423b6e8b1a22110fe5345db424dfd5/codex/research/164-electric.md#L203-L222) [2026-12-20 L149–183](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-20-astra63.md#L149-L183)
 found: 2026-12-20
 ---
 

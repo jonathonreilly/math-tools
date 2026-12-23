@@ -6,7 +6,7 @@ kind: construction
 field: Statistical computing
 status: tested-only
 checked: Dec 7 scan describes statistical fits
-source: [arXiv 2612.06428](https://arxiv.org/abs/2612.06428) §§2–4, [2026-12-07 L43–49](../reports/arxiv-scan-2026-12-07-luna.md#L43-L49)
+source: [arXiv 2612.06428](https://arxiv.org/abs/2612.06428) §§2–4, [2026-12-07 L43–49](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/prior/arxiv-scan-2026-12-07-luna.md#L43-L49)
 found: 2026-12-07
 ---
 
