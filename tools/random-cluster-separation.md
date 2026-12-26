@@ -1,12 +1,12 @@
 ---
-name: "Separation of two large random clusters by a vertex test"
-does: "Control a rare event on a separator even after conditioning on two distinct large clusters."
-use_when: "Conditioning is neither increasing nor decreasing because a new edge can merge the two witnesses."
-kind: "comparison"
-field: "Percolation"
-status: "proved"
-checked: "Scan author checked the active-colour split, exponent and implication for a midpoint event, without redoing the full field induction."
-source: "Wu and Yang, https://arxiv.org/pdf/2612.37386#page=2, Theorem 1.2 and §§5.1–5.5."
+name: Separation of two large random clusters by a vertex test
+does: Control a rare event on a separator even after conditioning on two distinct large clusters.
+use_when: Conditioning is neither increasing nor decreasing because a new edge can merge the two witnesses.
+kind: comparison
+field: Percolation
+status: proved
+checked: Scan author checked the active-colour split, exponent and implication for a midpoint event, without redoing the full field induction.
+source: Wu and Yang, https://arxiv.org/pdf/2612.37386#page=2, Theorem 1.2 and §§5.1–5.5.
 found: 2026-12-23
 ---
 

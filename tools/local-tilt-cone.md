@@ -1,12 +1,12 @@
 ---
-name: "Clustering from relaxation of a bounded local tilt"
-does: "Combine relaxation and finite propagation into a spatial covariance bound for one observable pair."
-use_when: "A local forcing can be followed under synchronous noise more cheaply than arbitrary initial conditions."
-kind: "decay-and-gaps"
-field: "Constructive field theory"
-status: "proved"
-checked: "Scan author checked the stationary split and balanced the two exponents."
-source: "Peroni and Weber, https://arxiv.org/pdf/2612.37339#page=12, Theorem 1.10(ii), equations (1.23)–(1.26), Lemma 4.11."
+name: Clustering from relaxation of a bounded local tilt
+does: Combine relaxation and finite propagation into a spatial covariance bound for one observable pair.
+use_when: A local forcing can be followed under synchronous noise more cheaply than arbitrary initial conditions.
+kind: decay-and-gaps
+field: Constructive field theory
+status: proved
+checked: Scan author checked the stationary split and balanced the two exponents.
+source: Peroni and Weber, https://arxiv.org/pdf/2612.37339#page=12, Theorem 1.10(ii), equations (1.23)–(1.26), Lemma 4.11.
 found: 2026-12-23
 ---
 

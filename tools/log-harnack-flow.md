@@ -1,12 +1,12 @@
 ---
-name: "Log-Harnack comparison by the linearized flow"
-does: "Bound the directed relative entropy of two transition laws by the time integral of a mean-square tangent estimate."
-use_when: "The reference Gaussian law becomes singular in the limit or worst case curvature diverges."
-kind: "comparison"
-field: "Stochastic quantization"
-status: "proved"
-checked: "Scan author checked the interpolation, time factor and direction in the finite-dimensional statement."
-source: "Peroni and Weber, https://arxiv.org/pdf/2612.37339#page=23, Proposition 3.1, equations (3.2)–(3.6)."
+name: Log-Harnack comparison by the linearized flow
+does: Bound the directed relative entropy of two transition laws by the time integral of a mean-square tangent estimate.
+use_when: The reference Gaussian law becomes singular in the limit or worst case curvature diverges.
+kind: comparison
+field: Stochastic quantization
+status: proved
+checked: Scan author checked the interpolation, time factor and direction in the finite-dimensional statement.
+source: Peroni and Weber, https://arxiv.org/pdf/2612.37339#page=23, Proposition 3.1, equations (3.2)–(3.6).
 found: 2026-12-23
 ---
 

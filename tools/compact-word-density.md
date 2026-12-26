@@ -1,12 +1,12 @@
 ---
-name: "Compact smearing in an unbounded field word"
-does: "Extend cyclicity from Schwartz words to compactly supported words by closing the graph of a single slot."
-use_when: "A product of fields is defined on a common core but continuity is given only for a single field applied to a domain vector."
-kind: "local-to-global"
-field: "Axiomatic quantum field theory"
-status: "conditional"
-checked: "Scan author checked the complex linearity, invariance, adjoints and temperedness in the pinned W1 definition and supplied the hand deduction. No Lean check."
-source: "Lucas and Claude §§3–5, https://github.com/michaelClucas/WightmanToAlgebra/blob/3e6c6824432d4c03dee9b4784f08b34192e94551/BLOCKERS.md#L12-L24 and https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/PublicTheory.lean#L105-L142."
+name: Compact smearing in an unbounded field word
+does: Extend cyclicity from Schwartz words to compactly supported words by closing the graph of a single slot.
+use_when: A product of fields is defined on a common core but continuity is given only for a single field applied to a domain vector.
+kind: local-to-global
+field: Axiomatic quantum field theory
+status: conditional
+checked: Scan author checked the complex linearity, invariance, adjoints and temperedness in the pinned W1 definition and supplied the hand deduction. No Lean check.
+source: Lucas and Claude §§3–5, https://github.com/michaelClucas/WightmanToAlgebra/blob/3e6c6824432d4c03dee9b4784f08b34192e94551/BLOCKERS.md#L12-L24 and https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/PublicTheory.lean#L105-L142.
 found: 2026-12-23
 ---
 

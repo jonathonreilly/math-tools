@@ -1,12 +1,12 @@
 ---
-name: "Slow heat smoothing above a high degree cutoff"
-does: "Exhibit functions with no low chaos but almost no relative heat decay in a prescribed subquadratic norm range."
-use_when: "An argument substitutes an Lp degree estimate below two for orthogonal spectral decay."
-kind: "counterexample"
-field: "Analysis of Boolean functions"
-status: "proved"
-checked: "Scan author checked the variance change, projection cancellation and integration of the generator inequality."
-source: "Heilman and Ivanisvili, https://arxiv.org/pdf/2612.36345#page=3, Theorems 1.1–1.2, Lemma 2.1 and §§3–4."
+name: Slow heat smoothing above a high degree cutoff
+does: Exhibit functions with no low chaos but almost no relative heat decay in a prescribed subquadratic norm range.
+use_when: An argument substitutes an Lp degree estimate below two for orthogonal spectral decay.
+kind: counterexample
+field: Analysis of Boolean functions
+status: proved
+checked: Scan author checked the variance change, projection cancellation and integration of the generator inequality.
+source: Heilman and Ivanisvili, https://arxiv.org/pdf/2612.36345#page=3, Theorems 1.1–1.2, Lemma 2.1 and §§3–4.
 found: 2026-12-23
 ---
 

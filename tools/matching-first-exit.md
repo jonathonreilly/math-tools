@@ -1,12 +1,12 @@
 ---
-name: "First-exit switching for monomer correlations"
-does: "Bound a two-monomer partition ratio by a sum of products across a cut."
-use_when: "A positive doubled ensemble has exactly one alternating continuation through each interior vertex."
-kind: "local-to-global"
-field: "Statistical mechanics"
-status: "proved"
-checked: "Scan author checked the defects, weights, and inverse on the image of the path switch."
-source: "Heeney, Lis, Ryan and Ueltschi, https://arxiv.org/pdf/2612.37706#page=5, Theorem 2.1(b), proof on pp. 13–14."
+name: First-exit switching for monomer correlations
+does: Bound a two-monomer partition ratio by a sum of products across a cut.
+use_when: A positive doubled ensemble has exactly one alternating continuation through each interior vertex.
+kind: local-to-global
+field: Statistical mechanics
+status: proved
+checked: Scan author checked the defects, weights, and inverse on the image of the path switch.
+source: Heeney, Lis, Ryan and Ueltschi, https://arxiv.org/pdf/2612.37706#page=5, Theorem 2.1(b), proof on pp. 13–14.
 found: 2026-12-23
 ---
 

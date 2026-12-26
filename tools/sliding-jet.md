@@ -1,0 +1,27 @@
+---
+name: Sliding the starting point of a flow onto a slice
+does: Turn directional vanishing on a component into a lower bound on isolated intersection length.
+use_when: A transverse slice destroys the flow used in a multiplicity estimate.
+kind: algebraic
+field: Diophantine approximation
+status: proved
+checked: Surjectivity to the truncated local ring and necessity of transversality (Codex, by hand)
+source: https://hexagonmath.org/2612.08081v1 §3 Proposition 3.2 Claim 2 pp. 9–10
+found: 2026-12-26
+---
+
+## Statement
+
+PROVED for the flow $(y,u,X)\mapsto(y,u+t,Xe^t)$. CHECKED local analytic form. In a complex manifold let $W$ and $S$ be smooth near $p$, with complementary tangent spaces there. Let $V$ be a holomorphic vector field with $V(p)\notin T_pW$. Suppose holomorphic $f_j$ satisfy $V^q f_j|_W=0$ near $p$ for $0\le q\le m$. Then $\mathcal O_{S,p}/(f_j|_S)$ surjects onto $\mathbb C[t]/(t^{m+1})$. If the point is isolated its intersection length is at least $m+1$.
+
+## Why it works
+
+Let $\psi$ define $S$ by independent equations and $\phi_t$ be the local flow. Solve $\psi(\phi_t(q(t)))=0$ on $W$ with $q(0)=p$. The implicit function theorem applies since $d\psi|_{T_pW}$ is invertible. Taylor-expand with the starting point held fixed, then substitute $q(t)$. All terms through order $m$ vanish. The arc in $S$ has velocity $V(p)+q'(0)\ne0$. A coordinate vanishing at $p$ thus pulls back to $at+O(t^2)$ with $a\ne0$. Its powers have triangular, invertible jets through degree $m$.
+
+## Limits
+
+If $V$ is tangent, a reduced equation cutting out $W$ may have all directional derivatives zero there but give slice length one. The source combines the local argument with saturated section selection, translated zero loci and a product-formula comparison. I did not check its global constants or full logarithm bound.
+
+## Tried on
+
+- Yang–Mills (2026-12-26) — ARGUED. No direct use seen. Gauge orbits are tangent to invariant level sets, so those derivatives do not supply the required transverse jet.

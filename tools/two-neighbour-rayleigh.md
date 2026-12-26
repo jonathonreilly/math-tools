@@ -1,12 +1,12 @@
 ---
-name: "Two-neighbour Rayleigh test for a reversible chain"
-does: "Turn a heat-bath variance inequality into a sharp exclusion interval for the transfer spectrum."
-use_when: "A decimated stationary chain has a bound on the angles of adjacent conditional projections."
-kind: "decay-and-gaps"
-field: "Markov chains"
-status: "conditional"
-checked: "Scan author derived the implication also for approximate eigenvectors and checked the invariant-sector obstruction."
-source: "Foss, https://github.com/wirkung-research/ym4d-all13/blob/64d401c108761c6111abc75f9bb364caf9726df8/paper/Wirkung_4D_Yang_Mills_Existence_And_Mass_Gap_All13_2026.pdf pp. 16–17, Theorem 4.3(1), extended here."
+name: Two-neighbour Rayleigh test for a reversible chain
+does: Turn a heat-bath variance inequality into a sharp exclusion interval for the transfer spectrum.
+use_when: A decimated stationary chain has a bound on the angles of adjacent conditional projections.
+kind: decay-and-gaps
+field: Markov chains
+status: conditional
+checked: Scan author derived the implication also for approximate eigenvectors and checked the invariant-sector obstruction.
+source: Foss, https://github.com/wirkung-research/ym4d-all13/blob/64d401c108761c6111abc75f9bb364caf9726df8/paper/Wirkung_4D_Yang_Mills_Existence_And_Mass_Gap_All13_2026.pdf pp. 16–17, Theorem 4.3(1), extended here.
 found: 2026-12-23
 ---
 

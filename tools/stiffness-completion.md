@@ -1,12 +1,12 @@
 ---
-name: "Gaussian completion of conditional stiffness"
-does: "Convert a free-energy Hessian upper bound into a variance lower bound on one enlarged current."
-use_when: "Gluing conditionally independent cells leaves a random contact matrix on the separator."
-kind: "comparison"
-field: "Statistical mechanics"
-status: "proved"
-checked: "Scan author derived the general identity by differentiation and total covariance and checked the scaling of the source's square cells."
-source: "Goel, https://github.com/david44hello/paper_one_loop_mass_gap_2d_principal_chiral_models/blob/963aec77aed55fe6f1dec7e6d8babb24d2b82cf4/one_loop_mass_gap_2d_principal_chiral_models_v3.pdf §2.2 (3). Status refers only to the identity."
+name: Gaussian completion of conditional stiffness
+does: Convert a free-energy Hessian upper bound into a variance lower bound on one enlarged current.
+use_when: Gluing conditionally independent cells leaves a random contact matrix on the separator.
+kind: comparison
+field: Statistical mechanics
+status: proved
+checked: Scan author derived the general identity by differentiation and total covariance and checked the scaling of the source's square cells.
+source: Goel, https://github.com/david44hello/paper_one_loop_mass_gap_2d_principal_chiral_models/blob/963aec77aed55fe6f1dec7e6d8babb24d2b82cf4/one_loop_mass_gap_2d_principal_chiral_models_v3.pdf §2.2 (3). Status refers only to the identity.
 found: 2026-12-23
 ---
 

@@ -1,12 +1,12 @@
 ---
-name: "Failure of uniform postselection mixing with stretched tails"
-does: "Construct a fast-decaying quantum interaction whose low-temperature conditional influence stays maximal."
-use_when: "A proof passes from small interaction tails or additive correlations to estimates uniform in all boundary readings."
-kind: "counterexample"
-field: "Quantum statistical mechanics"
-status: "proved"
-checked: "Scan author checked the first-flip amplification and the passage from rare projectors to both mixing obstructions."
-source: "Capel, Alhambra and Pérez-García, https://arxiv.org/pdf/2612.37553#page=5, (12)–(15), Main result 3 and Appendix B."
+name: Failure of uniform postselection mixing with stretched tails
+does: Construct a fast-decaying quantum interaction whose low-temperature conditional influence stays maximal.
+use_when: A proof passes from small interaction tails or additive correlations to estimates uniform in all boundary readings.
+kind: counterexample
+field: Quantum statistical mechanics
+status: proved
+checked: Scan author checked the first-flip amplification and the passage from rare projectors to both mixing obstructions.
+source: Capel, Alhambra and Pérez-García, https://arxiv.org/pdf/2612.37553#page=5, (12)–(15), Main result 3 and Appendix B.
 found: 2026-12-23
 ---
 

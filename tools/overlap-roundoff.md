@@ -1,12 +1,12 @@
 ---
-name: "Absorbing signed overlap roundoff into truncation bounds"
-does: "Merge a polynomial evaluation error and a discarded-state tail into the same one-sided norm budgets."
-use_when: "A signed spin-network or tensor contraction already uses a Cauchy–Schwarz tail allowance."
-kind: "computation-to-proof"
-field: "Validated numerics"
-status: "proved"
-checked: "Scan author checked the polynomial perturbation inequality and the two-coordinate absorption. No numerical certificate was rerun."
-source: "Canli, https://github.com/arhancanli/yang-mills-mass-gap/blob/f81981ce12f300b2d2bbd07cade68eb933ec13e2/seeds/v3/interval/INTERVAL.md §§1–2.4 and 7. Status applies to the error inequality."
+name: Absorbing signed overlap roundoff into truncation bounds
+does: Merge a polynomial evaluation error and a discarded-state tail into the same one-sided norm budgets.
+use_when: A signed spin-network or tensor contraction already uses a Cauchy–Schwarz tail allowance.
+kind: computation-to-proof
+field: Validated numerics
+status: proved
+checked: Scan author checked the polynomial perturbation inequality and the two-coordinate absorption. No numerical certificate was rerun.
+source: Canli, https://github.com/arhancanli/yang-mills-mass-gap/blob/f81981ce12f300b2d2bbd07cade68eb933ec13e2/seeds/v3/interval/INTERVAL.md §§1–2.4 and 7. Status applies to the error inequality.
 found: 2026-12-23
 ---
 

@@ -1,12 +1,12 @@
 ---
-name: "Shifted Helmholtz weights for the Knabe criterion"
-does: "Turn a uniform open-box gap above an explicit inverse-square threshold into a periodic gap."
-use_when: "A frustration-free Hamiltonian is a sum of bond projections with disjoint-bond commutation."
-kind: "decay-and-gaps"
-field: "Quantum many-body theory"
-status: "proved"
-checked: "Scan author checked the overlap conditions, difference equation and four-dimensional leading constant. Authors report Lean checks, not rerun here."
-source: "Tan, Zhang and Liao, https://arxiv.org/pdf/2612.35848#page=2, Theorem 2, §IV A and Appendix A."
+name: Shifted Helmholtz weights for the Knabe criterion
+does: Turn a uniform open-box gap above an explicit inverse-square threshold into a periodic gap.
+use_when: A frustration-free Hamiltonian is a sum of bond projections with disjoint-bond commutation.
+kind: decay-and-gaps
+field: Quantum many-body theory
+status: proved
+checked: Scan author checked the overlap conditions, difference equation and four-dimensional leading constant. Authors report Lean checks, not rerun here.
+source: Tan, Zhang and Liao, https://arxiv.org/pdf/2612.35848#page=2, Theorem 2, §IV A and Appendix A.
 found: 2026-12-23
 ---
 

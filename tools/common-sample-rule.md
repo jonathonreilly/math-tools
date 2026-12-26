@@ -1,12 +1,12 @@
 ---
-name: "A common linear rule from small analytic samples"
-does: "Turn a bound for tests small at given nodes into coefficients usable in every Hilbert representation."
-use_when: "Analytic continuation must compare scalar data on different spaces with the same coefficients."
-kind: "comparison"
-field: "Constructive field theory"
-status: "proved"
-checked: "Scan author checked the graph extension and sharpened the coefficient estimate using the dual norm of the finite sample vector."
-source: "Tong, https://hexagonmath.org/pdf/2612.06184v1#page=79, Lemma 12.1 and §12.4."
+name: A common linear rule from small analytic samples
+does: Turn a bound for tests small at given nodes into coefficients usable in every Hilbert representation.
+use_when: Analytic continuation must compare scalar data on different spaces with the same coefficients.
+kind: comparison
+field: Constructive field theory
+status: proved
+checked: Scan author checked the graph extension and sharpened the coefficient estimate using the dual norm of the finite sample vector.
+source: Tong, https://hexagonmath.org/pdf/2612.06184v1#page=79, Lemma 12.1 and §12.4.
 found: 2026-12-23
 ---
 

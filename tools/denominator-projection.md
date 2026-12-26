@@ -1,12 +1,12 @@
 ---
-name: "Weighted projection against a random denominator"
-does: "Upper-bound a normalized second moment by recovering the contribution of selected numerator moments."
-use_when: "Bounding a local partition function by its minimum makes a positive expansion too large."
-kind: "bound"
-field: "Spin glasses"
-status: "proved"
-checked: "Scan author checked the projection argument including the singular Gram case and the Gaussian specialization."
-source: "Pei, https://hexagonmath.org/pdf/2612.06266v1#page=2, Lemma 2 and equations (2)–(4). The arbitrary-probe formulation is a hand deduction."
+name: Weighted projection against a random denominator
+does: Upper-bound a normalized second moment by recovering the contribution of selected numerator moments.
+use_when: Bounding a local partition function by its minimum makes a positive expansion too large.
+kind: bound
+field: Spin glasses
+status: proved
+checked: Scan author checked the projection argument including the singular Gram case and the Gaussian specialization.
+source: Pei, https://hexagonmath.org/pdf/2612.06266v1#page=2, Lemma 2 and equations (2)–(4). The arbitrary-probe formulation is a hand deduction.
 found: 2026-12-23
 ---
 

@@ -1,12 +1,12 @@
 ---
-name: "Invariant Poincaré inequality after Gaussian localization"
-does: "Derive a heat-bath gap on invariant functions from posterior gaps, posterior covariance and an inequality for observed data."
-use_when: "Many modes are symmetry copies and the slow observables of interest are invariant."
-kind: "comparison"
-field: "Markov chains"
-status: "proved"
-checked: "Scan author checked the covariance derivative, conditioning direction and a bandwise version for a single score."
-source: "Bandeira, Chen and Rödder, https://arxiv.org/pdf/2612.35953#page=10, Lemma 2.6 and Proposition 3.11."
+name: Invariant Poincaré inequality after Gaussian localization
+does: Derive a heat-bath gap on invariant functions from posterior gaps, posterior covariance and an inequality for observed data.
+use_when: Many modes are symmetry copies and the slow observables of interest are invariant.
+kind: comparison
+field: Markov chains
+status: proved
+checked: Scan author checked the covariance derivative, conditioning direction and a bandwise version for a single score.
+source: Bandeira, Chen and Rödder, https://arxiv.org/pdf/2612.35953#page=10, Lemma 2.6 and Proposition 3.11.
 found: 2026-12-23
 ---
 

@@ -1,12 +1,12 @@
 ---
-name: "Inverse Laplacian interpolation on a torus"
-does: "Bound a sum of Green energies by a geometric mean of two ordinary norms without a factor of the side length."
-use_when: "Mean-zero local increments are numerous and a spectral-radius bound loses the square of the side."
-kind: "bound"
-field: "Random Schrödinger operators"
-status: "proved"
-checked: "Scan author checked the Fourier normalization, optimizing radius and aggregation by Hölder."
-source: "Yang and Yin, https://arxiv.org/pdf/2612.36895#page=21, Lemma 4.1 and use after (4.47)."
+name: Inverse Laplacian interpolation on a torus
+does: Bound a sum of Green energies by a geometric mean of two ordinary norms without a factor of the side length.
+use_when: Mean-zero local increments are numerous and a spectral-radius bound loses the square of the side.
+kind: bound
+field: Random Schrödinger operators
+status: proved
+checked: Scan author checked the Fourier normalization, optimizing radius and aggregation by Hölder.
+source: Yang and Yin, https://arxiv.org/pdf/2612.36895#page=21, Lemma 4.1 and use after (4.47).
 found: 2026-12-23
 ---
 

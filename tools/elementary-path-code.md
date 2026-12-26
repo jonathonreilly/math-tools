@@ -1,12 +1,12 @@
 ---
-name: "Two parameters for a countable elementary submodel"
-does: "Make every old element individually definable in an elementary extension using one initial point and a path code."
-use_when: "A countable language allows finite-set coding and parameters may be moved to an extension."
-kind: "logic"
-field: "Model theory"
-status: "proved"
-checked: "Scan author checked finite satisfiability and decoding of directed edges with nonunique set codes."
-source: "ChatGPT manuscript in Glazer's release, https://github.com/elliotglazer/astra-6-3-math/blob/b9573a37ff06921524e682c0bf228411b8c83d29/sequential-tightness/manuscript/sequential-tightness.tex#L191-L222, first lemma of §2."
+name: Two parameters for a countable elementary submodel
+does: Make every old element individually definable in an elementary extension using one initial point and a path code.
+use_when: A countable language allows finite-set coding and parameters may be moved to an extension.
+kind: logic
+field: Model theory
+status: proved
+checked: Scan author checked finite satisfiability and decoding of directed edges with nonunique set codes.
+source: ChatGPT manuscript in Glazer's release, https://github.com/elliotglazer/astra-6-3-math/blob/b9573a37ff06921524e682c0bf228411b8c83d29/sequential-tightness/manuscript/sequential-tightness.tex#L191-L222, first lemma of §2.
 found: 2026-12-23
 ---
 

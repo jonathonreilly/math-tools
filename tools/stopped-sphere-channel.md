@@ -1,12 +1,12 @@
 ---
-name: "Posterior drift at the exit of a ball"
-does: "Compare joint mixtures of spherical exponential densities using a stopped Brownian observation of each natural parameter."
-use_when: "Two noisy lists are easy to sample conditionally and hard to couple before the last noise."
-kind: "comparison"
-field: "Probability and statistical mechanics"
-status: "conditional"
-checked: "Scan author derived the formula by likelihood differentiation and checked the unequal-radius correction by conditioning on exit times. No kernel check."
-source: "23 December scan §2, hand transfer of the entropy idea in Peroni and Weber, https://arxiv.org/pdf/2612.37339#page=23, to row 2583 §5.7."
+name: Posterior drift at the exit of a ball
+does: Compare joint mixtures of spherical exponential densities using a stopped Brownian observation of each natural parameter.
+use_when: Two noisy lists are easy to sample conditionally and hard to couple before the last noise.
+kind: comparison
+field: Probability and statistical mechanics
+status: conditional
+checked: Scan author derived the formula by likelihood differentiation and checked the unequal-radius correction by conditioning on exit times. No kernel check.
+source: 23 December scan §2, hand transfer of the entropy idea in Peroni and Weber, https://arxiv.org/pdf/2612.37339#page=23, to row 2583 §5.7.
 found: 2026-12-23
 ---
 

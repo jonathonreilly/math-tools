@@ -1,12 +1,12 @@
 ---
-name: "Vacuum commutator pencil for upper spectral bounds"
-does: "Exclude a proposed lower gap by an infeasible linear matrix inequality on vacuum moments."
-use_when: "The vacuum energy is extensive and separate variational upper bounds do not subtract."
-kind: "decay-and-gaps"
-field: "Hamiltonian lattice gauge theory"
-status: "proved"
-checked: "Scan author checked the sign, the vacuum cancellation and the direction of the inference."
-source: "Guerrieri, Miscioscia and Rastelli, https://arxiv.org/pdf/2612.35624#page=2, equations (1)–(6)."
+name: Vacuum commutator pencil for upper spectral bounds
+does: Exclude a proposed lower gap by an infeasible linear matrix inequality on vacuum moments.
+use_when: The vacuum energy is extensive and separate variational upper bounds do not subtract.
+kind: decay-and-gaps
+field: Hamiltonian lattice gauge theory
+status: proved
+checked: Scan author checked the sign, the vacuum cancellation and the direction of the inference.
+source: Guerrieri, Miscioscia and Rastelli, https://arxiv.org/pdf/2612.35624#page=2, equations (1)–(6).
 found: 2026-12-23
 ---
 
