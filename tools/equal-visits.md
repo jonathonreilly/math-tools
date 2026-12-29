@@ -29,4 +29,4 @@ Needs control of the absolute mass after grouping and of small $p$. The paper ge
 ## Tried on
 
 - Yang–Mills (2026-12-27), CHECKED. Direct transfer failed. At three time intervals the source constructs negative integrated diagram weights using $A=\chi(XY)$, $B=\chi(XY^{-1})$, $C=A+B$. For independent Haar $X,Y$, $E(AB)E(BC)E(CA)=-1/8$. A positive regrouping must survive this test.
-
+- Yang-Mills mass gap (2026-12-29), row 2753, gpt-6.3-astra max, four sessions, author only, not checked. Used as a warning. The cyclic example with negative weight was derived again, and the paths were kept with their colours. That gives a decay bound for charged pairs at the strong end only. Section 12 shows that such bounds do not control neutral states. [Write-up](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/astra63-tools-on-field.md).
