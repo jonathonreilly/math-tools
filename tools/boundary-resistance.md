@@ -25,3 +25,4 @@ Use the trace energy including harmonic extension. Infinite diameter or missing 
 ## Tried on
 
 - Yang–Mills mass gap (2026-12-03): Open. A Royden boundary comparison would need a uniform Wilson trace energy. No such identification was found.
+- Yang-Mills mass gap (2026-12-29), row 2756, gpt-6.3-astra max, four sessions, author only, not checked. Worked out on the Wilson field, one trial. Translated all omission locations together and bounded both the sum of losses and the sum of their squared spatial differences. Outcome: PROVED (170). Dyadic cubes in three spatial dimensions avoid a power loss in the point estimate. The polarized bound still costs the geometric mean of the two diagonal budgets. Numbers in brackets are equations of the [write-up](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/astra63-toolkit-chains.md).

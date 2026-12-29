@@ -29,3 +29,4 @@ On even periodic boxes the local cover survives but each line closes. Setting ev
 ## Tried on
 
 - Yang–Mills (2026-12-26) — **CHECKED, failed for naive torus gauge.** A single nonidentity ordered product around a selected line obstructs it. Keeping one seam per line restores variables and calls for a separate seam estimate. The count alone gives no nonabelian gain.
+- Yang-Mills mass gap (2026-12-29), row 2756, gpt-6.3-astra max, four sessions, author only, not checked. Worked out on the Wilson field, one trial. Counted the legs in a mixed face derivative on the period-two cover. Outcome: FAILED directly, §2. One input on each square leaves six staples in the first derivative. Numbers in brackets are equations of the [write-up](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/astra63-toolkit-chains.md).

@@ -38,3 +38,4 @@ Coinciding traces and the product density are essential to the sign and zero ver
 ## Tried on
 
 - Yang–Mills mass gap (2026-12-22) · ARGUED No direct use seen. A proposed excision of bad fields must first exhibit such a product normal direction and a seam measure matching the actual integration law.
+- Yang-Mills mass gap (2026-12-29), row 2756, gpt-6.3-astra max, four sessions, author only, not checked. Worked out on the Wilson field, one trial. Obtained a weighted inverse estimate and a local divergence lift at the sampled connection. Outcome: PROVED (253)–(254). Four transverse coordinates control the singular set. This inverse acts on adjoint color, and a scalar can survive the contraction. Numbers in brackets are equations of the [write-up](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/astra63-toolkit-chains.md).
