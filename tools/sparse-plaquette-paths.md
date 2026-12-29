@@ -31,4 +31,4 @@ Only a maximum, or a sum with controlled total absolute path weight, is bounded 
 ## Tried on
 
 - Yang–Mills (2026-12-27), ARGUED, open. Use to remove a class of exceptional paths at fixed physical scale. Test conditional closure on two adjacent faces. Passing full holonomies instead of traces fails because the common link can be recovered exactly from either matrix.
-
+- Yang-Mills mass gap (2026-12-29), row 2755, gpt-6.3-astra max, four sessions, author only, not checked. Worked out on the Wilson field, one trial. Replace a test on a fixed axis by a small singular value of four quaternion normals. Integrate the corresponding belts under the squared gradient of an arbitrary slow mode using (1)–(4). Outcome: PROVED even for a root chosen by the gradient and a path chosen by the whole field. Conditional small probabilities by themselves do not justify this change of law. Numbers in brackets are equations of the [write-up](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/astra63-toolkit-new.md).
