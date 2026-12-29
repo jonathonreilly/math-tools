@@ -36,3 +36,4 @@ Bound the second response and use the drift on the first. The source tracks the 
   4\iint (x-y)^2(x+y)e^{s(x+y)}\,d\nu(x)d\nu(y).
   \]
   For \(s\to-\infty\) the positive part is bounded, while two disjoint intervals strictly inside \((-1,0)\) force the negative part to diverge in magnitude. Large positive \(s\) reverses the sign. By continuity and full support of the Gaussian record, both signs have positive probability. A fixed sign convention cannot repair the almost-sure premise. This leaves other observation systems and estimates tolerating rare bad records open.
+- Yang-Mills mass gap (2026-12-29), row 2746, gpt-6.3-astra max, three sessions, author only, not checked. No sign for single entries and no sharp row bound is available after conditioning on the walls. [Write-up](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/astra63-gln-method.md).

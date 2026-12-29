@@ -27,3 +27,4 @@ The cancellation must hold for every normalization that keeps the window bounded
 ## Tried on
 
 - Yang-Mills mass gap (2026-12-29): for $Z(R)=R^8S(2R)$ with $S$ decreasing, $Z\ge2^{-8}Z(R)$ on $[R/2,R]$, so spikes are never isolated. So window averages that tend to zero give $Z\to0$ at every scale. A record scale of $Z$ is a natural place to run the two starts of the lane's plan 2740, because all other scales are bounded there by the record. Outcome: untested.
+- Yang-Mills mass gap (2026-12-29, after the entry above), row 2746, gpt-6.3-astra max, three sessions, author only, not checked. Not used by this run. [Write-up](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/astra63-gln-method.md).

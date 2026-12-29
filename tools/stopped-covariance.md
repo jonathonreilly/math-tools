@@ -25,3 +25,4 @@ Use the planted observation law. In the scalar model at mass $1/D$ a Dirichlet s
 ## Tried on
 
 - Yang–Mills mass gap (2026-12-19): Open. Observe two opposite endpoint sums at independent uniform precisions on $[0,\beta]$, then reveal all others by Brownian channels. Terminal likelihood cancels the raw coupling. With $N=12D(2D)^3$ the cited mark bound multiplies the right side by $\beta$ to control $\sqrt h$. A sublog budget is suspect.
+- Yang-Mills mass gap (2026-12-29), row 2746, gpt-6.3-astra max, three sessions, author only, not checked. Same outcome as for invariant-localization: the uniform order-$\beta$ budget for the whole force is false on the Wilson law. Rare reports would have to be bounded with the weight of the response. [Write-up](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/astra63-gln-method.md).

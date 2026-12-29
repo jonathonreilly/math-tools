@@ -25,3 +25,4 @@ Existence of the largest optimizer needs compactness or completeness. The additi
 ## Tried on
 
 - Yang-Mills mass gap (2026-12-29): the trial of the November proof of the Riemann hypothesis stopped because the problem has no whole number to win a sign from (lane, gap-rh-tools-transfer-fable.md). Here no whole number is used, so that reason does not apply. The first question is which object of the lattice theory has a modular size and a supermodular degree; an entropy of regions is submodular and is one candidate. Outcome: open, FINISH row 2746.
+- Yang-Mills mass gap (2026-12-29, after the entry above), row 2746, gpt-6.3-astra max, three sessions, author only, not checked. Not used by this run. [Write-up](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/astra63-gln-method.md).

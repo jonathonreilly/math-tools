@@ -25,3 +25,4 @@ The doubling comparison runs against concavity, so it is a rigidity statement an
 ## Tried on
 
 - Yang-Mills mass gap (2026-12-29): $-\log S(t)$ is concave in $t$ and its slope decreases to the lowest energy. If the slope at $2t$ is at least the slope at $t$ minus $\varepsilon_t$, and $\sum_k\varepsilon_{2^kt}$ is smaller than the slope at $t$, there is a gap. The one-box theorem of the lane is of this type. Free light has slope $8/t$, so $\varepsilon_t=4/t$ and the sum equals $8/t$: it fails exactly at the border. Outcome: open.
+- Yang-Mills mass gap (2026-12-29, after the entry above), row 2746, gpt-6.3-astra max, three sessions, author only, not checked. Read, not used by this run. A second run (row 2747) is still working on this idea. [Write-up](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/astra63-gln-method.md).

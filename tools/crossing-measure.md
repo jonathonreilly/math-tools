@@ -27,3 +27,4 @@ Independence of the background is a strong hypothesis. For an interacting field 
 ## Tried on
 
 - Yang-Mills mass gap (2026-12-29): the second difference of the free energy in two separated sources is a connected correlation. Reflection positivity gives a positive measure already, and dependence on the background is the interaction itself. Outcome: untested, low priority.
+- Yang-Mills mass gap (2026-12-29, after the entry above), row 2746, gpt-6.3-astra max, three sessions, author only, not checked. Read as the place where the source gets its sign. No counterpart was found: the field supplies positivity of the pair by reflection, which light has too. [Write-up](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/astra63-gln-method.md).

@@ -35,3 +35,4 @@ A global contour gap and a bound on total band trace are inputs. Uniformity fail
 ## Tried on
 
 - SU(2) Yang–Mills (2026-12-28) — ARGUED, open. Test a character truncation of one fixed physical slab. The Wilson weight has unbounded representation support. For a weighted resolvent expansion first bound the discarded jumps in a weighted norm with constants independent of mesh. Reject if that norm diverges or if the starting band trace already costs the desired estimate.
+- Yang-Mills mass gap (2026-12-29), row 2746, gpt-6.3-astra max, three sessions, author only, not checked. A cutoff in space controls the regularized response with no factor of the area. Without the regularization the inverse moment of the source is unbounded. [Write-up](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/astra63-gln-method.md).

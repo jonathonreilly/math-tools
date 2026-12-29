@@ -25,3 +25,4 @@ The fixed posterior need not share the symmetry. Physical sectors projected away
 ## Tried on
 
 - Yang–Mills mass gap (2026-12-23). Open. For a slab score $Y$ and update generator $\Lambda$, test only the regression of $Y-\Lambda U$ on noisy block data and the posterior variance of the spectral band at frequency $a$. A posterior gap only of order $a$ gives no small factor on the hidden residual.
+- Yang-Mills mass gap (2026-12-29), row 2746, gpt-6.3-astra max, three sessions, author only, not checked. A covariance budget in the relevant directions would control the growth. The uniform version of order $\beta$ is false for the Wilson law: at rare reports detours of three links give order $\beta^2$. [Write-up](https://github.com/jonathonreilly/qubit-lattice-axiom-framework/blob/claude/ym4d-hard-route/.claude/science/physics-loops/ym4d-hard-route-20261030/library/astra63-gln-method.md).
