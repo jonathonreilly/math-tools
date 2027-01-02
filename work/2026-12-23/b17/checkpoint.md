@@ -1,0 +1,9 @@
+# Batch 17
+
+**Inputs.** Unchanged papers.tsv, 25 versions with counts and SHA-256 digests in sources.log, 3,435-entry index, lane skeleton r1 and obstruction inventory. All 25 papers opened. The source PDFs and extracted pages are in the per-paper folders. The version in the inventory controls each card's page references.
+
+**Recoveries.** Embedded form feeds in paper 186 initially disrupted page boundaries. Re-extraction fixed them. The palette matching proof is in §7.4. The initial ordered-ring proof needed the Std namespace (binder log). The first pass predated the added concentration proof and had a linter warning. The expansion hit the 640 MB setting (memory log). Loading only Init and elaborating sequentially fixed it. For Probe the default rational decision reduction stalled (reduction log). Kernel reduction handled the two examples. The link validator initially read a coefficient formula as a Markdown link (log). The validator now separates math.
+
+**Final checks.** Lean 4.33.1, one job, 640 MB setting, with axiom listings in lean.log and probe-lean.log. All 16 named results passed. Exact state summation is in probe.log. The independent floating-point check in curvature.log is illustrative only. Validation checks all 39 cards against the read-only reader, including the one intended filename overlap. No library rebuild or external publication.
+
+**Next decision.** The uniform Wilson sum remains open. Start with disjoint spatial cycles, where tree gauges remove the angular cost. Check the scalar lower bound before attempting an upper bound for intersecting loops. General reversible kernels already defeat uncentered separation and finite sign observations. Any transfer from such observations needs additional Wilson structure. Paper certificates and the lane's upstream developments were not replayed.

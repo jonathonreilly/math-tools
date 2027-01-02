@@ -1,0 +1,9 @@
+# Reading checkpoint · 2026-12-26
+
+**CHECKED.** All 25 primary PDFs opened and read for proof mechanisms. See manifest.tsv for revisions and SHA-256 values, fetch.log for page counts, and validation.log for the hashes of the two background files, template, index, reader, prior slab card, link bound, problem.pdf and technical companion paper.pdf. All listed manuscripts are version 1 except 2612.35658 version 2. The ledger and all 33 cards passed validation with the read-only library reader. Every local Markdown link checked. Only odd-slab.md shares a library filename. Neither the library nor the lane was changed.
+
+**CITED.** The official problem is saved in statement and the technical tiling companion in 35600. Initial direct paths for both returned 404. The corrected HTTPS paths in coverage.md worked. The web preview was insufficient for the technical companion. No downloaded code ran. Lane skeleton r1 §§0–2 and obstruction inventory G1, G8, G9 and W10 were context. Source software, proofs and numerical pipelines were not replayed.
+
+**CHECKED.** The first limits run failed on a reserved name and an unavailable tactic, both corrected. Current Lean 4.37.1 logs are slab-2.log and limits-4.log, with seven and nine declarations respectively. Prior attempts retained for diagnosis. The final logs are clean. The scalar checks do not establish the analytic inequalities or the Wilson premises.
+
+**ARGUED.** The reading assignment is complete. The open research decision is whether the opposite-slice affinity and variance correction can be controlled jointly on a single calibrated SU(2) family while excluding weak U(1). First try rejection by a coarse affinity upper bound together with a variance upper bound, or the rank obstruction. A positive result needs full-resolution bounds with uniform slack and the separate continuum construction and propagation inputs.
