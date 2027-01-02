@@ -6,7 +6,7 @@ kind: counterexample
 field: Green functions and rational approximation
 status: proved
 checked: CHECKED by Codex on residues, endpoint normalization and minimum node count. No many-body circuit verification.
-source: https://hexagonmath.org/2612.07506v1 — Spectral budget section, sharp separation theorem and rational minimax appendix · [TeX 12](../work/12.txt) lines 368, 530
+source: https://hexagonmath.org/2612.07506v1 — Spectral budget section, sharp separation theorem and rational minimax appendix · TeX 12 lines 368, 530
 found: 2026-12-27
 ---
 

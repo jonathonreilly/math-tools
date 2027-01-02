@@ -41,7 +41,7 @@ CHECKED. The lower bound uses the genuine squared-kernel marginal. The upper bou
 
 The library's independent-boundaries.md centers a logarithm at half period. Its amplitude-prefix.md bounds one-sided ratios. Here the amplitude uses the original full-period slice marginal. Its normalization still needs control.
 
-CHECKED in Lean 4.37.1. [Gram.lean](../work/Gram.lean) and [log](../work/Gram.log) prove the centering identity, the two Gram inequalities, the neutral scalar threshold and the sign-example arithmetic. The expectation interface assumes a normalized positive linear mean on all functions with interchangeable product averages, appropriate to finite spaces. [Budget.lean](../work/Budget.lean) and [log](../work/Budget.log) give the ordered-ring comparison and four-axis arithmetic. Spectral inequalities, the conditional expectation decomposition, continuous integration, logarithms and Wilson inputs are hand arguments or open estimates.
+CHECKED in Lean 4.37.1. [Gram.lean](../work/2026-12-25/b27/Gram.lean) and log prove the centering identity, the two Gram inequalities, the neutral scalar threshold and the sign-example arithmetic. The expectation interface assumes a normalized positive linear mean on all functions with interchangeable product averages, appropriate to finite spaces. [Budget.lean](../work/2026-12-25/b27/Budget.lean) and log give the ordered-ring comparison and four-axis arithmetic. Spectral inequalities, the conditional expectation decomposition, continuous integration, logarithms and Wilson inputs are hand arguments or open estimates.
 
 ## Tried on
 

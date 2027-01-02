@@ -6,7 +6,7 @@ kind: construction
 field: Inverse spectral theory
 status: proved
 checked: CHECKED by Codex on the exclusions, mixed triples and phase sign. Wave-trace recovery of projected jets not checked.
-source: https://hexagonmath.org/2612.07504v1 — Finite reference recovery theorem and coefficient readout section · [TeX 10](../work/10.txt) lines 129, 163
+source: https://hexagonmath.org/2612.07504v1 — Finite reference recovery theorem and coefficient readout section · TeX 10 lines 129, 163
 found: 2026-12-27
 ---
 

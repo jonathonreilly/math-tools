@@ -6,7 +6,7 @@ kind: local-to-global
 field: Probability and statistical experiments
 status: proved
 checked: CHECKED by Codex on conditional product weights, swap selection and the explicit union bound. Full experiment equivalence and formal archive not replayed.
-source: https://hexagonmath.org/2612.07501v1 — Proof of the whole-square theorem, averaged local screening lemma · [TeX 07](../work/07.txt) line 223
+source: https://hexagonmath.org/2612.07501v1 — Proof of the whole-square theorem, averaged local screening lemma · TeX 07 line 223
 found: 2026-12-27
 ---
 

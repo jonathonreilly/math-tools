@@ -6,7 +6,7 @@ kind: logic
 field: Set theory
 status: proved
 checked: CHECKED by Codex on thinning triples and repeated sets. Construction of the good sequence by forcing not checked.
-source: https://hexagonmath.org/2612.07517v1 — Section on a family defeating every measure, good-point lemma · [TeX 23](../work/23.txt) lines 685, 702
+source: https://hexagonmath.org/2612.07517v1 — Section on a family defeating every measure, good-point lemma · TeX 23 lines 685, 702
 found: 2026-12-27
 ---
 

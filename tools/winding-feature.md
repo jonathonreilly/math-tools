@@ -35,7 +35,7 @@ Thus \(E e^{-\lambda\sum_{i,\ {\rm both\ steps}}x_i}\le(1+\lambda^2/8)^{-2m}\) b
 
 ## Limits
 
-**CHECKED.** The constant tensor is a feature coordinate, not the transfer ground state. Degree one per link, distinct links, and the norm-one rotation are essential. This does not bound the sum over exponentially many loops, higher feature degrees or other parity-changing tensors. [Lean source](../work/Winding.lean) and [log](../work/lean-winding.log) check the quadratic Gram expansion, cost identity and power arithmetic. The operator comparison and trace passage are by hand.
+**CHECKED.** The constant tensor is a feature coordinate, not the transfer ground state. Degree one per link, distinct links, and the norm-one rotation are essential. This does not bound the sum over exponentially many loops, higher feature degrees or other parity-changing tensors. [Lean source](../work/2026-12-25/b36/Winding.lean) and log check the quadratic Gram expansion, cost identity and power arithmetic. The operator comparison and trace passage are by hand.
 
 ## Tried on
 

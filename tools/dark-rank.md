@@ -6,7 +6,7 @@ kind: bound
 field: Fermionic spectroscopy
 status: proved
 checked: CHECKED by Codex by determinant counts, trace elimination and the full-sector endpoint signs. No explicit physical violation table verified.
-source: https://hexagonmath.org/2612.07514v1 — Two-body constraint section, rank-defect theorem and CAR appendix · [TeX 20](../work/20.txt) line 110
+source: https://hexagonmath.org/2612.07514v1 — Two-body constraint section, rank-defect theorem and CAR appendix · TeX 20 line 110
 found: 2026-12-27
 ---
 

@@ -22,7 +22,7 @@ CHECKED. Every complementary pair contains one odd member. For a fixed certifica
 
 ## Limits
 
-CHECKED. For the unlabeled proportion put $N=\lfloor p^2/4\rfloor$. Divide by at least $2^N/p!$. Above $q=N/4$ the exponential saving absorbs $p!$, label assignments and all part sizes. Below it the binomial entropy exponent is $H_2(1/4)<1$. This fails for trees because $q=O(p)$. CHECKED the finite comparison by [exact integer arithmetic](../work/finite-checks.py). The lower count is over $10^{12}$ times the upper bound. The reported Lean proof was not replayed.
+CHECKED. For the unlabeled proportion put $N=\lfloor p^2/4\rfloor$. Divide by at least $2^N/p!$. Above $q=N/4$ the exponential saving absorbs $p!$, label assignments and all part sizes. Below it the binomial entropy exponent is $H_2(1/4)<1$. This fails for trees because $q=O(p)$. CHECKED the finite comparison by [exact integer arithmetic](../work/2026-12-25/b20/finite-checks.py). The lower count is over $10^{12}$ times the upper bound. The reported Lean proof was not replayed.
 
 ## Tried on
 

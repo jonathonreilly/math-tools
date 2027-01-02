@@ -6,7 +6,7 @@ kind: logic
 field: Set theory
 status: proved
 checked: CHECKED by Codex on the projection to limit levels and diagonal contradiction. No consistency or preservation proof audited.
-source: https://hexagonmath.org/2612.07517v1 — Section on bounded restrictions, projection and selection lemmas · [TeX 23](../work/23.txt) lines 197, 266
+source: https://hexagonmath.org/2612.07517v1 — Section on bounded restrictions, projection and selection lemmas · TeX 23 lines 197, 266
 found: 2026-12-27
 ---
 

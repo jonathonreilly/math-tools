@@ -81,7 +81,7 @@ Under either normalized law in (2) the common good set λ≥s has mass at least 
 
 ## Limits
 
-**CHECKED** [Lean](../work/Tilt.lean) and [axioms](../work/tilt.log) cover the scalar implications for a derivative bound, number of low modes, restricted masses and reweighting. The spectral, conditional probability and asymptotic steps are hand proofs. I have no kernel proof of (1) or (2). The powers and fibre dimension stay fixed. The argument needs diagonal summability before the diffusive time and a tail valid for all t≥1. A high-probability bound at t=1 alone cannot control a singular weight. The asymptotic constants give no practical crossover scale.
+**CHECKED** [Lean](../work/2026-12-25/b32/Tilt.lean) and axioms cover the scalar implications for a derivative bound, number of low modes, restricted masses and reweighting. The spectral, conditional probability and asymptotic steps are hand proofs. I have no kernel proof of (1) or (2). The powers and fibre dimension stay fixed. The argument needs diagonal summability before the diffusive time and a tail valid for all t≥1. A high-probability bound at t=1 alone cannot control a singular weight. The asymptotic constants give no practical crossover scale.
 
 ## Tried on
 

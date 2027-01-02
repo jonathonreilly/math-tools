@@ -6,7 +6,7 @@ kind: rigidity
 field: Quantum channels
 status: proved
 checked: CHECKED by Codex on the trace reduction, algebraic norm and constants. No interacting-to-circulant stability constants checked.
-source: https://hexagonmath.org/2612.07508v1 — Prime-ring support theorem and five-cycle arithmetic lemma · [TeX 14](../work/14.txt) lines 161, 322
+source: https://hexagonmath.org/2612.07508v1 — Prime-ring support theorem and five-cycle arithmetic lemma · TeX 14 lines 161, 322
 found: 2026-12-27
 ---
 

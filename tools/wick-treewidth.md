@@ -6,7 +6,7 @@ kind: comparison
 field: Stochastic processes on graphs
 status: proved
 checked: CHECKED by Codex on the spring inequality, bag construction and fourth-order clique difference. High-order likelihood regularity not independently verified.
-source: https://hexagonmath.org/2612.07499v1 — Weak nonlinearity section, fixed-window hierarchy theorem and tree decomposition appendix · [TeX 05](../work/05.txt) lines 258, 536
+source: https://hexagonmath.org/2612.07499v1 — Weak nonlinearity section, fixed-window hierarchy theorem and tree decomposition appendix · TeX 05 lines 258, 536
 found: 2026-12-27
 ---
 

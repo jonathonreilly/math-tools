@@ -6,7 +6,7 @@ kind: decay-and-gaps
 field: Vanishing viscosity
 status: proved
 checked: CHECKED by Codex using a contraction norm inequality and a unilateral shift test. No verification of the constructed dissipative subspace.
-source: https://hexagonmath.org/2612.07496v1 — Terminal channels section and terminal adjoint theorem · [TeX 02](../work/02.txt) lines 310, 1420
+source: https://hexagonmath.org/2612.07496v1 — Terminal channels section and terminal adjoint theorem · TeX 02 lines 310, 1420
 found: 2026-12-27
 ---
 

@@ -6,7 +6,7 @@ kind: rigidity
 field: Spectral theory
 status: proved
 checked: CHECKED by Codex on the kernel constant, density argument and the endpoint at zero. No quantitative approximation cost checked.
-source: https://hexagonmath.org/2612.07503v1 — Bounded-band proposition and appendix on band spectra, first subsection · [TeX 09](../work/09.txt) lines 185, 499
+source: https://hexagonmath.org/2612.07503v1 — Bounded-band proposition and appendix on band spectra, first subsection · TeX 09 lines 185, 499
 found: 2026-12-27
 ---
 

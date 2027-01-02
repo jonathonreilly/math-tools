@@ -40,7 +40,7 @@ Optimize and sum over starting vertices. The zero-intensity case is immediate. T
 
 ## Limits
 
-**CHECKED.** [Scalar checks](../work/Contacts.lean) and [log](../work/contacts-final.log) assume the exponential estimate. The bound is for the sum over all pairs. It need not give a useful estimate at a preselected rare pair. A single Bernoulli edge at \(M=1\) contributes \(p(1-p)\), confirming the single counting of unordered pairs. The library’s contact-score method instead estimates a tail for two specified searches. Its hypotheses and output differ.
+**CHECKED.** [Scalar checks](../work/2026-12-25/b28/Contacts.lean) and log assume the exponential estimate. The bound is for the sum over all pairs. It need not give a useful estimate at a preselected rare pair. A single Bernoulli edge at \(M=1\) contributes \(p(1-p)\), confirming the single counting of unordered pairs. The library’s contact-score method instead estimates a tail for two specified searches. Its hypotheses and output differ.
 
 ## Tried on
 

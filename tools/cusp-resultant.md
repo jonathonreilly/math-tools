@@ -34,5 +34,5 @@ A zero resultant is inconclusive. Period integrals or infinitely many algebraic 
 
 ## Tried on
 
-- **ARGUED** Yang–Mills (2026-12-26) — No direct use. Neither finite spread nor a cusp transformation is established for the Wilson partition function. **CHECKED** The related theta and eta inversion laws give an [exact scale-invariant counterexample](../work/wilson.md) to a proposed inference from rectangular transfer alone.
+- **ARGUED** Yang–Mills (2026-12-26) — No direct use. Neither finite spread nor a cusp transformation is established for the Wilson partition function. **CHECKED** The related theta and eta inversion laws give an [exact scale-invariant counterexample](../work/2026-12-25/b22/wilson.md) to a proposed inference from rectangular transfer alone.
 - **ARGUED** Classification of modular Nahm sums (2026-12-26) — compute $d_2$ before attempting to recognize the leading dilogarithm. A degenerate or multiple saddle requires a fresh expansion.

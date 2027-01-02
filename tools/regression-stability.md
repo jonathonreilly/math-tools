@@ -28,7 +28,7 @@ The difference from the optimum equals \(\mathbf E_R(g-X_R)^2\). The score range
 
 ## Limits
 
-This controls a squared conditional mean averaged under its own law. It gives no pointwise stability on rare conditions. With total variation defined as a supremum over events the coefficient is 4. Scalar score bounds and the example identity are kernel-checked in [TwoTime.lean](../work/TwoTime.lean). Conditional expectation and the supremum argument are hand checks.
+This controls a squared conditional mean averaged under its own law. It gives no pointwise stability on rare conditions. With total variation defined as a supremum over events the coefficient is 4. Scalar score bounds and the example identity are kernel-checked in [TwoTime.lean](../work/2026-12-25/b18/TwoTime.lean). Conditional expectation and the supremum argument are hand checks.
 
 ## Tried on
 

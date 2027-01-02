@@ -6,7 +6,7 @@ kind: algebraic
 field: Quantum dynamics
 status: proved
 checked: CHECKED by Codex by a direct eigenvector argument, independent of the paper's Stein series. No regularity claim checked.
-source: https://hexagonmath.org/2612.07495v1 — Section on the finite-band regularity boundary, proposition on pure reduction · [TeX 01](../work/01.txt) line 1095
+source: https://hexagonmath.org/2612.07495v1 — Section on the finite-band regularity boundary, proposition on pure reduction · TeX 01 line 1095
 found: 2026-12-27
 ---
 

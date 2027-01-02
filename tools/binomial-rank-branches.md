@@ -24,7 +24,7 @@ CHECKED. At $z=-1$ any zero is simple. A lost leading degree therefore leaves ex
 
 ## Limits
 
-Known masses and determining observations matter. There is no largest degree on an infinite support. CHECKED by [direct polynomial expansion](../work/finite-checks.py) for all 1,771 rank pairs at counts through 22 and all ten displayed switches for $h\le10$. I did not replay the four-count enumeration.
+Known masses and determining observations matter. There is no largest degree on an infinite support. CHECKED by [direct polynomial expansion](../work/2026-12-25/b20/finite-checks.py) for all 1,771 rank pairs at counts through 22 and all ten displayed switches for $h\le10$. I did not replay the four-count enumeration.
 
 ## Tried on
 

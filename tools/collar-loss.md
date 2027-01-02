@@ -6,7 +6,7 @@ kind: bound
 field: Holomorphic dynamics
 status: proved
 checked: CHECKED by Codex on the subharmonic transform and cutoff estimate. Boundary exhaustion and the global no-line-field argument not independently certified.
-source: https://hexagonmath.org/2612.07518v1 — Return theorem section, estimates (A1) and (A2) · [TeX 24](../work/24.txt) lines 705, 734
+source: https://hexagonmath.org/2612.07518v1 — Return theorem section, estimates (A1) and (A2) · TeX 24 lines 705, 734
 found: 2026-12-27
 ---
 

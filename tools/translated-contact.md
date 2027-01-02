@@ -26,4 +26,4 @@ Compactness without strong comparison allows periodic functions. Dropping the lo
 
 ## Tried on
 
-- **ARGUED** Yang–Mills (2026-12-26) — Take interior translates of a hypothetical long run of Wilson defects in $[1/100,C]$. A comparison principle would reduce limiting runs to plateaus. **CHECKED** Any constant in that interval passes the contact test. Using $e^{-\Phi}$ and a one-sided maximum avoids a uniform upper bound on all defects. The [selection and two failure tests](../work/wilson.md) isolate the remaining spatial comparison and multiplicity problems. Open.
+- **ARGUED** Yang–Mills (2026-12-26) — Take interior translates of a hypothetical long run of Wilson defects in $[1/100,C]$. A comparison principle would reduce limiting runs to plateaus. **CHECKED** Any constant in that interval passes the contact test. Using $e^{-\Phi}$ and a one-sided maximum avoids a uniform upper bound on all defects. The [selection and two failure tests](../work/2026-12-25/b22/wilson.md) isolate the remaining spatial comparison and multiplicity problems. Open.

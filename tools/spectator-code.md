@@ -6,7 +6,7 @@ kind: construction
 field: Many-body realization
 status: proved
 checked: CHECKED by Codex on code distances, charge separation and Gram orientation. No finite-range compiler verification.
-source: https://hexagonmath.org/2612.07514v1 — Section on complete atomic stabilization, stable realization theorem · [TeX 20](../work/20.txt) line 280
+source: https://hexagonmath.org/2612.07514v1 — Section on complete atomic stabilization, stable realization theorem · TeX 20 line 280
 found: 2026-12-27
 ---
 

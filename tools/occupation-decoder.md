@@ -6,7 +6,7 @@ kind: construction
 field: Quantum system identification
 status: proved
 checked: CHECKED by Codex on the noncommuting tag cancellation, orthogonality and zero-label case. Bounded pulse limits not verified.
-source: https://hexagonmath.org/2612.07500v1 — Reconstruction from root words, root tag lemma and occupation shell subsection · [TeX 06](../work/06.txt) lines 167, 240
+source: https://hexagonmath.org/2612.07500v1 — Reconstruction from root words, root tag lemma and occupation shell subsection · TeX 06 lines 167, 240
 found: 2026-12-27
 ---
 

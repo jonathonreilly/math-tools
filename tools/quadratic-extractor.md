@@ -6,7 +6,7 @@ kind: rigidity
 field: Stochastic inverse problems
 status: proved
 checked: CHECKED by Codex by extracting the top two surviving degrees directly and computing the sublevel volume. Finite sampling and weak-signal rates not checked.
-source: https://hexagonmath.org/2612.07499v1 — Exact identification section, universal quadratic extractor and quartic groups · [TeX 05](../work/05.txt) lines 128, 156
+source: https://hexagonmath.org/2612.07499v1 — Exact identification section, universal quadratic extractor and quartic groups · TeX 05 lines 128, 156
 found: 2026-12-27
 ---
 

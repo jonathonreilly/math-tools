@@ -21,7 +21,7 @@ r\longmapsto D_{jk'}r_i+D_{k'i}r_j+D_{ij}r_{k'},\qquad D_{ij}=X_i Z_j-X_j Z_i .
 
 **CHECKED** The form kills both projected generators by alternating expansion and is nonzero. Each value therefore indexes exactly one coset of the projected plane. A triple with one infinity instead fixes a seed and two ordinary coordinates, hence a unique translation.
 
-**CHECKED** For the paper's $q=59$, length five seed, [Lean source](../work/Seed.lean) and [kernel log](../work/Seed.log) check the row shape, hole multiplicities, pair determinants, and for all ten triples a list of length 59 whose bit mask contains every residue. The check uses unnormalized determinants directly, independently of the paper's two normalized tables and cyclic reduction. The declarations use kernel reduction with propext only.
+**CHECKED** For the paper's $q=59$, length five seed, [Lean source](../work/2026-12-25/b22/Seed.lean) and kernel log check the row shape, hole multiplicities, pair determinants, and for all ten triples a list of length 59 whose bit mask contains every residue. The check uses unnormalized determinants directly, independently of the paper's two normalized tables and cyclic reduction. The declarations use kernel reduction with propext only.
 
 ## Limits
 

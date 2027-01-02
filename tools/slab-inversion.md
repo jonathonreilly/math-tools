@@ -26,5 +26,5 @@ found: 2026-12-28
 
 ## Tried on
 
-- **Yang–Mills (2026-12-28), CHECKED for identification, failed for a uniform inverse.** In infinite time, fix temporal gauge by parallel transport from time zero. Spatial links are unit quaternions. Their temporal plaquettes have precisely this kernel and spatial plaquettes enter \(w_\eta\). See [the transfer tests](../coverage.md#transfer-tests) for the conditional-law justification, periodic seam restriction and a gauge-invariant stability obstruction. A finite periodic time circle cannot simply drop its holonomy.
+- **Yang–Mills (2026-12-28), CHECKED for identification, failed for a uniform inverse.** In infinite time, fix temporal gauge by parallel transport from time zero. Spatial links are unit quaternions. Their temporal plaquettes have precisely this kernel and spatial plaquettes enter \(w_\eta\). See [the transfer tests](../coverage/2026-12-25.md) for the conditional-law justification, periodic seam restriction and a gauge-invariant stability obstruction. A finite periodic time circle cannot simply drop its holonomy.
 - **ARGUED.** For the classification of nonperiodic Gibbs states of vector magnets, one can now focus on the adjacent-layer law. This does not classify such marginals.

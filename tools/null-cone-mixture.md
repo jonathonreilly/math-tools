@@ -6,7 +6,7 @@ kind: counterexample
 field: Characterization of distributions
 status: proved
 checked: CHECKED by Codex on the mixed quartic, null cone and invariant-subspace contradiction. No general mixture classification checked.
-source: https://hexagonmath.org/2612.07516v1 — Section on the indecomposable example, Proposition 5.1 and Theorem 5.2 · [TeX 22](../work/22.txt) lines 313, 334
+source: https://hexagonmath.org/2612.07516v1 — Section on the indecomposable example, Proposition 5.1 and Theorem 5.2 · TeX 22 lines 313, 334
 found: 2026-12-27
 ---
 

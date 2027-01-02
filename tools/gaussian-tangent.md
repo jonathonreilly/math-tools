@@ -6,7 +6,7 @@ kind: comparison
 field: Fermionic open systems
 status: proved
 checked: CHECKED by Codex on the graded product expansion, Wick signs and single linear jump normalization. Gaussian invariance used as cited.
-source: https://hexagonmath.org/2612.07505v1 — Positive same-patch realization proposition and quadratic derivatives appendix · [TeX 11](../work/11.txt) lines 338, 463
+source: https://hexagonmath.org/2612.07505v1 — Positive same-patch realization proposition and quadratic derivatives appendix · TeX 11 lines 338, 463
 found: 2026-12-27
 ---
 

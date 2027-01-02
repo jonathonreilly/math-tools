@@ -6,7 +6,7 @@ kind: counterexample
 field: Lattice gauge theory and probability
 status: claimed
 checked: CHECKED by Codex by hand. Lean 4.37.1 checks triangular invertibility and finite rational overlap algebra only. No formal Haar or transfer proof.
-source: https://hexagonmath.org/2612.07501v1 proof of the conditional screening lemma, inspiration only. New derivation here using LIBRARY tools seam-frames.md step 5 and plaquette-moments.md common-direction bound · [TeX 07](../work/07.txt) line 223
+source: https://hexagonmath.org/2612.07501v1 proof of the conditional screening lemma, inspiration only. New derivation here using LIBRARY tools seam-frames.md step 5 and plaquette-moments.md common-direction bound · TeX 07 line 223
 found: 2026-12-27
 ---
 
@@ -31,7 +31,7 @@ Here mass is total positive mass. This includes adaptive choice with one success
 \]
 CHECKED. The second expectation changes only the marked temporal couplings for one step. CITED Peter–Weyl decomposition. The dimension-\(n\) multiplier for one-link convolution is \(2e^{-b}I_n(b)/b\) by integrating \(\sin(n\theta)\sin\theta\) against the exponential. After division by \(z_b\) it is \(I_n/I_1\), increasing as a product of successive ratios. Indeed \(I_{j+1}/I_j\) is the mean of \(x\) for density proportional to \(e^{bx}(1-x^2)^{j-1/2}\) on \([-1,1]\), by differentiation of the integral for \(b^{-j}I_j\). Its derivative is a variance. Tensor the positive convolution orders, compress by gauge averaging and sandwich by the spatial half weights. Trace against the unchanged positive transfer to power \(D-1\). This uses only one modified step.
 
-By Haar integration \(z_b=(2/\pi)b^{-3/2}\int_0^{2b}e^{-u}\sqrt{u(2-u/b)}\,du\). Hence \(z_{\beta/2}/z_\beta\le2^{3/2}\) and \(z_{\beta/2}\le4/(\sqrt\pi\,\beta^{3/2})\). Apply Cauchy–Schwarz to the two square-root densities multiplied by \(e^{\pm\beta F/4}\) respectively. Every common submass is at most their unweighted affinity. Sum over the cuts. [Finite algebra](../work/Forest.lean) and [log](../work/Forest1.log) cover the leaf change of variables and the finite sum inequality after clearing denominators, without the measure theory.
+By Haar integration \(z_b=(2/\pi)b^{-3/2}\int_0^{2b}e^{-u}\sqrt{u(2-u/b)}\,du\). Hence \(z_{\beta/2}/z_\beta\le2^{3/2}\) and \(z_{\beta/2}\le4/(\sqrt\pi\,\beta^{3/2})\). Apply Cauchy–Schwarz to the two square-root densities multiplied by \(e^{\pm\beta F/4}\) respectively. Every common submass is at most their unweighted affinity. Sum over the cuts. [Finite algebra](../work/2026-12-25/b31/Forest.lean) and log cover the leaf change of variables and the finite sum inequality after clearing denominators, without the measure theory.
 
 ## Limits
 

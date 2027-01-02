@@ -6,7 +6,7 @@ kind: construction
 field: Fluid mechanics
 status: proved
 checked: CHECKED by Codex on the pole isolation and shear combination. No cascade or PDE remainder estimates certified.
-source: https://hexagonmath.org/2612.07496v1 — Closed material loops section and full-lattice Fourier appendix, interpolation lemma · [TeX 02](../work/02.txt) lines 179, 1371
+source: https://hexagonmath.org/2612.07496v1 — Closed material loops section and full-lattice Fourier appendix, interpolation lemma · TeX 02 lines 179, 1371
 found: 2026-12-27
 ---
 

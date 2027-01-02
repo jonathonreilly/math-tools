@@ -31,7 +31,7 @@ The empty product is one. A fixed walk is enough. The bound in the reverse direc
 
 ## Limits
 
-**CHECKED.** The [one-step algebra](../work/Contacts.lean) was kernel-checked under the probability inequalities ([log](../work/contacts-final.log)). Marginals alone do not suffice for the forcing proof. For example, with two complementary bits neither has a positive conditional lower bound. The cost may still be exponential in path length. Adaptive path selection requires a fresh conditional estimate.
+**CHECKED.** The [one-step algebra](../work/2026-12-25/b28/Contacts.lean) was kernel-checked under the probability inequalities (log). Marginals alone do not suffice for the forcing proof. For example, with two complementary bits neither has a positive conditional lower bound. The cost may still be exponential in path length. Adaptive path selection requires a fresh conditional estimate.
 
 ## Tried on
 

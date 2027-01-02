@@ -25,7 +25,7 @@ Every derivative of $U$ is positive on $[0,R)$ by induction on the last equation
 
 ## Limits
 
-This gives lower bounds without a uniform endpoint error. Positivity for an unrelated quantile must be proved anew. CHECKED by [exact series composition](../work/finite-checks.py) for $r=1/3,3/5,1,2,7/2$ through degree 14 after removing $v^r$. The Li inverse problem uses only the leading logarithmic layers of the expansion, where strict positivity prevents loss of a coefficient.
+This gives lower bounds without a uniform endpoint error. Positivity for an unrelated quantile must be proved anew. CHECKED by [exact series composition](../work/2026-12-25/b20/finite-checks.py) for $r=1/3,3/5,1,2,7/2$ through degree 14 after removing $v^r$. The Li inverse problem uses only the leading logarithmic layers of the expansion, where strict positivity prevents loss of a coefficient.
 
 ## Tried on
 

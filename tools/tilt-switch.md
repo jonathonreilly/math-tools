@@ -6,7 +6,7 @@ kind: comparison
 field: Random operators
 status: proved
 checked: CHECKED by Codex on the contact oscillation, sparse-root count and donor constraint. The random-operator scaling limits were not audited.
-source: https://hexagonmath.org/2612.07498v1 — Section on the primary face and secondary switch, both propositions · [TeX 04](../work/04.txt) lines 247, 315
+source: https://hexagonmath.org/2612.07498v1 — Section on the primary face and secondary switch, both propositions · TeX 04 lines 247, 315
 found: 2026-12-27
 ---
 

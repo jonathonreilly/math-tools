@@ -6,7 +6,7 @@ kind: rigidity
 field: Quantum statistical mechanics
 status: proved
 checked: CHECKED by Codex by summing the two transition directions separately. No estimates for a specific reduced spectrum checked.
-source: https://hexagonmath.org/2612.07505v1 — Low-temperature obstruction section, ground-population proposition · [TeX 11](../work/11.txt) line 261
+source: https://hexagonmath.org/2612.07505v1 — Low-temperature obstruction section, ground-population proposition · TeX 11 line 261
 found: 2026-12-27
 ---
 

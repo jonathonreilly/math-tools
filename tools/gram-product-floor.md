@@ -20,7 +20,7 @@ On a cycle of an even number $k\ge2$ of such steps with $M>0$ almost everywhere,
 
 ## Why it works
 
-CHECKED. When both floors are positive, Cauchy–Schwarz leaves $a_xa_y-s_xs_y\ge0$ and the difference of its square and $u_x^2u_y^2$ is $(a_xs_y-a_ys_x)^2$. Else use nonnegativity of the kernel. Integration gives the mass. Write $M=aa^t+B$ with $B$ the residual Gram operator. The additional orthogonality gives $Ba=0$, so $\|M\|_{\rm HS}^2\le\lambda^2+\delta^2$ since $B$ has trace $\delta$. Entrywise domination gives $\langle u,Mu\rangle\ge\|u\|^4$. Subtracting $uu^t$ leaves squared norm at most $\lambda^2+\delta^2-(\lambda-\delta)^2$. Bound the even residual trace by its Hilbert–Schmidt norm to power $k$ and the denominator below by $\lambda^k$. [Rational core](../work/BlockReset.lean).
+CHECKED. When both floors are positive, Cauchy–Schwarz leaves $a_xa_y-s_xs_y\ge0$ and the difference of its square and $u_x^2u_y^2$ is $(a_xs_y-a_ys_x)^2$. Else use nonnegativity of the kernel. Integration gives the mass. Write $M=aa^t+B$ with $B$ the residual Gram operator. The additional orthogonality gives $Ba=0$, so $\|M\|_{\rm HS}^2\le\lambda^2+\delta^2$ since $B$ has trace $\delta$. Entrywise domination gives $\langle u,Mu\rangle\ge\|u\|^4$. Subtracting $uu^t$ leaves squared norm at most $\lambda^2+\delta^2-(\lambda-\delta)^2$. Bound the even residual trace by its Hilbert–Schmidt norm to power $k$ and the denominator below by $\lambda^k$. [Rational core](../work/2026-12-25/b20/BlockReset.lean).
 
 ## Limits
 
@@ -28,4 +28,4 @@ The orthogonality holds for a leading right singular direction of the row map. F
 
 ## Tried on
 
-- Yang–Mills (2026-12-26) · ARGUED. Worked on the 128-bit counterexample at a longer time. For $M=T^{32}/\operatorname{Tr}T^{32}$ take rows of the normalized square root and the constant direction. At period 64, two steps give $f\le2((1+(3/5)^{32})^{128}-1)<1/3001$, while the microscopic test missed almost every flag at period 32. For a Wilson test use the half-slab rows and a positive trial vector. First check $2\int a^2>1$. Failure leaves the guaranteed mass zero. The [partial converse](../work/periodic-cuts.md) uses a spectral direction and a change of time length. It supplies no new estimate at weak coupling.
+- Yang–Mills (2026-12-26) · ARGUED. Worked on the 128-bit counterexample at a longer time. For $M=T^{32}/\operatorname{Tr}T^{32}$ take rows of the normalized square root and the constant direction. At period 64, two steps give $f\le2((1+(3/5)^{32})^{128}-1)<1/3001$, while the microscopic test missed almost every flag at period 32. For a Wilson test use the half-slab rows and a positive trial vector. First check $2\int a^2>1$. Failure leaves the guaranteed mass zero. The [partial converse](../work/2026-12-25/b20/periodic-cuts.md) uses a spectral direction and a change of time length. It supplies no new estimate at weak coupling.

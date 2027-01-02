@@ -6,7 +6,7 @@ kind: algebraic
 field: Inverse spectral theory
 status: proved
 checked: CHECKED by Codex on the finite forbidden sets and downward uniqueness argument. No bounds on conditioning checked.
-source: https://hexagonmath.org/2612.07504v1 — Appendix on finite profile spaces, protected Laurent monomial lemma · [TeX 10](../work/10.txt) line 449
+source: https://hexagonmath.org/2612.07504v1 — Appendix on finite profile spaces, protected Laurent monomial lemma · TeX 10 line 449
 found: 2026-12-27
 ---
 

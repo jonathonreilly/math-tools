@@ -6,7 +6,7 @@ kind: construction
 field: Approximation and quantum equilibrium
 status: proved
 checked: CHECKED by Codex on the limiting kernel, real zero count and odd/even size thresholds. No global temperature range verified.
-source: https://hexagonmath.org/2612.07497v1 — Hopping size theorem and high-temperature interpolation appendix · [TeX 03](../work/03.txt) lines 916, 82
+source: https://hexagonmath.org/2612.07497v1 — Hopping size theorem and high-temperature interpolation appendix · TeX 03 lines 916, 82
 found: 2026-12-27
 ---
 

@@ -24,7 +24,7 @@ CHECKED — Group permutations by the image of the first three positions. For fi
 $$M_{IJ}=\operatorname{per} A[I,J]\operatorname{per} A[I^c,J^c].$$
 Each group has 36 permutations. Using normalized indicators compresses $\Pi$ to $M$ without any further factor. Use all ten triples containing 1 in lexicographic order with weights
 $$(648,-216,-216,-216,-215,-217,-216,216,215,217),$$
-and opposite weights on their complements. Complement symmetry reduces the action to $M_{IJ}-M_{I,J^c}$. [Triples.lean](../work/Triples.lean) recomputes from the six columns
+and opposite weights on their complements. Complement symmetry reduces the action to $M_{IJ}-M_{I,J^c}$. [Triples.lean](../work/2026-12-25/b34/Triples.lean) recomputes from the six columns
 $$\operatorname{per} A=170632390400000514432,\quad
 \|x\|^2=1679624,\quad x^T(M-\operatorname{per}(A)I)x=14310030965356311552.$$
 The first equality uses the row sum expansion. The kernel checks the arithmetic and strict scaled inequality. The compression identity is by hand.

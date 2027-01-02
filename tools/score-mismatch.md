@@ -89,7 +89,7 @@ Take direction-one edges with arbitrary first coordinate and the other three coo
 
 ## Limits
 
-CHECKED [Lean 4.37.1](../work/Score.lean) verifies the finite two-endpoint trace computation, scalar identities, walk budget and entropy arithmetic ([log](../work/score-kernel.log)). The analytic limit, probability comparisons and integrations by parts are hand arguments. The threshold in (2) is not explicit. The same test may apply to other random media. It does not infer a physical mass from an auxiliary determinant.
+CHECKED [Lean 4.37.1](../work/2026-12-25/b25/Score.lean) verifies the finite two-endpoint trace computation, scalar identities, walk budget and entropy arithmetic (log). The analytic limit, probability comparisons and integrations by parts are hand arguments. The threshold in (2) is not explicit. The same test may apply to other random media. It does not infer a physical mass from an auxiliary determinant.
 
 ## Tried on
 

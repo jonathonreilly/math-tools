@@ -6,7 +6,7 @@ kind: rigidity
 field: Fermionic open systems
 status: proved
 checked: CHECKED by Codex on the block cancellation, wraparound phases and reverse construction. The spin determinant certificates were not replayed.
-source: https://hexagonmath.org/2612.07497v1 section on fermionic feasibility, same-support theorem. See also https://hexagonmath.org/2612.07511v1 exact nonlinear obstruction and https://hexagonmath.org/2612.07505v1 same-patch appendix · [TeX 03](../work/03.txt) line 801 · [TeX 11](../work/11.txt) line 338
+source: https://hexagonmath.org/2612.07497v1 section on fermionic feasibility, same-support theorem. See also https://hexagonmath.org/2612.07511v1 exact nonlinear obstruction and https://hexagonmath.org/2612.07505v1 same-patch appendix · TeX 03 line 801 · TeX 11 line 338
 found: 2026-12-27
 ---
 

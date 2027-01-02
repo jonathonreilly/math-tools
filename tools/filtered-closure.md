@@ -6,7 +6,7 @@ kind: comparison
 field: Finite Markov chains
 status: proved
 checked: CHECKED by Codex by expansion and integration by parts. No empirical enclosure or physical response calibration tested.
-source: https://hexagonmath.org/2612.07509v1 — Filtered certificates section, observable energy and uniform certificate theorems, filtered appendix · [TeX 15](../work/15.txt) lines 904, 937, 408
+source: https://hexagonmath.org/2612.07509v1 — Filtered certificates section, observable energy and uniform certificate theorems, filtered appendix · TeX 15 lines 904, 937, 408
 found: 2026-12-27
 ---
 

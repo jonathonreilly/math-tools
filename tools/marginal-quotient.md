@@ -60,7 +60,7 @@ Use counting coordinates in an orthonormal atom basis. A diagonal two-point kern
 
 ## Limits
 
-CHECKED. The proof uses positivity in both senses. Replacing $F$ by the absolute values of a signed kernel can change the spectrum. Estimates of $h$ by a high-dimensional density ratio can be ill-conditioned. The formula is an analytic target and gives no uniform sampling complexity. The [Lean file](../work/Affinity.lean) and [kernel log](../work/affinity-spectrum.log) check both sides of the quadratic bound for arbitrary finite rational spectral lists, given normalized square mass, nonnegative eigenvalues and trial weights, and $w\ge\lambda^2$. They also check the scalar $k=2$ sharp tail inequality and weighted comparison, and the rational four-axis implications. Spectral theory, square roots, logarithms, differentiation, limits and the Wilson identification are outside that check.
+CHECKED. The proof uses positivity in both senses. Replacing $F$ by the absolute values of a signed kernel can change the spectrum. Estimates of $h$ by a high-dimensional density ratio can be ill-conditioned. The formula is an analytic target and gives no uniform sampling complexity. The [Lean file](../work/2026-12-25/b30/Affinity.lean) and kernel log check both sides of the quadratic bound for arbitrary finite rational spectral lists, given normalized square mass, nonnegative eigenvalues and trial weights, and $w\ge\lambda^2$. They also check the scalar $k=2$ sharp tail inequality and weighted comparison, and the rational four-axis implications. Spectral theory, square roots, logarithms, differentiation, limits and the Wilson identification are outside that check.
 
 ## Tried on
 

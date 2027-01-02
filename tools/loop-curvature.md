@@ -6,7 +6,7 @@ kind: comparison
 field: Lattice gauge theory and probability
 status: claimed
 checked: CHECKED by Codex by hand. Lean 4.37.1 checks the vector contraction, spin summand, finite Cauchy inequality and scalar costs. Haar integration and Wilson conditional laws are informal.
-source: https://hexagonmath.org/2612.07496v1 closed material loops section, inspiration for projected curvature only. Local derivation combining LIBRARY line-holonomy.md, two-axes.md, commutator-tail.md and slice-affinity.md · [TeX 02](../work/02.txt) line 179
+source: https://hexagonmath.org/2612.07496v1 closed material loops section, inspiration for projected curvature only. Local derivation combining LIBRARY line-holonomy.md, two-axes.md, commutator-tail.md and slice-affinity.md · TeX 02 line 179
 found: 2026-12-27
 ---
 
@@ -61,7 +61,7 @@ The two loops have joint density between \(49/64\) and \(81/64\) relative to ind
 \[
  G=4\|F\|^2-2\sum_i\|P_iF\|^2,\qquad \|F\|^2=2(1-A^2).
 \]
-Antisymmetry gives zero grand mean. The two projections of \(F\) are orthogonal with total squared norm at most \(\|F\|^2\), proving the constants. [Lean](../work/Curvature.lean) and [log](../work/Curvature1.log) cover integer polynomial identities and the scalar comparison after clearing denominators.
+Antisymmetry gives zero grand mean. The two projections of \(F\) are orthogonal with total squared norm at most \(\|F\|^2\), proving the constants. [Lean](../work/2026-12-25/b31/Curvature.lean) and log cover integer polynomial identities and the scalar comparison after clearing denominators.
 
 ## Limits
 
@@ -74,4 +74,4 @@ The extra loops may be sampled separately for each test. They give no coupling o
   \[
   \frac{\operatorname{Cov}(g(U),O(V))^2}{\operatorname{Var}(g(U))}>\frac{3}{2450}.
   \]
-  Indeed the difference of two conditional means of \(O\) has square at most eight times their full row loss. Factor the density difference into sum and difference of square roots and use Cauchy–Schwarz. Averaging over independent rows gives \(2\operatorname{Var}(\mathbb E[O\mid U])\le8h_*\). Project onto \(g\) and use \(49h_*\le48B_D\). Start with the same normalized real winding trace on the two slices, separated by \(D_0/2\). The test requires no simulation of auxiliary loops. For a physical gauge-invariant kernel one can reveal a spanning tree first and this winding chord next. Each tree marginal is Haar by independent vertex rotations. A violation rejects this sufficient budget alone. [Finite algebra](../work/Budget.lean) and [log](../work/Budget2.log) cover integer Cauchy–Schwarz and the scalar thresholds after clearing denominators.
+  Indeed the difference of two conditional means of \(O\) has square at most eight times their full row loss. Factor the density difference into sum and difference of square roots and use Cauchy–Schwarz. Averaging over independent rows gives \(2\operatorname{Var}(\mathbb E[O\mid U])\le8h_*\). Project onto \(g\) and use \(49h_*\le48B_D\). Start with the same normalized real winding trace on the two slices, separated by \(D_0/2\). The test requires no simulation of auxiliary loops. For a physical gauge-invariant kernel one can reveal a spanning tree first and this winding chord next. Each tree marginal is Haar by independent vertex rotations. A violation rejects this sufficient budget alone. [Finite algebra](../work/2026-12-25/b31/Budget.lean) and log cover integer Cauchy–Schwarz and the scalar thresholds after clearing denominators.

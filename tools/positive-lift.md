@@ -6,7 +6,7 @@ kind: construction
 field: Stochastic thermodynamics
 status: proved
 checked: CHECKED by Codex on the spherical moment, stationary adjoint and hub cancellation. No claim about minimal state counts.
-source: https://hexagonmath.org/2612.07509v1 — Unrestricted realization theorem and appendix on positive realization and dilution · [TeX 15](../work/15.txt) lines 638, 648, 81
+source: https://hexagonmath.org/2612.07509v1 — Unrestricted realization theorem and appendix on positive realization and dilution · TeX 15 lines 638, 648, 81
 found: 2026-12-27
 ---
 

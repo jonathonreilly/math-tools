@@ -36,7 +36,7 @@ The implicit function theorem moves this root to \(z_0-h^2/4+O(h^4)\). Take \(h=
 
 ## Limits
 
-**CHECKED.** Zero-freeness for a restricted choice of loops, all-real fields, bare plaquette couplings, or smoothed observables is untouched. No claim about a zero of the partition function in \(\beta\) follows. [Lean source](../work/Joined.lean) and [log](../work/lean-joined-1.log) check path cancellation, the signed-axis contraction for the second moment and the complex square. The signed axes and sphere have the same second moments. The probability and analytic arguments are by hand.
+**CHECKED.** Zero-freeness for a restricted choice of loops, all-real fields, bare plaquette couplings, or smoothed observables is untouched. No claim about a zero of the partition function in \(\beta\) follows. [Lean source](../work/2026-12-25/b36/Joined.lean) and log check path cancellation, the signed-axis contraction for the second moment and the complex square. The signed axes and sphere have the same second moments. The probability and analytic arguments are by hand.
 
 ## Tried on
 

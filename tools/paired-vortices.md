@@ -6,7 +6,7 @@ kind: construction
 field: Topological bands
 status: proved
 checked: CHECKED by Codex on the two local matrices and on the essential-supremum obstruction. No Hamiltonian implementation checked.
-source: https://hexagonmath.org/2612.07495v1 — Section on the exact scalar resource and construction appendix, first two subsections · [TeX 01](../work/01.txt) lines 869, 337, 378
+source: https://hexagonmath.org/2612.07495v1 — Section on the exact scalar resource and construction appendix, first two subsections · TeX 01 lines 869, 337, 378
 found: 2026-12-27
 ---
 

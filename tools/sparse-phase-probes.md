@@ -35,4 +35,4 @@ Isolated boxes, the conditional entropy inequality and tail triviality give the 
 
 ## Tried on
 
-- **Yang–Mills (2026-12-28), CHECKED failure of direct transfer.** A single elementary Wilson square permits longitudinal link sources with positive real parts and a zero on any periodic cube of side at least three at \(\beta>0\). See [the link test](../coverage.md#a-zero-inside-the-proposed-field-cone). Changing to traces of loops still permits a zero for [three joined rectangles](joined-loop-zero.md) when their width is large compared with \(1+\beta\). A restricted source class needs its own zero-free domain.
+- **Yang–Mills (2026-12-28), CHECKED failure of direct transfer.** A single elementary Wilson square permits longitudinal link sources with positive real parts and a zero on any periodic cube of side at least three at \(\beta>0\). See [the link test](../coverage/2026-12-25.md). Changing to traces of loops still permits a zero for [three joined rectangles](joined-loop-zero.md) when their width is large compared with \(1+\beta\). A restricted source class needs its own zero-free domain.

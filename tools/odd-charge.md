@@ -6,7 +6,7 @@ kind: bound
 field: Fermion chains
 status: proved
 checked: CHECKED by Codex on alias control, row scaling, and the first two constants. Higher-order Padé remainder and interacting continuation not independently proved.
-source: https://hexagonmath.org/2612.07511v1 — Section on the finite-range positive charge, constructive charge theorem and scaled Hankel lemma · [TeX 17](../work/17.txt) lines 212, 235
+source: https://hexagonmath.org/2612.07511v1 — Section on the finite-range positive charge, constructive charge theorem and scaled Hankel lemma · TeX 17 lines 212, 235
 found: 2026-12-27
 ---
 

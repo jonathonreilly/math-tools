@@ -6,7 +6,7 @@ kind: rigidity
 field: Stochastic inverse problems
 status: proved
 checked: CHECKED by Codex on the shifted Gram orientation and the degeneracy example. Generic observability theorem used as cited in the paper.
-source: https://hexagonmath.org/2612.07512v1 — Exact noise-only completeness section, common-loading surface and exceptional offsets · [TeX 18](../work/18.txt) lines 112, 121, 388
+source: https://hexagonmath.org/2612.07512v1 — Exact noise-only completeness section, common-loading surface and exceptional offsets · TeX 18 lines 112, 121, 388
 found: 2026-12-27
 ---
 

@@ -6,7 +6,7 @@ kind: concentration
 field: Disordered Ising models
 status: proved
 checked: CHECKED by Codex using orthogonal products and the exact cubic variance. Cluster estimates and transfer to log odds not independently checked.
-source: https://hexagonmath.org/2612.07502v1 — Thermal origin section, two-mark proposition and appendix on mixed differences · [TeX 08](../work/08.txt) lines 269, 657, 674
+source: https://hexagonmath.org/2612.07502v1 — Thermal origin section, two-mark proposition and appendix on mixed differences · TeX 08 lines 269, 657, 674
 found: 2026-12-27
 ---
 

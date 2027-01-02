@@ -24,7 +24,7 @@ CHECKED. After one step \(a=n/(n+1)\). The exceptional column sums to \(1+(n-1)(
 
 ## Limits
 
-CHECKED correction. The source's total-support assertion for the boundary matrix is false in the usual sense. Row one must take column one in any perfect matching. No off-diagonal entry of that column lies on a positive permutation diagonal. The recurrence survives. The positive perturbation need not be uniform in depth. [Scaling.lean](../work/Scaling.lean) checks the obstruction for every finite size and the cleared update. See the [kernel log](../work/Scaling.log). I did not rerun the paper's hardware experiments or Lean artifacts.
+CHECKED correction. The source's total-support assertion for the boundary matrix is false in the usual sense. Row one must take column one in any perfect matching. No off-diagonal entry of that column lies on a positive permutation diagonal. The recurrence survives. The positive perturbation need not be uniform in depth. [Scaling.lean](../work/2026-12-25/b27/Scaling.lean) checks the obstruction for every finite size and the cleared update. See the kernel log. I did not rerun the paper's hardware experiments or Lean artifacts.
 
 ## Tried on
 

@@ -31,7 +31,7 @@ Let $e_i$ run over the three imaginary quaternion units. Replace $u,v$ by $u_\pm
 
 Each translation preserves Haar measure. Each link occurs in six plaquettes per action. A translation changes its quaternion by at most $h$ in norm, so the change in log density for both links is at most $12\beta h\le1$ by telescoping, also for inverse occurrences. The two geometries have convex weights summing to one. Thus each translated squared deviation from the original conditional mean has expectation at most $e\,\mathrm{Var}(f\mid\mathrm{outside})$. By Cauchy each squared alternating sum costs at most four times the sum of the four squared deviations. The nine terms cost at most $144e\,\mathrm{Var}(f\mid\mathrm{outside})$. Dividing gives the stated per-pair bound. Add over independent pairs and use total variance.
 
-**CHECKED.** [Lean source](../../../work/2026-12-25/b08/Seam.lean) and receipt check the deleted-row/column identity and the four-corner polynomial sum of squares over commutative rings. They do not encode the lattice, Haar comparison, inequalities or probabilistic argument. Lean 4.37.1, one thread, 700 MB allocation limit.
+**CHECKED.** [Lean source](Seam.lean) and receipt check the deleted-row/column identity and the four-corner polynomial sum of squares over commutative rings. They do not encode the lattice, Haar comparison, inequalities or probabilistic argument. Lean 4.37.1, one thread, 700 MB allocation limit.
 
 ## Consequence and limits
 

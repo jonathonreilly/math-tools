@@ -46,5 +46,5 @@ Let \(B\) bound all absolute coefficients of \(F\) divided by their degree-\(D\)
 
 ## Tried on
 
-- **ARGUED** Yang–Mills (2026-12-26) — In a proposed finite slab polynomial certificate, measure \(J,K/\delta,M/\alpha\) along the cutoffs at each fixed tolerance. Uniform bounds would make the exponent independent of the number of variables. A missing coefficient of \(r\) on the full sumset kills this comparison at once. No Wilson certificate is established. See [the shape test](../work/wilson.md).
+- **ARGUED** Yang–Mills (2026-12-26) — In a proposed finite slab polynomial certificate, measure \(J,K/\delta,M/\alpha\) along the cutoffs at each fixed tolerance. Uniform bounds would make the exponent independent of the number of variables. A missing coefficient of \(r\) on the full sumset kills this comparison at once. No Wilson certificate is established. See [the shape test](../work/2026-12-25/b22/wilson.md).
 - **ARGUED** Toric denominator characterization (2026-12-26) — apply this estimate to one certified positive power of a signed multiplier. A second coprime positive power can fill residue classes, but finding the initial powers remains open in general.

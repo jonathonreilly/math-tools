@@ -38,7 +38,7 @@ For multiple probes the [finite completion argument](boundary-completion.md) giv
 
 CHECKED. Take $j=0,\ a=1/100$. Concentrating the remaining square mass in one mode gives $R=1-2(10^{-4})(1-10^{-4})$, above $1500/1501$. Spreading it across many modes drives $R$ to $10^{-8}$, with **identical** measured data. This is an operator example. Its Wilson realizability is unknown. Inferring failure just from a weak lower bound is invalid. Both estimates are scale free, but the ratio can be poorly conditioned if $a$ is tiny.
 
-[Lean 4.37.1](../work/Slab.lean) and [kernel report](../work/lean-third.log) check the rational scalar fourth-power comparison, upper expansion inequality given the three estimates, pass and reject arithmetic and the four-term budget. The analytic inputs, real square roots, logarithms, sharpness, operator interpretation and Wilson application are hand arguments. No floating-point test enters the proof.
+[Lean 4.37.1](../work/2026-12-25/b30/Slab.lean) and kernel report check the rational scalar fourth-power comparison, upper expansion inequality given the three estimates, pass and reject arithmetic and the four-term budget. The analytic inputs, real square roots, logarithms, sharpness, operator interpretation and Wilson application are hand arguments. No floating-point test enters the proof.
 
 ## Tried on
 

@@ -6,7 +6,7 @@ kind: counterexample
 field: Algebraic combinatorics
 status: proved
 checked: CHECKED by Codex with a new Lean 4.37.1 parity proof for the base cost, missing midpoint and two witnesses. Schur conversion and extension checked by hand. Author code not run.
-source: https://hexagonmath.org/2612.07519v2 — Elementary proof section, exposed-face lemma, and infinite family section · [TeX 25](../work/25.txt) lines 104, 108, 178
+source: https://hexagonmath.org/2612.07519v2 — Elementary proof section, exposed-face lemma, and infinite family section · TeX 25 lines 104, 108, 178
 found: 2026-12-27
 ---
 
@@ -26,7 +26,7 @@ CHECKED alternative certificate. Set \(o=D\bmod2\). Across all nonnegative suffi
 \[
  \sum w\ge281+|O-6|.
 \]
-Thus score at most 87, and equality forces even fourth coordinate. The midpoint has cost 281 and fourth coordinate nine. [Lean proof](../work/Parity.lean) and [kernel log](../work/Parity2.log) check the two budgets, the universal fence at 281, exclusion and a segment at that cost. No dependence on the paper's search or formalization.
+Thus score at most 87, and equality forces even fourth coordinate. The midpoint has cost 281 and fourth coordinate nine. [Lean proof](../work/2026-12-25/b31/Parity.lean) and kernel log check the two budgets, the universal fence at 281, exclusion and a segment at that cost. No dependence on the paper's search or formalization.
 
 For larger \(m\), penalize extra coordinates by strictly decreasing scores starting at \(-100\). Cost at most 18 relative to the best letter forces all extra coordinates zero and first exponent at least \(m-4\). Translate the base letters. In the semistandard hook use score order, with the best letter first. The long column uses distinct letters and the extra top boxes must all repeat that best letter.
 

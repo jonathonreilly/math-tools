@@ -6,7 +6,7 @@ kind: multiscale
 field: Potential theory and dynamics
 status: proved
 checked: CHECKED by Codex with explicit constants for the Hilbert step. Construction of the Green charges in rough domains not fully checked.
-source: https://hexagonmath.org/2612.07518v1 — The two energy sums, contact estimate (C1) and first set of intersections, following Ye and Chen · [TeX 24](../work/24.txt) lines 2329, 2352
+source: https://hexagonmath.org/2612.07518v1 — The two energy sums, contact estimate (C1) and first set of intersections, following Ye and Chen · TeX 24 lines 2329, 2352
 found: 2026-12-27
 ---
 

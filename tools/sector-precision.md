@@ -6,7 +6,7 @@ kind: concentration
 field: Quantum clocks
 status: proved
 checked: CHECKED by Codex on the cutoff and cosine argument. The detector-specific metric estimates were not replayed.
-source: https://hexagonmath.org/2612.07507v1 — Proof of uniform bound, sector-to-precision lemma · [TeX 13](../work/13.txt) lines 413, 486
+source: https://hexagonmath.org/2612.07507v1 — Proof of uniform bound, sector-to-precision lemma · TeX 13 lines 413, 486
 found: 2026-12-27
 ---
 

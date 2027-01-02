@@ -26,5 +26,5 @@ A dense matrix can amplify entry errors. The all-ones matrix has norm equal to i
 
 ## Tried on
 
-- **ARGUED** Yang–Mills (2026-12-26) — Test on transfer through a fixed physical slab with sectors defined by coarse gauge-invariant data. First estimate the normalized scalar envelope of transitions between sectors requiring incompatible basis changes. The entrywise estimate fails without either sparsity or a bounded envelope. The [slab test](../work/wilson.md) gives the corresponding top-two bound for a rank-one model. Open for Wilson data.
+- **ARGUED** Yang–Mills (2026-12-26) — Test on transfer through a fixed physical slab with sectors defined by coarse gauge-invariant data. First estimate the normalized scalar envelope of transitions between sectors requiring incompatible basis changes. The entrywise estimate fails without either sparsity or a bounded envelope. The [slab test](../work/2026-12-25/b22/wilson.md) gives the corresponding top-two bound for a rank-one model. Open for Wilson data.
 - **ARGUED** AF approximation for self-similar group algebras (2026-12-26) — check graph separation and the finite-corner condition separately. The source achieves the limit approximation for its directed generators.

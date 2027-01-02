@@ -21,7 +21,7 @@ A triangle is rainbow iff its deviations sum to zero. For three distinct classes
 
 ## Limits
 
-This bound need not be negative. The paper also interpolates with a second count and uses minimum rainbow degrees. CHECKED independently on all 10,935 choices of partition and coloring of $K_4$ up to class renaming, with 5,369 equalities ([script](../work/finite-checks.py)). Its flag certificates and larger finite cases were not replayed.
+This bound need not be negative. The paper also interpolates with a second count and uses minimum rainbow degrees. CHECKED independently on all 10,935 choices of partition and coloring of $K_4$ up to class renaming, with 5,369 equalities ([script](../work/2026-12-25/b20/finite-checks.py)). Its flag certificates and larger finite cases were not replayed.
 
 ## Tried on
 

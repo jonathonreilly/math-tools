@@ -47,7 +47,7 @@ Set \(H=(CC^*)^D\). The opposite insertion has numerator \(\operatorname{Tr}(AHA
 
 ## Limits
 
-**CHECKED.** A nonzero score is possible, for example \(P_s=i,Q_s=1,P_t=j,Q_t=k\) in quaternion notation. The upper bound is uniform, with no lower bound on the signal. Every contractible test of this form is blind to cross terms between distinct electric center sectors. See [the sector test](../coverage.md#the-sector-test). [Lean source](../work/Skew.lean) and [successful log](../work/lean-skew-2.log) check the alternating score algebra, example, plane norm, scalar norm budget, finite pair sum and four-axis identity. The measure and operator arguments are hand checks.
+**CHECKED.** A nonzero score is possible, for example \(P_s=i,Q_s=1,P_t=j,Q_t=k\) in quaternion notation. The upper bound is uniform, with no lower bound on the signal. Every contractible test of this form is blind to cross terms between distinct electric center sectors. See [the sector test](../coverage/2026-12-25.md). [Lean source](../work/2026-12-25/b36/Skew.lean) and successful log check the alternating score algebra, example, plane norm, scalar norm budget, finite pair sum and four-axis identity. The measure and operator arguments are hand checks.
 
 ## Tried on
 

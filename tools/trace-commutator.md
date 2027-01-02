@@ -6,7 +6,7 @@ kind: bound
 field: Spectral theory
 status: proved
 checked: CHECKED by Codex entrywise and by diagonalizing the off-diagonal perturbation. Numerical continuum certificates not replayed.
-source: https://hexagonmath.org/2612.07503v1 — Three-angle appendix, cancellation subsection and capacity theorem · [TeX 09](../work/09.txt) lines 426, 463, 473
+source: https://hexagonmath.org/2612.07503v1 — Three-angle appendix, cancellation subsection and capacity theorem · TeX 09 lines 426, 463, 473
 found: 2026-12-27
 ---
 

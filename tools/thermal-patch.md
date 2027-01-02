@@ -6,7 +6,7 @@ kind: construction
 field: Fermionic open systems
 status: proved
 checked: CHECKED by Codex on the kernel dimension, exponential identity and sign of the coherent correction. No low-temperature ring tables replayed.
-source: https://hexagonmath.org/2612.07505v1 — Section on compact thermal reversal, proposition on more than half the modes · [TeX 11](../work/11.txt) line 201
+source: https://hexagonmath.org/2612.07505v1 — Section on compact thermal reversal, proposition on more than half the modes · TeX 11 line 201
 found: 2026-12-27
 ---
 

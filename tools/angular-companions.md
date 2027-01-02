@@ -6,7 +6,7 @@ kind: rigidity
 field: Probability
 status: proved
 checked: CHECKED by Codex via a tail split with one subsequence for all pairs and a compactness argument. No audit of the finite-moment classification.
-source: https://hexagonmath.org/2612.07516v1 — Infinite-second-moment section, plane lemma and subsequent splitting argument · [TeX 22](../work/22.txt) lines 215, 254
+source: https://hexagonmath.org/2612.07516v1 — Infinite-second-moment section, plane lemma and subsequent splitting argument · TeX 22 lines 215, 254
 found: 2026-12-27
 ---
 

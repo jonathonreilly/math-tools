@@ -42,7 +42,7 @@ Compare $k$ and $k+1$ at $k\ge T$. In a split from the smaller position at least
 
 ## Limits
 
-[Lean source](../work/Splits.lean) and [axioms](../work/splits.log) check the integer inequalities and the two directions of the relation for every transition system satisfying the Templates hypothesis. Surface classification, the corner count and realization of those templates are hand inputs. The cited paper does not claim this bound. Extra restrictions on routing or a cut that can duplicate occurrences as well as labels require a new argument.
+[Lean source](../work/2026-12-25/b26/Splits.lean) and axioms check the integer inequalities and the two directions of the relation for every transition system satisfying the Templates hypothesis. Surface classification, the corner count and realization of those templates are hand inputs. The cited paper does not claim this bound. Extra restrictions on routing or a cut that can duplicate occurrences as well as labels require a new argument.
 
 ## Tried on
 

@@ -6,7 +6,7 @@ kind: rigidity
 field: Inverse spectral theory
 status: proved
 checked: CHECKED by Codex on the product argument, diagonal restriction and polynomial extension. No formal replay or single-snapshot claim.
-source: https://hexagonmath.org/2612.07513v1 proof of universal rigidity, analytic distance matching lemma. Related simultaneous alignment in https://hexagonmath.org/2612.07499v1 exact identification section · [TeX 19](../work/19.txt) lines 163, 224
+source: https://hexagonmath.org/2612.07513v1 proof of universal rigidity, analytic distance matching lemma. Related simultaneous alignment in https://hexagonmath.org/2612.07499v1 exact identification section · TeX 19 lines 163, 224
 found: 2026-12-27
 ---
 

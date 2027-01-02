@@ -47,7 +47,7 @@ Use \(a\ge3\) on the remaining factors. As a separate scale check, a step with c
 
 ## Limits
 
-**CHECKED.** A repeated letter and its inverse can cancel all mixing. For general \(G\) the series can diverge at short lengths. Conditioning on the product itself destroys independence. The library's **staple-commutator-openai-b12.md** also obtains mixing on a linear scale in an intermediate SU(2) block. Its final word reuses letters in commutators. The directional estimate here handles arbitrary densities on compact groups with a single occurrence per letter. No improvement of the commutator estimate is asserted. [Lean source](../work/Joined.lean) and [log](../work/lean-joined-1.log) check the energy rearrangement, integer power inequality and polynomial tail comparison. Differentiation, spectral analysis and integral estimates are hand checks.
+**CHECKED.** A repeated letter and its inverse can cancel all mixing. For general \(G\) the series can diverge at short lengths. Conditioning on the product itself destroys independence. The library's **staple-commutator-openai-b12.md** also obtains mixing on a linear scale in an intermediate SU(2) block. Its final word reuses letters in commutators. The directional estimate here handles arbitrary densities on compact groups with a single occurrence per letter. No improvement of the commutator estimate is asserted. [Lean source](../work/2026-12-25/b36/Joined.lean) and log check the energy rearrangement, integer power inequality and polynomial tail comparison. Differentiation, spectral analysis and integral estimates are hand checks.
 
 ## Tried on
 

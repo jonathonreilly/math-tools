@@ -6,7 +6,7 @@ kind: rigidity
 field: Harmonic reservoirs
 status: proved
 checked: CHECKED by Codex on the exterior root count, annular exponent comparison and attaining series. No unbounded-generator domains verified.
-source: https://hexagonmath.org/2612.07515v1 — Factorial converse and attaining bath sections, especially the thermal pole identity · [TeX 21](../work/21.txt) lines 120, 156, 185, 207, 224
+source: https://hexagonmath.org/2612.07515v1 — Factorial converse and attaining bath sections, especially the thermal pole identity · TeX 21 lines 120, 156, 185, 207, 224
 found: 2026-12-27
 ---
 

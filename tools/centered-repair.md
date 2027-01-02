@@ -6,7 +6,7 @@ kind: construction
 field: Quantum dynamics
 status: proved
 checked: CHECKED by Codex on the real derivative, centering identity and Pauli weight. No six-spin rank or convergence radii certified.
-source: https://hexagonmath.org/2612.07510v1 — Appendix on factor submersion and centered repair, section on residuals to optimized tails · [TeX 16](../work/16.txt) lines 498, 779, 859
+source: https://hexagonmath.org/2612.07510v1 — Appendix on factor submersion and centered repair, section on residuals to optimized tails · TeX 16 lines 498, 779, 859
 found: 2026-12-27
 ---
 
