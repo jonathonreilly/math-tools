@@ -28,7 +28,7 @@ Choose the common upper bound \(z\) with sole nonsingleton block \(\{0,2,4,6\}\)
 
 ## Limits
 
-[Lean source](../work/Turning.lean) and [log](../work/Turning.log) check noncrossing, the common upper bound, failure of the neighbour cover, the binary difference-vector test and incompatibility with a noncrossing partition. Identification with the source's block-sum convention and the general-field argument are by hand. This witness disproves the sufficient covering hypothesis only. It need not occur on a loop. The more general product sets of BX 1.4 are not excluded.
+[Lean source](../work/2026-12-24/b01/Turning.lean) and log check noncrossing, the common upper bound, failure of the neighbour cover, the binary difference-vector test and incompatibility with a noncrossing partition. Identification with the source's block-sum convention and the general-field argument are by hand. This witness disproves the sufficient covering hypothesis only. It need not occur on a loop. The more general product sets of BX 1.4 are not excluded.
 
 ## Tried on
 

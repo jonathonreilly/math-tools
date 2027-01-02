@@ -67,7 +67,7 @@ The stated premise costs at most \(267/424733+16/999999<1/1500\) per axis by \(-
 
 ## Limits
 
-**CHECKED.** The width improves on the worst-case mesh when \(\beta>25/4\). The state count still grows exponentially in the number of links at fixed precision. Lower curvature in this lemma is a coordinate estimate on \(\log K\), not a spectral gap. It works for abelian kernels too. Compactness without boundary and the product volume justify the two integrations and the resampling argument. A constrained or correlated reference measure requires new estimates. The [Lean file](../work/Averaged.lean) and [log](../work/Averaged.log) cover the scalar parts only.
+**CHECKED.** The width improves on the worst-case mesh when \(\beta>25/4\). The state count still grows exponentially in the number of links at fixed precision. Lower curvature in this lemma is a coordinate estimate on \(\log K\), not a spectral gap. It works for abelian kernels too. Compactness without boundary and the product volume justify the two integrations and the resampling argument. A constrained or correlated reference measure requires new estimates. The [Lean file](../work/2026-12-24/b01/Averaged.lean) and log cover the scalar parts only.
 
 ## Tried on
 

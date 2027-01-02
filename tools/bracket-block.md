@@ -30,5 +30,5 @@ Computing \(G^{-1}(B(Tx_j,y_i))_{ij}\) without proving invariance can just give 
 \[
 1-\operatorname{Tr}\rho^2\ge2p(1-p)\ge2b(1-b).
 \]
-The [box weight](../work/transfer.md) on shape \(j\) is \(2^{3-j}\). If \(2^{3-j}2b(1-b)>1/100\), this candidate box fails. The compression need not be invariant for this one-sided test. No such Wilson block has been exhibited.
+The [box weight](../work/2026-12-24/b00/transfer.md) on shape \(j\) is \(2^{3-j}\). If \(2^{3-j}2b(1-b)>1/100\), this candidate box fails. The compression need not be invariant for this one-sided test. No such Wilson block has been exhibited.
 - **ARGUED · Andersen–Masbaum–Ueno conjecture.** Seek a small stable block for one pseudo-Anosov word and a specialization with trace ratio outside the interval for all large levels. The first test is closure modulo the radical.

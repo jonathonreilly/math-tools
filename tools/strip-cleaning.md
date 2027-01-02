@@ -43,7 +43,7 @@ The remainder has \(y<r\) and either \(x<2r\) or \(x\ge P-r\). There are at most
 
 ## Limits
 
-The [Lean file](../work/Grid.lean) and [log](../work/Grid.log) cover the scalar inequalities, coordinate separation and leftover-region implication. They do not formalize the symplectic argument, finite counting, induction or averaging. Coincident qubits and periodic boundaries need new geometry. An average error estimate cannot replace the vanishing used in rule 2 without an accumulation bound.
+The [Lean file](../work/2026-12-24/b01/Grid.lean) and log cover the scalar inequalities, coordinate separation and leftover-region implication. They do not formalize the symplectic argument, finite counting, induction or averaging. Coincident qubits and periodic boundaries need new geometry. An average error estimate cannot replace the vanishing used in rule 2 without an accumulation bound.
 
 ## Tried on
 

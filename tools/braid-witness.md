@@ -27,7 +27,7 @@ For a word length \(m\) the largest coefficient \(\ell^1\) norm in a cleared uni
 Example with \(k=4\), digits standing for generators and bars for inverses. Take
 \(p=\bar3\,211244432,\ q=\bar4\,32\bar1\bar1\,21122144444,\)
 \(A=p^{-1}4p,\ B=q^{-1}43211234q\).
-In the affine group of the three-element field put \(r_j(x)=j-x\). The seed \((1,r_0,r_0,r_0,r_1)\), with 1 the identity map, returns unchanged under \(BA\) and becomes \((1,r_1,r_0,r_2,r_1)\) under \(AB\). Lean checked these outputs and the five row equalities at the indicated base for \(m=61\). See [calculation](../work/Braid.lean) and [axioms](../work/Braid.log).
+In the affine group of the three-element field put \(r_j(x)=j-x\). The seed \((1,r_0,r_0,r_0,r_1)\), with 1 the identity map, returns unchanged under \(BA\) and becomes \((1,r_1,r_0,r_2,r_1)\) under \(AB\). Lean checked these outputs and the five row equalities at the indicated base for \(m=61\). See [calculation](../work/2026-12-24/b02/Braid.lean) and axioms.
 
 ## Limits
 

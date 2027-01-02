@@ -42,7 +42,7 @@ For clarity, measure differences in units of \(\eta>0\). Differences of \(u\) ar
 
 ## Limits
 
-**CHECKED.** With \(A=i,B=j\) the two choices \(U=\pm k\) have identical first three measurements but opposite fourth. No rotation fixing both anchors exchanges them. At commuting anchors the frame fails, including on every U(1) subgroup. The bound is per edge in the chosen gauge. A path estimate obtained by summing along links can cost its length. [Lean source](../work/TraceFrame.lean) and [log](../work/TraceFrame.log) check the discriminant and reconstruction polynomials, order difference and arithmetic. The orbit argument and analytic error estimates are by hand.
+**CHECKED.** With \(A=i,B=j\) the two choices \(U=\pm k\) have identical first three measurements but opposite fourth. No rotation fixing both anchors exchanges them. At commuting anchors the frame fails, including on every U(1) subgroup. The bound is per edge in the chosen gauge. A path estimate obtained by summing along links can cost its length. [Lean source](../work/2026-12-24/b01/TraceFrame.lean) and log check the discriminant and reconstruction polynomials, order difference and arithmetic. The orbit argument and analytic error estimates are by hand.
 
 ## Tried on
 

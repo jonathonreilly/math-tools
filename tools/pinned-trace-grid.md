@@ -57,7 +57,7 @@ Let \(K\) now be the integral over the intervening half-period, including half o
 \[
  -\log R\le 1/1699 +36/999982+16/999999 <1/1500
 \]
-under the proposed test. The four costs enter with weights \(8,4,2,1\). [Lean source](../work/Pinned.lean) and [log](../work/Pinned.log) check the two variance identities, the four-factor expansion, telescoping and final rational comparison.
+under the proposed test. The four costs enter with weights \(8,4,2,1\). [Lean source](../work/2026-12-24/b01/Pinned.lean) and log check the two variance identities, the four-factor expansion, telescoping and final rational comparison.
 
 ## Limits
 
@@ -65,5 +65,5 @@ Unlike the unpinned [affinity test](trace-bins.md), the frame is exact here. The
 
 ## Tried on
 
-- **CHECKED — Yang–Mills (2026-12-28), open for the full records.** Coarsen each pinned record to a binary event expressible as a union of cells. The resulting \(Q_{\rm coarse}\) is at least \(Q\) by the upper cell comparison applied to the finite matrix. Thus \(Q_{\rm coarse}<1699/1700\) kills this proposed sufficient test on that rectangle. In fact if \(Q_{\rm coarse}<e^{-e_0-1/1500}\) the equal per-axis budget itself fails. For two unbiased signs of correlation \(\rho\), \(Q_{\rm coarse}=1-\rho^2/2\). An absolute correlation \(1/25\) is enough to fail the proposed test. [Lean](../work/Averaged.lean) checks the two-by-two identity in squared probability amplitudes. Detecting no such correlation does not establish it.
+- **CHECKED — Yang–Mills (2026-12-28), open for the full records.** Coarsen each pinned record to a binary event expressible as a union of cells. The resulting \(Q_{\rm coarse}\) is at least \(Q\) by the upper cell comparison applied to the finite matrix. Thus \(Q_{\rm coarse}<1699/1700\) kills this proposed sufficient test on that rectangle. In fact if \(Q_{\rm coarse}<e^{-e_0-1/1500}\) the equal per-axis budget itself fails. For two unbiased signs of correlation \(\rho\), \(Q_{\rm coarse}=1-\rho^2/2\). An absolute correlation \(1/25\) is enough to fail the proposed test. [Lean](../work/2026-12-24/b01/Averaged.lean) checks the two-by-two identity in squared probability amplitudes. Detecting no such correlation does not establish it.
 - **ARGUED — integral transfer models.** In a different positive model check first that cell reference measures factor and that the sum of squared log oscillations stays small. A hard constraint coupling the coordinates can invalidate the variance step.

@@ -22,7 +22,7 @@ For a pairing \(c(xy)\), an injective encoding \(c\), an injective target encodi
 
 ## Why it works
 
-CHECKED. Put \(v=h(1)\). Then \(F(x)=g(x)v=u h(x)\). Since \(h,g\) are onto and \(F\) is injective, multiplication by \(u\) on the left and by \(v\) on the right are injective. Choose \(x,y\) with \(g(x)=h(y)=1\). Now \(w=h(xy)\) satisfies \(uw=1\), so \(u(wu)=u\) forces \(wu=1\). Substitute \(h(y)=wg(y)v\) in the product equation and cancel \(v\). This gives \(g(xy)=g(x)wg(y)\). Injectivity of \(g\) follows from that of \(F\). See [Lean proof](../work/Recover.lean) and [axiom report](../work/Recover.log).
+CHECKED. Put \(v=h(1)\). Then \(F(x)=g(x)v=u h(x)\). Since \(h,g\) are onto and \(F\) is injective, multiplication by \(u\) on the left and by \(v\) on the right are injective. Choose \(x,y\) with \(g(x)=h(y)=1\). Now \(w=h(xy)\) satisfies \(uw=1\), so \(u(wu)=u\) forces \(wu=1\). Substitute \(h(y)=wg(y)v\) in the product equation and cancel \(v\). This gives \(g(xy)=g(x)wg(y)\). Injectivity of \(g\) follows from that of \(F\). See [Lean proof](../work/2026-12-24/b02/Recover.lean) and axiom report.
 
 For integral group rings assume additionally that every target unit is a signed group element. Basis elements must go to signed basis elements. Injectivity prevents two source basis elements landing at the same group element even with opposite signs. Surjectivity excludes a missed coefficient. Forgetting signs gives the group isomorphism, including any marked group elements fixed up to sign.
 

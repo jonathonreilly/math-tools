@@ -61,7 +61,7 @@ under the premise. Each single-axis cost is \(-\log R\le-4\log H\le4/6000\). The
 
 ## Limits
 
-**CHECKED.** [Lean arithmetic](../work/TraceFrame.lean) and [log](../work/TraceFrame.log) concern polynomial identities and cleared constants only. No integral or transfer estimate has been replayed in Lean. The error bound is independent of the cutoff, but precision must grow, and the number of possible records is exponential in spatial volume up to logarithmic factors in its exponent. For a coarser mesh and two-sided bounds, [prescribing two holonomies](pinned-trace-grid.md) is an alternative when the line error is smaller. The even-side premise is a sufficient restriction. It is not implied by an arbitrary lattice witness.
+**CHECKED.** [Lean arithmetic](../work/2026-12-24/b01/TraceFrame.lean) and log concern polynomial identities and cleared constants only. No integral or transfer estimate has been replayed in Lean. The error bound is independent of the cutoff, but precision must grow, and the number of possible records is exponential in spatial volume up to logarithmic factors in its exponent. For a coarser mesh and two-sided bounds, [prescribing two holonomies](pinned-trace-grid.md) is an alternative when the line error is smaller. The even-side premise is a sufficient restriction. It is not implied by an arbitrary lattice witness.
 
 ## Tried on
 

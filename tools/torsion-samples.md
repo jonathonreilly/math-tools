@@ -28,7 +28,7 @@ Then \(P=Q\). Neither nonvanishing at every sample nor an alternating sign patte
 
 ## Limits
 
-**CHECKED.** Enlarging the support can identify \(t^k+t^{-k}-1\) with \(t^{n-k}+t^{k-n}-1\) on every sample for \(0<k<n/2\). Over the rationals the half shift can take \(1\) to \((t^{n/2}+t^{-n/2})/2\). The [Lean check](../work/Parity.lean) covers offset, period production, parity exclusion given the modular condition, and \(n=2\). The finite-cycle argument is by hand. Nothing here removes the classification input that produces the support bound.
+**CHECKED.** Enlarging the support can identify \(t^k+t^{-k}-1\) with \(t^{n-k}+t^{k-n}-1\) on every sample for \(0<k<n/2\). Over the rationals the half shift can take \(1\) to \((t^{n/2}+t^{-n/2})/2\). The [Lean check](../work/2026-12-24/b01/Parity.lean) covers offset, period production, parity exclusion given the modular condition, and \(n=2\). The finite-cycle argument is by hand. Nothing here removes the classification input that produces the support bound.
 
 ## Tried on
 

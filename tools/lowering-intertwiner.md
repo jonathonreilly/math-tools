@@ -31,4 +31,4 @@ The last two commutators need control of the generator norms for an approximate 
 
 ## Tried on
 
-- **ARGUED · Yang–Mills (2026-12-28).** Resolve a seam function into torus weights first, then use the single lowering derivative on the neutral component. Test the invariant subspace immediately. For simultaneous conjugation every class function survives, so that version fails. Independent left actions have much smaller fixed space but the seam law need not preserve them. See the [transfer test](../work/transfer.md).
+- **ARGUED · Yang–Mills (2026-12-28).** Resolve a seam function into torus weights first, then use the single lowering derivative on the neutral component. Test the invariant subspace immediately. For simultaneous conjugation every class function survives, so that version fails. Independent left actions have much smaller fixed space but the seam law need not preserve them. See the [transfer test](../work/2026-12-24/b00/transfer.md).
