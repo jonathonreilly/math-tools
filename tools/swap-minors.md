@@ -44,7 +44,7 @@ These factors lie in \([0,1]\). The sufficient condition
 \[
  \sum_{j=0}^3 2^{3-j}(e_j^2+\Delta_j/2)\le1/101
 \]
-gives a product at least \(100/101\) by \(1-ab\le(1-a)+(1-b)\), hence the target by \(\log(1+1/100)<1/100\). [Lean checks](../work/SwapChecks.lean) cover the square identity, determinant cancellation, projection and budget arithmetic and the example below. See [axioms](../work/swap-1.log). The measure and transfer arguments are by hand.
+gives a product at least \(100/101\) by \(1-ab\le(1-a)+(1-b)\), hence the target by \(\log(1+1/100)<1/100\). [Lean checks](../work/2026-12-26/b25/SwapChecks.lean) cover the square identity, determinant cancellation, projection and budget arithmetic and the example below. See axioms. The measure and transfer arguments are by hand.
 
 ## Limits
 

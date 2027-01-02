@@ -37,7 +37,7 @@ The first and second triples have lower envelopes
 \]
 On \([-4,4]\) the last two lines are below both envelopes. In each triple the two remaining lines are above the other minimum, so the two envelopes give the other two active tracks. At a bend the tied outgoing and incoming lines straddle rank four. At a mutual intersection both tracks continue straight. The supports \(0,-4t\) touch \((f,g)\) strictly at \((-3,-1)\) and \((1,3)\), respectively, in the same graph order. In primal coordinates the two proper crossings are \((0,0)\) and \((-4,0)\). The chain intersections charged lie at \(-5/4\) and \(4/3\), in disjoint intervals.
 
-[Lean](../work/Tangents.lean) checks all 28 pair slopes are finite and distinct, both strict supports, the competing line inequalities and the two low lines. [Log](../work/Tangents.log). The interpretation as the same two sweep tracks follows by hand from the straight-through rule. Beyond the displayed interval slope drops preserve strict support. This refutes the proposed uniqueness argument. The sharper global count in the PDF could still have a different proof. No replay of the author's Lean or audit of the generic-position reduction.
+[Lean](../work/2026-12-26/b20/Tangents.lean) checks all 28 pair slopes are finite and distinct, both strict supports, the competing line inequalities and the two low lines. Log. The interpretation as the same two sweep tracks follows by hand from the straight-through rule. Beyond the displayed interval slope drops preserve strict support. This refutes the proposed uniqueness argument. The sharper global count in the PDF could still have a different proof. No replay of the author's Lean or audit of the generic-position reduction.
 
 ## Tried on
 

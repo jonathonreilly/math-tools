@@ -35,7 +35,7 @@ For necessity, close the bounded convex set of moment triples in \(\mathbb R^3\)
 \]
 for \(\epsilon\ge0\). Its linear coefficient gives \(2pqS\ge s(qP+pQ)\). Take \(t=\sqrt{q/p}\), use \(s\ge htp\), and obtain \(2tS\ge h(t^2P+Q)\) for **all** weights. Choosing the measurable pointwise minimizing endpoints proves 2.
 
-The kernel check avoids differentiation. For a homogeneous difference \(z(LA+zB)\ge0\) for every \(L,z>0\), with \(B\ge0\), a negative \(A\) would fail at \(L=B+1,z=-A\). See [proof](../work/Affinity.lean) and [axioms and exit status](../work/Affinity.log). Closure, minimizer existence, integration and spectral arguments are hand checks.
+The kernel check avoids differentiation. For a homogeneous difference \(z(LA+zB)\ge0\) for every \(L,z>0\), with \(B\ge0\), a negative \(A\) would fail at \(L=B+1,z=-A\). See [proof](../work/2026-12-26/b20/Affinity.lean) and axioms and exit status. Closure, minimizer existence, integration and spectral arguments are hand checks.
 
 ## Limits
 

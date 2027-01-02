@@ -26,7 +26,7 @@ Differentiate at fixed $u$ **before** substituting the physical Laurent series a
 
 ## Why it works
 
-**CHECKED.** Send $R$ to $R+\lambda u$ and hence $q$ to $q-\lambda u$. This preserves the differential equation. Extract $[\lambda u^{-1}]$. Every derivative vanishes under this test since the sole candidate would differentiate a constant. Each retained weighted power contributes $O(u^{3-2c-2b})$ at first order, hence no residue. For $y\sim A_y u^{-2}$, the square contributes $\pm 2A_y$. The same sign occurs on the left and cancels. For instance $(uR^2)'=3R^2-2R/w$ gives $[u^{-2}](6R-2/w)=0$.
+**CHECKED.** Send $R$ to $R+\lambda u$ and hence $q$ to $q-\lambda u$. This preserves the differential equation. Extract $[\lambda u^{-1}]$. Every derivative vanishes under this test since the sole candidate would differentiate a constant. Each retained weighted power contributes $O(u^{3-2c-2b})$ at first order, hence no residue. For $y\sim A_y u^{-2}$, the square contributes $\pm 2A_y$. The same sign occurs on the left and cancels. For instance $(uR^2)'=3R^2-2R/w$ gives $u^{-2}=0$.
 
 **PROVED** application. The electric multiplier and the magnetic multiplier including both transverse directions have the same extracted partial derivative coefficient. The normalizations force the resulting factors to be in ratio $2:1$ whenever nonzero. The paper then sums their common series by Lagrange inversion.
 

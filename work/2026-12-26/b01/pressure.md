@@ -27,7 +27,7 @@ on each of the four rectangles. For instance, charge a history entirely to a dro
    $$16\log Z_0-\log Z_4=8L_1+4L_2+2L_3+L_4\le15/1874<1/100.$$
    These budgets are choices for this test. Even sides cover only that subfamily. The physical upper side must still be fixed before the cutoffs in the selected construction.
 
-[Lean](../../../work/2026-12-26/b01/Affinity.lean) checks the scalar drop inequality, absorption, axis arithmetic given $L R\le1-R$, and final weighted sum over linearly ordered commutative rings. See the kernel log. The integration, logarithm, Wilson gluing and continuum interpretation are outside this certificate. The first attempt lacked two nonlinear sign witnesses.
+[Lean](Affinity.lean) checks the scalar drop inequality, absorption, axis arithmetic given $L R\le1-R$, and final weighted sum over linearly ordered commutative rings. See the kernel log. The integration, logarithm, Wilson gluing and continuum interpretation are outside this certificate. The first attempt lacked two nonlinear sign witnesses.
 
 ## CHECKED · An observable sufficient for the g term
 
@@ -37,7 +37,7 @@ This follows directly by differentiating the pinned and unpinned integrals. The 
 $$b_i\le J_i=\tfrac18\int_0^1\operatorname{Var}_t(E_t[S\mid\mathcal F_i,Y]\mid\mathcal F_i)\,dt.$$
 Consequently $g_i=(J_i-f_i/64)_+$ works algebraically. The task is to estimate this expression uniformly. The variance of the entire S is a looser quantity that can pay for a whole boundary. Conditioning at the next observation is essential for this proposal. The Gaussian paper's monotone coupling does not transfer automatically to group-valued links.
 
-**ARGUED · First test.** Take one block at fixed physical resolution and isolate the conditional difference of the two expectations in the last display. Estimate its second moment retaining the boundary source increment on exceptional exteriors. Reject a bound proportional to the number of microscopic plaquettes unless a matching cancellation or summable small factor is proved. Run the same argument on weak U(1). A group-blind closing estimate needs a missing hypothesis. The [cube result](../../../work/2026-12-26/b01/cube.md) shows why simply inverting all pair responses to perform this subtraction fails.
+**ARGUED · First test.** Take one block at fixed physical resolution and isolate the conditional difference of the two expectations in the last display. Estimate its second moment retaining the boundary source increment on exceptional exteriors. Reject a bound proportional to the number of microscopic plaquettes unless a matching cancellation or summable small factor is proved. Run the same argument on weak U(1). A group-blind closing estimate needs a missing hypothesis. The [cube result](cube.md) shows why simply inverting all pair responses to perform this subtraction fails.
 
 ## CHECKED · What short observations miss
 

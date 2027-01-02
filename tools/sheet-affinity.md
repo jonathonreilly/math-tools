@@ -61,7 +61,7 @@ Here 48η≤1/16, the logarithmic term is ≤320+48 log s and βη≥8192(1+log 
 
 The endpoint-only affinity can be much bigger. Projection **increases** affinity by Cauchy–Schwarz. This result constrains exactly what a certificate can retain. It does not bound the Wilson trace ratio from above. It allows arbitrary hidden variables and adaptive swaps preserving the unordered record. A continuous change of the two marks, gauge fixing before recording them, or projection down to the ends alone can evade it. The stated threshold is a sufficient condition with a large constant.
 
-CHECKED [finite proof](../work/SheetAffinity.lean) and [kernel log](../work/sheet-2.log). For rational masses on the two sides, rational conditional probabilities and rational lower approximations of each square root, splitBound proves the scaled inequality for a specified split. allSheets checks the union cost. Disintegration, path existence, Haar integration and the Wilson estimates were checked by hand only.
+CHECKED [finite proof](../work/2026-12-26/b17/SheetAffinity.lean) and kernel log. For rational masses on the two sides, rational conditional probabilities and rational lower approximations of each square root, splitBound proves the scaled inequality for a specified split. allSheets checks the union cost. Disintegration, path existence, Haar integration and the Wilson estimates were checked by hand only.
 
 ## Tried on
 

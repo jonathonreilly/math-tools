@@ -30,5 +30,5 @@ The lower bound averages over parities. The constants depend on \(J\), in partic
 
 ## Tried on
 
-- Yang–Mills (2026-12-26). ARGUED, worth testing on a **difference** of boxes. Use an exact central insertion as a control variate for the energy derivative, then check whether every extensive coefficient cancels before bounding absolute values. CHECKED failure of a literal reduction to positive center plaquette weights in [the cube test](../work/transfer.md). An order-volume remainder alone fails.
+- Yang–Mills (2026-12-26). ARGUED, worth testing on a **difference** of boxes. Use an exact central insertion as a control variate for the energy derivative, then check whether every extensive coefficient cancels before bounding absolute values. CHECKED failure of a literal reduction to positive center plaquette weights in [the cube test](../work/2026-12-26/b22/transfer.md). An order-volume remainder alone fails.
 - Three-dimensional Ising critical energy fluctuations (2026-12-26). ARGUED, open. The parity observable can replace connectivity at any scale dominating the square root of volume. Test the proposed normalization first.

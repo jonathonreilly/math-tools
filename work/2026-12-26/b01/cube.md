@@ -1,6 +1,6 @@
 # Where six-face marginal correction loses uniformity
 
-**CHECKED by hand · 26 December 2026.** This is a transfer test of the [six-offset lemma](https://hexagonmath.org/2612.08358v1) in the auxiliary-items section. The Wilson statements below are my derivation. Two algebraic identities have [Lean proofs](../../../work/2026-12-26/b01/Cube.lean). The measure and asymptotic arguments are hand proofs only. No gap conclusion follows.
+**CHECKED by hand · 26 December 2026.** This is a transfer test of the [six-offset lemma](https://hexagonmath.org/2612.08358v1) in the auxiliary-items section. The Wilson statements below are my derivation. Two algebraic identities have [Lean proofs](Cube.lean). The measure and asymptotic arguments are hand proofs only. No gap conclusion follows.
 
 ## A precise failure on periodic SU(2) boxes
 

@@ -26,7 +26,7 @@ For a mark coming from a variable, substitute a chain longer than both equation 
 
 ## Limits
 
-CHECKED correction to p. 8. A deterministic parallel need not retain one successor depth after masking. Take (a.x + a²)∥a¹ with x=a¹. Its successor depths are 2,2,2. After x becomes 0 they are 1,2,2. The attached file actually calls det_cover_D1, which uses the additive list bound. [Independent proof of that bound and example](../work/MaskedDepth.lean) and [kernel log](../work/mask-1.log). This check concerns the depth recursion. I did not replay the imported benchmark or verify every simulation and congruence lemma.
+CHECKED correction to p. 8. A deterministic parallel need not retain one successor depth after masking. Take (a.x + a²)∥a¹ with x=a¹. Its successor depths are 2,2,2. After x becomes 0 they are 1,2,2. The attached file actually calls det_cover_D1, which uses the additive list bound. [Independent proof of that bound and example](../work/2026-12-26/b17/MaskedDepth.lean) and kernel log. This check concerns the depth recursion. I did not replay the imported benchmark or verify every simulation and congruence lemma.
 
 ## Tried on
 

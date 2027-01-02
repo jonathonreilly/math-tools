@@ -15,7 +15,7 @@ found: 2026-12-26
 **PROVED.** In dimension at least three let \(M_i\), \(i=1,2,3\), be diagonal with first three entries \(3(1+(R-1)1_{i=j})/(R+2)\) in coordinate \(j\), \(R>1\), and remaining entries one. Given probability vectors \(w,b\) with positive entries, set \(U=\sum w_i M_i,\ V=\sum b_i M_i\). If \(a=(\sum b_i/w_i)/(R+2)<\min_j b_j/w_j\), there are three regions each with layered effective covariance \(U\) and with pooled spatial mean \(V\). In region \(j\) use stripes normal to \(j\), of fractions
 \[
  p_i^j=w_i(1+(R-1)1_{i=j})/[1+(R-1)w_j],\quad
- t_j=[1+(R-1)w_j](b_j/w_j-a)/(R-1)
+ t_j=1+(R-1)w_j/(R-1)
 \]
 where \(t_j\) is that region's share.
 

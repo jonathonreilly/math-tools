@@ -67,7 +67,7 @@ Let $F_i$ be log partition with $i$ axes doubled from $D$ at the same bare coupl
 $$16F_0-F_4=8A_0+4A_1+2A_2+A_3\le15/1500=1/100$$
 has no volume multiplier. The covariance hypotheses (3) still contain the entire transverse sum.
 
-**What is checked in Lean.** [Seam.lean](../../../work/2026-12-26/b04/Seam.lean) proves (1) from the scalar identities and inequalities, (2), iteration along any finite list, the conversion from a log upper bound to the one-direction threshold and the four-direction arithmetic over an ordered commutative ring. [FirstStep.lean](../../../work/2026-12-26/b04/FirstStep.lean) checks the improved first step and [SeamNumbers.lean](../../../work/2026-12-26/b04/SeamNumbers.lean) checks the outer rational margin and the original symmetric budget. See scalar log, first step log and margin log. The analytic arguments, group integrals, Hilbert-space identities, log estimate, trade-off and Wilson input (3) are outside these files. No mass gap or Wilson bound is kernel-certified here.
+**What is checked in Lean.** [Seam.lean](Seam.lean) proves (1) from the scalar identities and inequalities, (2), iteration along any finite list, the conversion from a log upper bound to the one-direction threshold and the four-direction arithmetic over an ordered commutative ring. [FirstStep.lean](FirstStep.lean) checks the improved first step and [SeamNumbers.lean](SeamNumbers.lean) checks the outer rational margin and the original symmetric budget. See scalar log, first step log and margin log. The analytic arguments, group integrals, Hilbert-space identities, log estimate, trade-off and Wilson input (3) are outside these files. No mass gap or Wilson bound is kernel-certified here.
 
 ## 4. Controls and the first experiment
 

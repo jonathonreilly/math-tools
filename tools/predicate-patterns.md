@@ -34,7 +34,7 @@ Both liftings are monotone in their predicates and natural under inverse images.
 
 CHECKED. Larger A shrinks R_A, making the implication easier. Pulling back predicates pulls back R_A exactly, giving naturality. Given a Lr b, send y to its pattern g(y)={i : r[A]_i(y)}. Then r⊆(id,g)^{-1}R_A. Apply the left test at G(g)b and pull membership back along g. Conversely write a=F(f)u and take A_i={f(i)}. The left test holds since R_A(f(i),c) implies c(i). The right test is precisely the pullback of r along f. This argument avoids representing b by a finite generator.
 
-The paper instead quantifies over all finite target sets on the left and uses finite support of b to justify that restriction. [Independent Lean proof](../work/PredicateTests.lean) and [kernel log](../work/predicate-1.log). Each test includes proofs of monotonicity and naturality. The theorem quantifies over canonical indices directly. Only identity preservation is needed in addition to the two laws for L.
+The paper instead quantifies over all finite target sets on the left and uses finite support of b to justify that restriction. [Independent Lean proof](../work/2026-12-26/b17/PredicateTests.lean) and kernel log. Each test includes proofs of monotonicity and naturality. The theorem quantifies over canonical indices directly. Only identity preservation is needed in addition to the two laws for L.
 
 ## Limits
 

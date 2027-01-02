@@ -38,7 +38,7 @@ CHECKED quantitative argument. Write λ_z=R/(z−b) for z∈J and S_k=Σ_J m_z �
 \]
 Use the geometric sum and S²=|S|². Choose L making the bounds <B/(4A) and <B/4 respectively. If S≤t=B/(4A) throughout, then S²+AS≤2At since |S|≤A. Averaging contradicts the two bounds. Apply also to −S. For even functions at zero the opposite points have identical multiplicities. Squaring their phases merges them without cancellation and cannot produce 1 because no zero is real.
 
-[Lean proof for finite rational observations](../work/SignWindow.lean) and [log](../work/sign-final.log). The analytic statement and real version of the displayed inequality were checked by hand.
+[Lean proof for finite rational observations](../work/2026-12-26/b17/SignWindow.lean) and log. The analytic statement and real version of the displayed inequality were checked by hand.
 
 ## Limits
 

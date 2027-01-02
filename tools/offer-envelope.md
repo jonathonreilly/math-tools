@@ -36,7 +36,7 @@ G=r+x-3(z+y)+4[BK(z-y+x)+(B+AK)(y-x)+AHx]\ge0 .
 $$
 Initially take $x>0$ and $u,v<r$. With $S=(y+u+z)/(r+y+z)$, the slopes are $A=\min((y+u)/(r+y-v),S)$ and $B=\max(z/(z+v),S)$. Swap $(y,u,v)$ for $(x,v,u)$ to get $H,K$. If the first middle point is inactive, reduce $v$ to $z(r-u)/(z+y+u)$. This makes it collinear, leaving $A,B$ fixed and weakly decreasing $H,K$. Do the same for the second row by decreasing $u$ to $z(r-v)/(z+x+v)$ if necessary. The first constraint stays active. Each change can only decrease $G$.
 
-Scale to $z=1$, denote the rescaled $u,v$ by $p,q$, and write $r=p+q+w(y+p)$, so $w\ge q$. The slopes become $1/(1+w),1/(1+q),(x+q)/(x+q+w(y+p)),1/(1+p)$ in order. Set $T=X+J+K_0,\ x=X/T,\ y=(X+J)/T,\ q=q'/R,\ w=w'/R,\ p=U/(R+q')$. The variables are nonnegative with $R,T>0$. Put $Q=R+q', W=R+w', L=Q+U$ and $D_*=Q(RX+q'T)+w'(Q(X+J)+UT)$. Clearing by $RQLWTD_*>0$ gives the numerator in [the sign check](../work/Offers.lean) where the function arguments stand for $R,q',w',U,X,J,K_0$.
+Scale to $z=1$, denote the rescaled $u,v$ by $p,q$, and write $r=p+q+w(y+p)$, so $w\ge q$. The slopes become $1/(1+w),1/(1+q),(x+q)/(x+q+w(y+p)),1/(1+p)$ in order. Set $T=X+J+K_0,\ x=X/T,\ y=(X+J)/T,\ q=q'/R,\ w=w'/R,\ p=U/(R+q')$. The variables are nonnegative with $R,T>0$. Put $Q=R+q', W=R+w', L=Q+U$ and $D_*=Q(RX+q'T)+w'(Q(X+J)+UT)$. Clearing by $RQLWTD_*>0$ gives the numerator in [the sign check](../work/2026-12-26/b32/Offers.lean) where the function arguments stand for $R,q',w',U,X,J,K_0$.
 
 In detail write $Y=X+J$ and $P=(RU+q'Q+w'U)T+w'QY+RQ(X-3(T+Y))$. The cleared polynomial is
 $$

@@ -53,7 +53,7 @@ It satisfies the same polynomial hypotheses and is \(O(e^{-c' n\sqrt\delta})\) b
 
 **CHECKED · sharpness by another construction.** Push uniform measure on the \(d\)-torus to \(v=(2d)^{-1}\sum_{i=1}^d(1+\cos\theta_i)\). Use the uniform grid of \(L^d\) points for \(\rho_L\). All moments of order \(j<L\) agree by Fourier orthogonality. Above that, error at most one suffices with \(C=e^c\). Each atom weighs at least \(L^{-d}\). Yet \(b=1\), and \(1-v\asymp|\theta|^2\) near the unique maximum. Thus every smaller inverse moment is finite, the critical one diverges logarithmically, and \(M_j\asymp j^{-d/2}\) by Gaussian comparison. Scaling \(v\) by factors tending to one from below gives the same logarithmic order for positive edge deficits.
 
-**CHECKED in Lean.** [EdgeChecks.lean](../work/EdgeChecks.lean) proves the identity \((1-z)F_n=1-T_n\) for the unnormalized filter with \(F_0=0,F_1=1,F_{n+2}=2F_{n+1}-F_n+2T_{n+1}\), the single-node identity, finite summation of the square bound, and error absorption. See [axioms](../work/edge-2.log). Infinite sums, estimates on coefficients and limits are hand arguments.
+**CHECKED in Lean.** [EdgeChecks.lean](../work/2026-12-26/b25/EdgeChecks.lean) proves the identity \((1-z)F_n=1-T_n\) for the unnormalized filter with \(F_0=0,F_1=1,F_{n+2}=2F_{n+1}-F_n+2T_{n+1}\), the single-node identity, finite summation of the square bound, and error absorption. See axioms. Infinite sums, estimates on coefficients and limits are hand arguments.
 
 ## Limits
 

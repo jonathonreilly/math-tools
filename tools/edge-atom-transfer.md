@@ -73,5 +73,5 @@ A fixed number of moments cannot give the same conclusion. The algebraic-error v
 
 ## Tried on
 
-- Yang–Mills (2026-12-26) — ARGUED, open. Use \(v=e^{-\tau E}\) at a fixed physical time on spatial boxes, after removing the vacuum. Seek weights with a polynomial atom floor, a bounded total and a uniform inverse moment of order d/2. Reject the ordinary heat trace per spatial volume first. Products of independent excited modes make it grow exponentially in volume. A local field avoids that cost but can have zero overlap with the lightest state. See [the survey](../coverage.md) for the precise test.
+- Yang–Mills (2026-12-26) — ARGUED, open. Use \(v=e^{-\tau E}\) at a fixed physical time on spatial boxes, after removing the vacuum. Seek weights with a polynomial atom floor, a bounded total and a uniform inverse moment of order d/2. Reject the ordinary heat trace per spatial volume first. Products of independent excited modes make it grow exponentially in volume. A local field avoids that cost but can have zero overlap with the lightest state. See [the survey](../coverage/2026-12-26.md) for the precise test.
 - Critical phenomena (2026-12-26) — ARGUED, untested for a four-dimensional Lee–Yang scaling edge. First check whether an atom of weight at least a constant times the inverse volume persists near the edge.

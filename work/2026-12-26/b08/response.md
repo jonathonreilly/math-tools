@@ -1,6 +1,6 @@
 # Testing a Wilson cut with a hidden pairing
 
-**CHECKED finite reduction by hand. ARGUED research target.** This is my extension of the [weighted switch](../../../work/2026-12-26/b08/weighted.md), prompted by the oriented switching and two-mark estimates of [2612.08195, §3.5 and §5](https://hexagonmath.org/pdf/2612.08195v1#page=44). That paper treats spin systems. The following interpolation and the Wilson question are mine. There is no estimate here at weak Wilson coupling.
+**CHECKED finite reduction by hand. ARGUED research target.** This is my extension of the [weighted switch](weighted.md), prompted by the oriented switching and two-mark estimates of [2612.08195, §3.5 and §5](https://hexagonmath.org/pdf/2612.08195v1#page=44). That paper treats spin systems. The following interpolation and the Wilson question are mine. There is no estimate here at weak Wilson coupling.
 
 ## The question to try first
 
@@ -71,7 +71,7 @@ It changes sign under \(\tau\). When \(\|F\|_{L^2(Q)}>0\),
 \]
 A certified excess over \(1/\sqrt{3002}\) rules out the proposed common allocation. Success on this projection alone says nothing about other observables. For an exact conditional estimator of \(c_t\), use \((\sigma_1-\sigma_2)(A_1-A_2)/2\) from two independent conditional draws. To estimate \(c_t^2\) multiply two independent such estimates at the **same** ends and parameter. This is an identity, with no claim of easy sampling or small variance.
 
-**ARGUED.** First seek a bound on the difference in the two conditional mean scores, allowing sharp peaks in \(t\). A proof would have to distinguish the nonabelian dynamics and control all spatial modes on a fixed physical box. No simulation or bound on the four-dimensional SU(2) response has been performed. The [finite gauge calculations](../../../work/2026-12-26/b08/finite.md) test the method in two dimensions by conditioning on a sum of two scores. As a check, the circle convolution in [weighted.md](weighted.md) forces \(L^2\ge11/27\) for any admissible interpolation, since \(R=5/27\). It is a counterexample to a symmetry-only inference, not a computation of four-dimensional compact U(1).
+**ARGUED.** First seek a bound on the difference in the two conditional mean scores, allowing sharp peaks in \(t\). A proof would have to distinguish the nonabelian dynamics and control all spatial modes on a fixed physical box. No simulation or bound on the four-dimensional SU(2) response has been performed. The [finite gauge calculations](finite.md) test the method in two dimensions by conditioning on a sum of two scores. As a check, the circle convolution in [weighted.md](weighted.md) forces \(L^2\ge11/27\) for any admissible interpolation, since \(R=5/27\). It is a counterexample to a symmetry-only inference, not a computation of four-dimensional compact U(1).
 
 ## Why the order of integration matters
 
@@ -105,4 +105,4 @@ Sending \(s\) down to zero proves divergence. Thus even on a model passing the d
 
 ## Verification scope
 
-**CHECKED.** [Response.lean](../../../work/2026-12-26/b08/Response.lean) with kernel log, Lean 4.33.1, Init, one thread and 700 MB cap. It verifies the branch-score numerator, its cancellation under a common shift, the scalar transformation identity, the finite weighted-sum expansion assuming the pointwise squared-bias identity, two binary polynomials and both numerical budgets. The involution, differentiation, integrals, scaling limit, gauge calculation and model-specific estimates are outside the kernel check.
+**CHECKED.** [Response.lean](Response.lean) with kernel log, Lean 4.33.1, Init, one thread and 700 MB cap. It verifies the branch-score numerator, its cancellation under a common shift, the scalar transformation identity, the finite weighted-sum expansion assuming the pointwise squared-bias identity, two binary polynomials and both numerical budgets. The involution, differentiation, integrals, scaling limit, gauge calculation and model-specific estimates are outside the kernel check.

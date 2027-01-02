@@ -32,7 +32,7 @@ For the lower bound put $\pi_j=\Pr(\text{accept},j\in H_r)/m$ and $t=\sqrt{\oper
 $$
 |b\cdot\mu|\le t\sigma+2\|b\|_2\|\pi\|_2.
 $$
-For integer $k\ge0$, $(1+d)^k-1\ge kd$. Conditional independence gives expected common hits at least $m^2\sum_j\pi_j^2$ by Jensen. Hence $B\ge t^2+d\|\pi\|_2^2$. Apply weighted Cauchy. The [Lean calculation](../work/Routes.lean) checks the final polynomial inequality.
+For integer $k\ge0$, $(1+d)^k-1\ge kd$. Conditional independence gives expected common hits at least $m^2\sum_j\pi_j^2$ by Jensen. Hence $B\ge t^2+d\|\pi\|_2^2$. Apply weighted Cauchy. The [Lean calculation](../work/2026-12-26/b31/Routes.lean) checks the final polynomial inequality.
 
 ## Limits
 
@@ -41,4 +41,4 @@ For integer $k\ge0$, $(1+d)^k-1\ge kd$. Conditional independence gives expected 
 ## Tried on
 
 - **CHECKED · Product channel (2026-12-28), obstruction works.** Take $N$ independent fair sign pairs of correlation $\rho=1/(100\sqrt N)$ and an independent replica. Swap the second members of all pairs. For $f_j=(x_j-x'_j)(y_j-y'_j)/4$ one has $\mu_j=\rho/2$ and $\operatorname{Var}(\sum f_j)\le N$. Taking all $b_j=1$ forces $B\ge d/[40000(d+4)]$. Yet the affinity is $(1-\rho^2/2)^N\ge1-1/20000$. A vanishing route cost at fixed $\kappa$ is impossible even here.
-- **ARGUED · Yang–Mills (2026-12-28), open.** Replace the signs by normalized traces of disjoint based loops and their opposite-slice partners. The observable mean is half the cross-slice covariance. A lower test above $1/1500$ excludes this uniform per-rectangle budget. The [worked Wilson test](../work/wilson.md) explains the normalization, a center-sensitive control and its limitations. No such covariance estimate is assumed.
+- **ARGUED · Yang–Mills (2026-12-28), open.** Replace the signs by normalized traces of disjoint based loops and their opposite-slice partners. The observable mean is half the cross-slice covariance. A lower test above $1/1500$ excludes this uniform per-rectangle budget. The [worked Wilson test](../work/2026-12-26/b31/wilson.md) explains the normalization, a center-sensitive control and its limitations. No such covariance estimate is assumed.

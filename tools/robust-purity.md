@@ -47,7 +47,7 @@ Only the adverse part of the excess weight is charged. More generally a trial \(
 
 CHECKED. Directly minimizing the ratio at corners is unsound. Two orthogonal unit columns with weights \((r,2)\), \(1\le r\le4\), have purity \(5/9\) at either endpoint and \(1/2\) at \(r=2\). Linearize first. The theorem concerns full order intervals with known column directions. For a smaller correlated set it remains sufficient. Relative changes of direction require an additional estimate. Finding \(H\) can still be as hard as estimating the original operator.
 
-[Lean algebra](../work/Global.lean) and [log](../work/Global.log) check the cleared mixture identity, the supporting inequality from homogeneous optimality, the squared-distance implication and example arithmetic. [Endpoint proof](../work/Affinity.lean) covers finite columns. The Hilbert space, integration and closure steps are by hand.
+[Lean algebra](../work/2026-12-26/b20/Global.lean) and log check the cleared mixture identity, the supporting inequality from homogeneous optimality, the squared-distance implication and example arithmetic. [Endpoint proof](../work/2026-12-26/b20/Affinity.lean) covers finite columns. The Hilbert space, integration and closure steps are by hand.
 
 ## Tried on
 

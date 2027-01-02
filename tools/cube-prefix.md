@@ -18,11 +18,11 @@ PROVED for the stated blocks. CITED general cube fact, CHECKED by induction. On 
 
 CHECKED. Process the last bit after the two smaller cubes. Pointwise minimum and maximum preserve all earlier inequalities and order corresponding entries across the two halves. Every target labeling is already fixed. Enumerate by starting with both one-bit values on a singleton, then forming ordered pairs of smaller maps \(u\le v\). Thresholding at any value commutes with each comparator and detects any strict output inversion. Permutations of the input multiset are automatic.
 
-CHECKED. On blocks of 8, 4 and 1 wires this gives \(20\cdot6\cdot2=240\) states. Applying the next 13 gates of Table 2 leaves 63 distinct outputs. The last 16 gates suffice. The scan's [second implementation](../work/Network.lean) uses one integer per wire. With \(N=8192\), mask \((2^N-1)/(2^{2^i}+1)\) alternates runs of \(2^i\) ones and zeros from the low end, by geometric summation. Thus the rows run over all complemented 13-bit indices. AND and OR implement the gates. Lean checked adjacent inclusions after all 45 gates. The interpretation of masks and the threshold argument here are by hand.
+CHECKED. On blocks of 8, 4 and 1 wires this gives \(20\cdot6\cdot2=240\) states. Applying the next 13 gates of Table 2 leaves 63 distinct outputs. The last 16 gates suffice. The scan's [second implementation](../work/2026-12-26/b19/Network.lean) uses one integer per wire. With \(N=8192\), mask \((2^N-1)/(2^{2^i}+1)\) alternates runs of \(2^i\) ones and zeros from the low end, by geometric summation. Thus the rows run over all complemented 13-bit indices. AND and OR implement the gates. Lean checked adjacent inclusions after all 45 gates. The interpretation of masks and the threshold argument here are by hand.
 
 ## Limits
 
-CHECKED. The paper's example has equal adjacent sorted pairs on its first block, so the second layer keeps 0101. [Direct computation](../work/Stages.lean) leaves a descent at wires 7 and 8 after stage B. The final result stands. Dedekind numbers grow too quickly to make large single blocks cheap. Supersets of the true intermediate image are safe for inclusion proofs, subsets are not.
+CHECKED. The paper's example has equal adjacent sorted pairs on its first block, so the second layer keeps 0101. [Direct computation](../work/2026-12-26/b19/Stages.lean) leaves a descent at wires 7 and 8 after stage B. The final result stands. Dedekind numbers grow too quickly to make large single blocks cheap. Supersets of the true intermediate image are safe for inclusion proofs, subsets are not.
 
 ## Tried on
 

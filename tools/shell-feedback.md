@@ -30,4 +30,4 @@ The log cross ratio of the four constant assignments on the two patches in the o
 
 ## Tried on
 
-- **ARGUED** Yang–Mills (2026-12-27), no direct use seen. A positive cone of shell observables and covariance domination after pinning are missing. Test the proposed cone under a single holonomy tilt first. The one-plaquette ordering reversal in [the pin test](../work/Pin.md) cautions against assuming a ferromagnetic order.
+- **ARGUED** Yang–Mills (2026-12-27), no direct use seen. A positive cone of shell observables and covariance domination after pinning are missing. Test the proposed cone under a single holonomy tilt first. The one-plaquette ordering reversal in [the pin test](../work/2026-12-26/b28/Pin.md) cautions against assuming a ferromagnetic order.

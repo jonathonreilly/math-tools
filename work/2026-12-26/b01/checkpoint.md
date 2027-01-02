@@ -8,7 +8,7 @@ The 25 versioned identifiers and exact landing URLs are in papers.tsv. access.lo
 - [Cube.lean](Cube.lean) initially failed to simplify an ordered product and then selected a later subexpression. The final proof fixes the order and rewrites specified prefixes. See first, rewrite and accepted logs.
 - [Corner.lean](Corner.lean) exceeded the configured Lean memory limits on a full expansion and the first split. Symbolic coefficients for the two support lines and disabling unused linear arithmetic kept the proof within the limit. See initial, split and accepted logs.
 - [Affinity.lean](Affinity.lean) first needed explicit witnesses of nonnegative products. It now checks the scalar implications over an ordered commutative ring. See initial and accepted logs.
-- Accepted checks used Lean 4.33.1, one worker, sequentially. Cube and Affinity used -M650. Corner used -M740. The failed attempts have no proof weight. No paper repository, outside theorem development or lane verification was run. The log checks in [validate.py](../../../work/2026-12-26/b01/validate.py) read the accepted receipts without rerunning the proofs.
+- Accepted checks used Lean 4.33.1, one worker, sequentially. Cube and Affinity used -M650. Corner used -M740. The failed attempts have no proof weight. No paper repository, outside theorem development or lane verification was run. The log checks in [validate.py](validate.py) read the accepted receipts without rerunning the proofs.
 
 ## Remaining mathematical obligations
 

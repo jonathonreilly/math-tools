@@ -1,6 +1,6 @@
 # An exact finite gauge test of the pairing response
 
-**CHECKED.** I tested the [hidden pairing](../../../work/2026-12-26/b08/response.md) on a two-dimensional periodic lattice with three spatial links, \(D=18\) time steps and \(\beta=4\log 2\). This is one doubling direction in a finite model. There is no continuum claim. The price is the same \(L^2\le 1/3002\) allocated per rectangle in the four-dimensional question.
+**CHECKED.** I tested the [hidden pairing](response.md) on a two-dimensional periodic lattice with three spatial links, \(D=18\) time steps and \(\beta=4\log 2\). This is one doubling direction in a finite model. There is no continuum claim. The price is the same \(L^2\le 1/3002\) allocated per rectangle in the four-dimensional question.
 
 | Group | \(1-R\) | Lower bound on \(L^2\) | Upper bound on \(L^2\) | Allocation |
 |---|---:|---:|---:|---|
@@ -14,7 +14,7 @@ All three numerical columns are in units of \(10^{-12}\), rounded outwards. The 
 
 For \(Q_8=\{\pm1,\pm i,\pm j,\pm k\}\) and its subgroup \(C_4=\{\pm1,\pm i\}\) use unit quaternions and the Wilson normalized trace. Write \(s=-1\). For the third group use a distinguished nonidentity element \(s\) and the direct sum of its four real characters taking value \(-1\) on \(s\), divided by four when taking the trace. In all examples the normalized character \(w(g)\) is \(1,-1,0\) according as \(g=1,g=s\), or neither. The third representation is a control with the same local table as the first. It is not an embedding of \(C_2^3\) into SU(2).
 
-In the notation of the [Wilson cut](../../../work/2026-12-26/b08/response.md), take a time step's transported lower links \(a\) and upper links \(b\). Write \(a\cdot b=w(ab^{-1})\). Include the same constant on every plaquette, so a straight weight is \(2^{4+4a\cdot b}\). Extra constant factors cancel. On the middle step of a nine-step half path use paired edge weight
+In the notation of the [Wilson cut](response.md), take a time step's transported lower links \(a\) and upper links \(b\). Write \(a\cdot b=w(ab^{-1})\). Include the same constant on every plaquette, so a straight weight is \(2^{4+4a\cdot b}\). Extra constant factors cancel. On the middle step of a nine-step half path use paired edge weight
 \[
  2^{8+4H}x^{4+J-H},\quad
  H=a_1\cdot b_1+a_2\cdot b_2,\quad J=a_1\cdot b_2+a_2\cdot b_1,\quad
@@ -58,4 +58,4 @@ The two computations agree as fractions in all three cases.
 
 ## Files and limits
 
-[Exact computation](../../../work/2026-12-26/b08/finite_gauge.py) via `python3 -I work/finite_gauge.py`, two subgroup results, abelian control. The control uses the same program with `--control`. [FiniteGauge.lean](../../../work/2026-12-26/b08/FiniteGauge.lean) and kernel output check the three spectral price comparisons given the integer lists, a one-sided finite coefficient comparison on natural numbers, and the implications of the rounded length bounds. They do not certify the Python arrays, the character reduction or integration. The example deliberately has a short solvable spatial circle. A growing three-dimensional spatial boundary at weak Wilson coupling is a different estimate.
+[Exact computation](finite_gauge.py) via `python3 -I work/finite_gauge.py`, two subgroup results, abelian control. The control uses the same program with `--control`. [FiniteGauge.lean](FiniteGauge.lean) and kernel output check the three spectral price comparisons given the integer lists, a one-sided finite coefficient comparison on natural numbers, and the implications of the rounded length bounds. They do not certify the Python arrays, the character reduction or integration. The example deliberately has a short solvable spatial circle. A growing three-dimensional spatial boundary at weak Wilson coupling is a different estimate.

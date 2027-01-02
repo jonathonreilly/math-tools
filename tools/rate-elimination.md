@@ -24,7 +24,7 @@ The positive kernel propagates the signs backwards. In Laplace coordinates save 
  
 CHECKED independently for two emitters. In units $\tau=2u$ both successive downward rates are 2. From initial excitation probability $p$ the population of the symmetric one-excitation state is $[2p(1-p)+2\tau p^2]e^{-2\tau}$, by integrating the feed $2p^2e^{-2\tau}$. The double-to-zero coherence is $p(1-p)e^{-\tau}$ since the decay rate there is half the upper population rate. Subtract half that one-excitation population from the coherence and multiply by $(1+x)^2$, $x=p/(1-p)$. This gives $H=x(e^{-2u}-e^{-4u})-2u x^2e^{-4u}$. At $x=1$ the rates $4,4,2$ give saved values $0,0,4$, proving strict positivity with a double zero at the origin.
 
-For a moving simple root with $H_x<0$, the paper tests $HH_{ux}-H_xH_u$ after shifting $x=1+z$ once the root is known to exceed one. At the root this reduces to $-H_xH_u$. Here the mixed expression divided by $x^2$ is $(4u-2)e^{-6u}+2e^{-8u}$. Elimination at $8,6,6$ gives $0,0,8$. [Lean](../work/Checks.lean) checks the polynomial expansion, both elimination tables and a negative control. It does not check the differential equation.
+For a moving simple root with $H_x<0$, the paper tests $HH_{ux}-H_xH_u$ after shifting $x=1+z$ once the root is known to exceed one. At the root this reduces to $-H_xH_u$. Here the mixed expression divided by $x^2$ is $(4u-2)e^{-6u}+2e^{-8u}$. Elimination at $8,6,6$ gives $0,0,8$. [Lean](../work/2026-12-26/b34/Checks.lean) checks the polynomial expansion, both elimination tables and a negative control. It does not check the differential equation.
 
 ## Limits
 

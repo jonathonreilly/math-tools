@@ -24,7 +24,7 @@ $$|A(s)|\le\rho^{|B|-|U|}\prod_{S\in s}|\xi|a_S
 \le\rho^{|B|}\prod_{S\in s}w_S,\qquad w_S=|\xi|a_S\rho^{-|S|}.$$
 This also holds for lists with repetitions, since the same suprema can be used repeatedly. The negative exponent is harmless when supports overlap. No conditional independence of the interactions is assumed.
 
-**CHECKED by Lean kernel.** [Block.lean](../work/Block.lean), theorem Block.interaction_bound, proves that for any finite list of decisions, the binary expansion including or omitting each decision has size at most $C\prod(1+w_S)$ if its terms have size $\le C\prod_{S\in s}w_S$. The ordered arithmetic laws and subadditivity of size are explicit hypotheses. Lean 4.32.0, Init only, no axioms reported. [Log](../work/lean.log) includes earlier memory failures of larger imports. The complex absolute value instance, the term estimate and the remaining analysis are hand arguments.
+**CHECKED by Lean kernel.** [Block.lean](../work/2026-12-26/b18/Block.lean), theorem Block.interaction_bound, proves that for any finite list of decisions, the binary expansion including or omitting each decision has size at most $C\prod(1+w_S)$ if its terms have size $\le C\prod_{S\in s}w_S$. The ordered arithmetic laws and subadditivity of size are explicit hypotheses. Lean 4.32.0, Init only, no axioms reported. Log includes earlier memory failures of larger imports. The complex absolute value instance, the term estimate and the remaining analysis are hand arguments.
 
 **ARGUED.** Take $C=\rho^{|B|}$ and apply $1+x\le e^x$. A growing exponent is acceptable provided it consumes only a fixed fraction of $|B|\log(1/\rho)$.
 

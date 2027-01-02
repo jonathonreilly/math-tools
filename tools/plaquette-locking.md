@@ -60,7 +60,7 @@ There are at most n·8^{n−1} such paths. One of four coordinate parity classes
 
 The argument above proves an upper bound on the mass available to a particular shared-submeasure proof. It gives **no upper bound on the affinity**. On E, exchanging components touching time n preserves the flagged joint law and fixes time zero. The event is unchanged. For the two-copy law Q of both starts and both midpoints and midpoint swap τ, this yields Aff(Q,τQ)≥P(E). For a symmetric positive pointwise half-period kernel K, integrating the four factors gives Aff(Q,τQ)=Tr(K⁴)/(Tr K²)². See the existing replica-switch and slice-affinity library entries. The right side P(E) in that lower bound tends to zero, so this certificate alone fails. Reweighting, additional continuous rotations, signed decompositions, competing switches on different samples and interactions after block integration are outside the claim.
 
-CHECKED kernel scope. [LocalSwitch.lean](../work/LocalSwitch.lean) and [log](../work/lean-final.log) check the seven-cut inequality on integer masses, the common-denominator arithmetic, constants and path count. The real inequalities are derived above. No Lean proof of the gauge, measure, reflection, topology or Wilson statements is claimed.
+CHECKED kernel scope. [LocalSwitch.lean](../work/2026-12-26/b17/LocalSwitch.lean) and log check the seven-cut inequality on integer masses, the common-denominator arithmetic, constants and path count. The real inequalities are derived above. No Lean proof of the gauge, measure, reflection, topology or Wilson statements is claimed.
 
 ## Tried on
 

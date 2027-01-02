@@ -27,7 +27,7 @@ is nonnegative. This also verifies the factors of two.
 
 **CHECKED scope.** If arbitrary endpoint weights are allowed, choosing \(s=h/\int h\) attains the harmonic bound. By Cauchy \(R^2\le\int h\) since \(\int(a+b)/2=1\). Thus merely optimizing over every such weight gives a problem comparable to the starting one. The proposal is to estimate a **specific local path weight** using separated slabs.
 
-For each rectangle of the [four-step trace calculation](../../../work/2026-12-26/b08/transfer.md), use its own \(T\) and the same coupling. If \(\sum_{j=0}^3 2^{3-j}v_j\le1/100\), then the torus defect is at most \(1/100\). In particular each \(v_j\le1/1500\) suffices. One can choose even physical multiplier \(r\) on S1b, so even \(D=rL^k\) is compatible with that sufficient route. This is a restriction on the search. No implication from an arbitrary odd seed to this test is assumed.
+For each rectangle of the [four-step trace calculation](transfer.md), use its own \(T\) and the same coupling. If \(\sum_{j=0}^3 2^{3-j}v_j\le1/100\), then the torus defect is at most \(1/100\). In particular each \(v_j\le1/1500\) suffices. One can choose even physical multiplier \(r\) on S1b, so even \(D=rL^k\) is compatible with that sufficient route. This is a restriction on the search. No implication from an arbitrary odd seed to this test is assumed.
 
 ## A weight with no signed colors
 
@@ -68,8 +68,8 @@ The last strict bound also follows from the non-strict integer check below since
 
 **CHECKED by hand.** On the circle with Haar probability take the convolution kernel \((1-r^2)/(1-2r\cos\theta+r^2)\), \(r=2^{-1/D}\). Its Fourier eigenvalues are \(r^{|n|}\) by geometric series. The traces at \(D,2D\) are 3 and \(5/3\), so \(R=5/27\). Every admissible weight therefore has \(v\ge22/5\). This is a toy family, not the four-dimensional abelian Wilson theory. It shows that positivity, time reversal and an exact switch by themselves cannot ensure low variance.
 
-**ARGUED.** I would test the [hidden pairing response](../../../work/2026-12-26/b08/response.md) first, then this weighted comparison before attempting thousands of capped stages. It already has a legal switch and a direct observable on even rectangles. What remains is a bound on a relative fluctuation after conditioning. A proof using only a common kernel symmetry could not clear the negative comparison. Neither example supplies the missing SU(2) estimate.
+**ARGUED.** I would test the [hidden pairing response](response.md) first, then this weighted comparison before attempting thousands of capped stages. It already has a legal switch and a direct observable on even rectangles. What remains is a bound on a relative fluctuation after conditioning. A proof using only a common kernel symmetry could not clear the negative comparison. Neither example supplies the missing SU(2) estimate.
 
 ## Verification scope
 
-**CHECKED.** [Switch.lean](../../../work/2026-12-26/b08/Switch.lean) and switch.log use Lean 4.33.1, one thread, a 700 MB cap and Init. The kernel checks both polynomial identities, the sum of rectangle weights, the bounds on powers of two, the two exact numerical inequalities with denominators cleared, and the independent eigenvalue comparison. The probability, operator and continuum arguments were not formalized. The two earlier switch logs record memory-limit failures with broader imports.
+**CHECKED.** [Switch.lean](Switch.lean) and switch.log use Lean 4.33.1, one thread, a 700 MB cap and Init. The kernel checks both polynomial identities, the sum of rectangle weights, the bounds on powers of two, the two exact numerical inequalities with denominators cleared, and the independent eigenvalue comparison. The probability, operator and continuum arguments were not formalized. The two earlier switch logs record memory-limit failures with broader imports.

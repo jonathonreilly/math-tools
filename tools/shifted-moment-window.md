@@ -28,5 +28,5 @@ The relative tail is controlled on the numerator law. An absolute truncation of 
 
 ## Tried on
 
-- Yang–Mills (2026-12-28) — ARGUED take the sixteen independent small boxes and the doubled box, $M=96D^4$ plaquettes each, $X=\sum_p(1+\Re\operatorname{tr} U_p/2)$ on SU(2). Test the last retained moment first and check how Haar contractions distinguish U(1). The application is open. See [the detailed test](../coverage.md#the-shifted-moment-test).
+- Yang–Mills (2026-12-28) — ARGUED take the sixteen independent small boxes and the doubled box, $M=96D^4$ plaquettes each, $X=\sum_p(1+\Re\operatorname{tr} U_p/2)$ on SU(2). Test the last retained moment first and check how Haar contractions distinguish U(1). The application is open. See [the detailed test](../coverage/2026-12-26.md).
 - Finite spin models (2026-12-28) — ARGUED compare different boundary identifications using moments under the product reference law, with deterministic rounding only after the common exponential is removed.

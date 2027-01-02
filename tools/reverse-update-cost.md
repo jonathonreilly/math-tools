@@ -32,5 +32,5 @@ An unconditioned drift bound alone does not bound the conditional expectation. E
 
 ## Tried on
 
-- Yang–Mills (2026-12-28) — ARGUED use the Gibbs version in [the coverage report](../coverage.md#reversing-a-change-of-period). The excess expected work over the log partition ratio is exactly path relative entropy. A frozen old seam fails a one-plaquette test. A gauge-covariant transition with small total cost is open.
+- Yang–Mills (2026-12-28) — ARGUED use the Gibbs version in [the coverage report](../coverage/2026-12-26.md). The excess expected work over the log partition ratio is exactly path relative entropy. A frozen old seam fails a one-plaquette test. A gauge-covariant transition with small total cost is open.
 - Diagonal Ramsey growth (2026-12-28) — PROVED the counting application charges about one nat per expected initial violation after separate estimates. It does not settle Erdős 1029.
