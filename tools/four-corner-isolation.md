@@ -32,4 +32,4 @@ CHECKED. No distribution is evaluated on a diagonal. Exponential decay of all fi
 
 ## Tried on
 
-- Yang–Mills (2026-12-28) — CHECKED for local cancellation, failed for a direct gap bound. Apply the four-point difference to the log of a two-link conditional density at a plaquette corner. It isolates that plaquette exactly. Antisymmetrize the two insertions to test noncommutativity. The resulting scalar response still requires a volume comparison at order $D^{-4}$. See [the finite-volume test](../coverage.md#finite-volume-test).
+- Yang–Mills (2026-12-28) — CHECKED for local cancellation, failed for a direct gap bound. Apply the four-point difference to the log of a two-link conditional density at a plaquette corner. It isolates that plaquette exactly. Antisymmetrize the two insertions to test noncommutativity. The resulting scalar response still requires a volume comparison at order $D^{-4}$. See [the finite-volume test](../coverage/2026-12-27.md).

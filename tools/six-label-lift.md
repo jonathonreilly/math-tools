@@ -24,7 +24,7 @@ Application in the plane. A finite family of nonempty compact convex sets is pie
 
 ## Limits
 
-The four-test alone admits the pentagon. **CHECKED** For the five nonroot vertices, [Lean](../work/Five.lean) exhausts the 1,024 edge masks. Twelve are triangle-free and 2-regular, and none has an independent triple ([log](../work/Five.log)). This checks the finite obstruction only. I did not reconstruct every geometric winding or the later four- and five-probe certificates.
+The four-test alone admits the pentagon. **CHECKED** For the five nonroot vertices, [Lean](../work/2026-12-27/b05/Five.lean) exhausts the 1,024 edge masks. Twelve are triangle-free and 2-regular, and none has an independent triple (log). This checks the finite obstruction only. I did not reconstruct every geometric winding or the later four- and five-probe certificates.
 
 ## Tried on
 

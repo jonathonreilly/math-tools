@@ -38,7 +38,7 @@ Pair subsets differing by \(e\). For \(e\notin S\), \(E_{S\cup\{e\}}\) requires 
 
 **CHECKED · Abelian control.** On a graph containing a cycle, identical nonzero divergence-free integer flows in both \(U(1)\) copies survive every switch. The full-space estimate fails. On the antisymmetric subspace, however, two flows have to differ since each flow space has dimension one. Their difference is divergence-free. At a vertex with a differing end, toggling that end permits at most one of the two choices to satisfy the crossed constraint. Thus even \(2^{-g}\) works there. An argument using just the antisymmetric contraction would pass this gapless control.
 
-The contraction concerns auxiliary gauge projections. It gives no decay rate for the transfer operator. **CHECKED** [Lean source](../work/Transfer.lean) and [log](../work/Transfer.log) cover the cleared singlet inequality and final rational budget only. No representation theory or trace estimates are formalized.
+The contraction concerns auxiliary gauge projections. It gives no decay rate for the transfer operator. **CHECKED** [Lean source](../work/2026-12-27/b05/Transfer.lean) and log cover the cleared singlet inequality and final rational budget only. No representation theory or trace estimates are formalized.
 
 ## Tried on
 

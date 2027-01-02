@@ -52,4 +52,4 @@ CHECKED reason for requiring a sign or a second moment. On three atoms take $Q=(
 
 ## Tried on
 
-- Yang–Mills (2026-12-28) — CHECKED scalar reduction, open for Wilson data. Use $P$ the opposite-slice law and $Q$ its product of marginals. A small Gram excess can replace direct calculation of the coarse probability law for a non-algebraic feature space. Test centered products of a winding sign and a neutral observable first. Reject if their Gram largest eigenvalue exceeds $3/2$ or the discarded energy is uncontrolled. See [worked budget](../coverage.md#finite-volume-test).
+- Yang–Mills (2026-12-28) — CHECKED scalar reduction, open for Wilson data. Use $P$ the opposite-slice law and $Q$ its product of marginals. A small Gram excess can replace direct calculation of the coarse probability law for a non-algebraic feature space. Test centered products of a winding sign and a neutral observable first. Reject if their Gram largest eigenvalue exceeds $3/2$ or the discarded energy is uncontrolled. See [worked budget](../coverage/2026-12-27.md).

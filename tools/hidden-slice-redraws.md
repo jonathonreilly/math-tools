@@ -91,9 +91,9 @@ uniformly, by the kernel series, orthogonality and \(w=1+O(t^2)\). The statistic
 
 The visible list includes the pin. The hidden slice itself is excluded. Tests accessing it, unbounded likelihood scores, or rate-sensitive bounds converting vanishing TV into a summed estimate are outside this obstruction. The family is strongly anisotropic. The library's class-purity tool treats one class channel. Here the growing number of independent channels and the posterior mixture change the detection scale.
 
-**CHECKED** Lean 4.37.1 verifies the two finite product expansions giving the exact second moment for any finite rational weighted alphabets and arbitrary \(m,N\) ([source](../work/Redraw.lean), [receipt](../work/Redraw.log)). The rational tangent remainder by induction and cleared pressure margins are in a [second file](../work/Transfer.lean) with [receipt](../work/Transfer.log). Continuous integration, representation theory and the limit arguments are by hand.
+**CHECKED** Lean 4.37.1 verifies the two finite product expansions giving the exact second moment for any finite rational weighted alphabets and arbitrary \(m,N\) ([source](../work/2026-12-27/b05/Redraw.lean), receipt). The rational tangent remainder by induction and cleared pressure margins are in a [second file](../work/2026-12-27/b05/Transfer.lean) with receipt. Continuous integration, representation theory and the limit arguments are by hand.
 
-**CHECKED · Numerical cross-check only.** [Direct Haar quadrature](../work/redraw.py) on the decoupled sheets with \(b=1\) gave cube defect 15.99988 at \(D=256\). The log likelihood second moment was 7.96794 for \(m=D\) and 3.99965 with \(X\) retained and one observation. The limiting second moments on the log scale follow from \(N\log(1+EV^2)\to v\). [Output](../work/redraw.log) covers five sizes with ten characters retained. No verified quadrature error bound.
+**CHECKED · Numerical cross-check only.** [Direct Haar quadrature](../work/2026-12-27/b05/redraw.py) on the decoupled sheets with \(b=1\) gave cube defect 15.99988 at \(D=256\). The log likelihood second moment was 7.96794 for \(m=D\) and 3.99965 with \(X\) retained and one observation. The limiting second moments on the log scale follow from \(N\log(1+EV^2)\to v\). Output covers five sizes with ten characters retained. No verified quadrature error bound.
 
 ## Tried on
 

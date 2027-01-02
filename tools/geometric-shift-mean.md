@@ -35,5 +35,5 @@ CHECKED finite alternative derived here. For $P(z)=z^2-4z+5$ the positive polyno
 ## Tried on
 
 - Yang–Mills (2026-12-28) — ARGUED, open for an obstruction argument. If no fixed physical side succeeds infinitely often, a finite anchored defect sequence after deleting a prefix is bounded above and bounded away from zero, so its rate is one. Try to force its shift mean to vanish by a strict one-sided inequality with a bounded telescoping term. Kill on the constant positive sequence or any periodic positive sequence satisfying the proposed inequalities. The required strict Wilson input is missing. A subsequence where the coupling increment is favorable need not have positive mean.
-- Yang–Mills across physical sizes (2026-12-28) — CHECKED implication for a signed three-size estimate in [the finite-volume test](../coverage.md#finite-volume-test). ARGUED as a way to reject a proposed comparison. No such estimate was obtained.
+- Yang–Mills across physical sizes (2026-12-28) — CHECKED implication for a signed three-size estimate in [the finite-volume test](../coverage/2026-12-27.md). ARGUED as a way to reject a proposed comparison. No such estimate was obtained.
 - Growth of Betti numbers over local rings (2026-12-28) — PROVED in the paper for separating distinct rates. It does not by itself resolve rationality of Poincaré series.

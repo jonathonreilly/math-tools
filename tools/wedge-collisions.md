@@ -38,7 +38,7 @@ A bound on the absolute collision probability of two independent samples would g
 
 For related but distinct classical label experiments see the library entries label-purity and amplitude-prefix. The latter gives the product Haar obstruction for a whole slice. Below only a single link is projected, with all its spectators left in place.
 
-**CHECKED** [Lean](../work/Collision.lean) and [axiom report](../work/Collision.log) verify the finite rational variance identity and collision bound from the trace constraints, with the unused outcome included. The row parameters are \(p_i,\operatorname{Tr}\sigma_i^2,\operatorname{Tr}(\sigma_i\rho)\). The operator and Wilson arguments, passage to countable ensembles and derivation of the constraints are by hand.
+**CHECKED** [Lean](../work/2026-12-27/b05/Collision.lean) and axiom report verify the finite rational variance identity and collision bound from the trace constraints, with the unused outcome included. The row parameters are \(p_i,\operatorname{Tr}\sigma_i^2,\operatorname{Tr}(\sigma_i\rho)\). The operator and Wilson arguments, passage to countable ensembles and derivation of the constraints are by hand.
 
 ## Tried on
 
